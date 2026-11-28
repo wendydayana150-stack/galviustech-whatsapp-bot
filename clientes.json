@@ -10610,8 +10610,8 @@
     "telefono": "573188606201",
     "nombre": "kevindavid189k@gmail.com",
     "primerContacto": "2026-11-25T17:45:37.765Z",
-    "ultimoContacto": "2026-11-28T22:06:07.146Z",
-    "mensajes": 68,
+    "ultimoContacto": "2026-11-28T22:09:03.873Z",
+    "mensajes": 69,
     "conversacion": [
       {
         "rol": "cliente",
@@ -11744,9 +11744,21 @@
         "fecha": "2026-11-28T22:06:06.245Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSQTg1RjQ3Qzk5OTc3M0JDNjg1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-11-28T22:09:02.123Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Impresora Térmica Portátil NETUM* ($ 249.900) 🙌 Ya tengo tu nombre, no hace falta repetirlo.\n\nSolo me falta: Cual es tu numero de celular?",
+        "fecha": "2026-11-28T22:09:02.456Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMzkwMEJBNDg3MkUwM0M5NTUwAA=="
       }
     ],
-    "paso": "conversando",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
