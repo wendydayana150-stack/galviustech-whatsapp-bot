@@ -10150,8 +10150,8 @@
     "telefono": "CO.2325082911620183",
     "nombre": "clauisagon2172",
     "primerContacto": "2026-11-25T19:06:44.601Z",
-    "ultimoContacto": "2026-11-28T21:05:36.310Z",
-    "mensajes": 21,
+    "ultimoContacto": "2026-11-28T23:16:34.958Z",
+    "mensajes": 22,
     "conversacion": [
       {
         "rol": "cliente",
@@ -10461,6 +10461,18 @@
         "fecha": "2026-11-28T22:09:01.070Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMjMyNTA4MjkxMTYyMDE4MxUUABEYEjIwM0RCN0FDRUE2OTYxOUQ2MwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Quiero hablar con un asesor",
+        "fecha": "2026-11-28T23:16:30.313Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, entiendo que quieres hablar con un asesor directamente para que te atiendan mejor.\n\nVoy a pasar tu solicitud para que un asesor humano de GalviusTech se comunique contigo pronto y te brinde toda la ayuda que necesitas.\n\n¿Hay algo más en lo que te pueda apoyar mientras esperas?",
+        "fecha": "2026-11-28T23:16:33.893Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjMyNTA4MjkxMTYyMDE4MxUUABEYEjk1RERBRkVBMUZEQkZGMDVGQgA="
       }
     ],
     "paso": "conversando",
@@ -10483,10 +10495,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-11-28T23:09:00.857Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-11-26"
   },
