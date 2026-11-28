@@ -8325,8 +8325,8 @@
     "telefono": "CO.1452541410323507",
     "nombre": "Desiderio ❤️",
     "primerContacto": "2026-11-27T01:28:44.239Z",
-    "ultimoContacto": "2026-11-28T14:15:55.013Z",
-    "mensajes": 21,
+    "ultimoContacto": "2026-11-28T21:08:20.551Z",
+    "mensajes": 22,
     "conversacion": [
       {
         "rol": "cliente",
@@ -8693,16 +8693,23 @@
         "fecha": "2026-11-28T14:15:54.259Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTQ1MjU0MTQxMDMyMzUwNxUUABEYEjBFOTdCMDRGMTJGMjVDOUExOQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "Buenas tardes, es para MEDELLIN? Y me confirmas numero de telefono",
+        "fecha": "2026-11-28T21:08:19.548Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTQ1MjU0MTQxMDMyMzUwNxUUABEYEjgwRjdERDA1Nzk0Nzc2RjI5MgA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
-    "pausado": false,
+    "pausado": true,
     "etapaManual": null,
     "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": true,
-    "motivoAtencion": "Pedido registrado automaticamente sin barrio y medio de pago (el cliente no respondio). Confirmar por llamada antes de despachar.",
+    "necesitaAtencion": false,
+    "motivoAtencion": null,
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
@@ -8715,9 +8722,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-11-28T14:15:58.705Z"
+      "seguimientosEnviados": 0
     }
   },
   {
