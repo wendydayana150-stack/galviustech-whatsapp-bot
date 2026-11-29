@@ -539,8 +539,8 @@
     "telefono": "573012703928",
     "nombre": "Lara 93",
     "primerContacto": "2026-11-28T14:15:39.928Z",
-    "ultimoContacto": "2026-11-28T14:15:39.928Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-11-29T15:05:55.358Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -587,6 +587,13 @@
         "fecha": "2026-11-28T15:29:01.849Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDEyNzAzOTI4FQIAERgSMjYzQUUzNTUwNzVDM0Y0QTU3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Lara 93, sobre Impresora NETUM",
+        "fecha": "2026-11-29T15:05:54.199Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDEyNzAzOTI4FQIAERgSMkVCMjdDMDUzNjIzNzIwMkYxAA=="
       }
     ],
     "paso": "conversando",
@@ -609,10 +616,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-11-28T16:29:00.735Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-11-29"
   },
