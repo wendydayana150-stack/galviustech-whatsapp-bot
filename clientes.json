@@ -12438,8 +12438,8 @@
     "telefono": "573234835290",
     "nombre": "Adriana Sanchez",
     "primerContacto": "2026-11-24T22:15:02.811Z",
-    "ultimoContacto": "2026-11-28T22:23:08.642Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-11-29T00:29:51.712Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -12664,6 +12664,18 @@
         "fecha": "2026-11-29T00:29:00.630Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0ODM1MjkwFQIAERgSOTQwRkVCRUVBMEVDNDQzRkMxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ya no gracias",
+        "fecha": "2026-11-29T00:29:45.783Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, entiendo. Si en algún momento quieres retomar o necesitas algo, aquí estaré para ayudarte 😊 ¡Que tengas un buen día!",
+        "fecha": "2026-11-29T00:29:50.696Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0ODM1MjkwFQIAERgSMjhDOEVCQUU0QTY3MUE3ODJEAA=="
       }
     ],
     "paso": "conversando",
@@ -12674,7 +12686,7 @@
     "ultimaCategoria": "impresora",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": {
       "fecha": "2026-12-20",
@@ -12691,10 +12703,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-11-29T00:29:02.073Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-11-25"
   },
