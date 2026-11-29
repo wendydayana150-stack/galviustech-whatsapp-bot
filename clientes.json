@@ -8955,20 +8955,6 @@
     "mensajes": 82,
     "conversacion": [
       {
-        "rol": "bot",
-        "texto": "Parece que quieres algo de la impresora para tu empresa, La Impresora Térmica Portátil NETUM es perfecta para emitir facturas, guías o documentos en tamaño carta sin tinta, muy fácil de usar y portátil.",
-        "fecha": "2026-11-25T17:53:45.672Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMjBGM0IyQjcwMkI0N0M4OUE5AA=="
-      },
-      {
-        "rol": "bot",
-        "texto": "Ahora sí, ¿cual es tu nombre completo?",
-        "fecha": "2026-11-25T17:53:46.117Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNzZDRjExN0E2OTY1N0EwRjA5AA=="
-      },
-      {
         "rol": "cliente",
         "texto": "S de la empresa para la empresa para",
         "fecha": "2026-11-25T17:54:10.594Z"
@@ -10202,6 +10188,20 @@
         "fecha": "2026-11-29T15:02:41.909Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNDQ5OTY5NTFGNUFENzUyOUI5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Video] Mira cómo imprime la NETUM 🖨️ Sin tinta y en hoja tamaño carta",
+        "fecha": "2026-11-29T16:02:49.613Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNkREM0E2MUFCMjY3MkMzNkY5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Así imprime 😍 Hoy *$ 249.900* con *envío GRATIS* y *pagas al recibir*. ¿Te la envío? 🚚\n[Opciones: ✅ LA QUIERO | Ver otros]",
+        "fecha": "2026-11-29T16:02:50.360Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSQjdDMjVDODAyNTk5QTQxM0E4AA=="
       }
     ],
     "paso": "conversando",
@@ -10238,7 +10238,9 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-11-29T16:02:50.889Z"
     },
     "escasezFecha": "2026-11-27"
   },
