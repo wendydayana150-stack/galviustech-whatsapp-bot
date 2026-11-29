@@ -3,8 +3,8 @@
     "telefono": "573018490069",
     "nombre": "Carmen Elisa",
     "primerContacto": "2026-11-29T20:04:51.064Z",
-    "ultimoContacto": "2026-11-29T20:04:51.064Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-11-29T20:05:14.944Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,18 @@
         "fecha": "2026-11-29T20:04:50.355Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4NDkwMDY5FQIAERgSNENDN0MxNzhDRTdCMTg2MkY2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No tienes posibilidad de pago con entidades crediticias?",
+        "fecha": "2026-11-29T20:05:09.909Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, Carmen 😊\n\nEn GalviusTech puedes pagar con *Sistecredito* a cuotas si ya tienes cupo aprobado. Si aún no tienes, puedes descargar la app gratis https://www.sistecredito.com/descargar-app/, solicitar tu cupo y cuando te aprueben nos escribes para dejar tu pedido listo.\n\nTambién tienes *contraentrega* (pagas cuando llega) o *transferencia* a Bancolombia o Nequi y demás.\n\n¿Quieres saber qué producto te conviene según para qué lo necesitas? ¿O quieres precios de algún equipo en especial?",
+        "fecha": "2026-11-29T20:05:13.909Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4NDkwMDY5FQIAERgSNEZCMDBCOTEzMDNDNjQ1Q0NFAA=="
       }
     ],
     "paso": "conversando",
@@ -39,7 +51,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573102889987",
