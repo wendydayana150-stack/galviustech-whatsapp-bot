@@ -8760,13 +8760,6 @@
     "conversacion": [
       {
         "rol": "bot",
-        "texto": "Entiendo que estás preocupado(a) por el envío y el precio. La Impresora Térmica Portátil NETUM tiene un precio promocional de $249.900 con envío gratis y pagas al recibir, sin adelantos ni sorpresas. Además tienes garantía de 30 días con respaldo de GalviusTech.\n\n¿Quieres que te ayude a dejar tu pedido listo para que te llegue rápido y seguro?",
-        "fecha": "2026-11-25T17:57:23.170Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNjM4MTFGRkYyQjc1QjZEQTVCAA=="
-      },
-      {
-        "rol": "bot",
         "texto": "Cuando resuelvas tus dudas, ¿te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
         "fecha": "2026-11-25T17:57:23.670Z",
         "estado": "enviado",
@@ -10007,6 +10000,13 @@
         "fecha": "2026-11-30T15:54:25.669Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSRjAyODg5MzZERjBGQ0FCNTY5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Ver! 😊 Tu *Impresora NETUM* ya está *casi listo para despachar* 🚚\n\n✅ Ver otros\n\n💰 *$ 249.900* con *envío GRATIS* 🚚 · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu numero de celular?",
+        "fecha": "2026-11-30T16:32:49.640Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMDczOENFMTI1MDhGQjMzRkRBAA=="
       }
     ],
     "paso": "pedido_celular",
@@ -10044,7 +10044,9 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-11-30T16:32:50.441Z"
     },
     "escasezFecha": "2026-11-30"
   },
