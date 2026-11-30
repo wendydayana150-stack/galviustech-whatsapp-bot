@@ -5244,26 +5244,9 @@
     "telefono": "573188606201",
     "nombre": "W de caros",
     "primerContacto": "2026-11-25T17:45:37.765Z",
-    "ultimoContacto": "2026-11-30T16:51:24.845Z",
-    "mensajes": 91,
+    "ultimoContacto": "2026-11-30T19:10:00.070Z",
+    "mensajes": 92,
     "conversacion": [
-      {
-        "rol": "cliente",
-        "texto": "Gracias al servicio de la empresa para la",
-        "fecha": "2026-11-25T18:30:22.044Z"
-      },
-      {
-        "rol": "bot",
-        "texto": "¡Qué alegría saber que estás contento(a) con el servicio! 😊 La Impresora Térmica Portátil NETUM es ideal para imprimir sin tinta y llevarla a todos lados, esa libertad y ahorro la tienes con esta impresora. \n\n¿Quieres que te ayude a dejar tu pedido listo para que la tengas cuanto antes?",
-        "fecha": "2026-11-25T18:30:23.653Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSN0JEOTJDQjlERTk0MUQ3OEVGAA=="
-      },
-      {
-        "rol": "cliente",
-        "texto": "Gracias a Dios que es el mejor",
-        "fecha": "2026-11-25T18:40:51.674Z"
-      },
       {
         "rol": "bot",
         "texto": "Así mismo, esta impresora NETUM es la mejor opción para imprimir cuando y donde quieras sin tinta ni complicaciones. Ideal para estudiantes, negocios y más. ¿Quieres que te la deje lista para envío gratis a tu ciudad?",
@@ -6498,9 +6481,28 @@
         "fecha": "2026-11-30T16:51:24.079Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSRTc5MkQwQUNCRUREREExRkMxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Que es el destinatario de este año se realizará",
+        "fecha": "2026-11-30T19:09:51.846Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, parece que quieres info sobre la *Impresora Térmica Portátil NETUM*. Es ideal para imprimir documentos o trabajos en blanco y negro, sin tinta, y es portátil.\n\nLa inversión es de $249.900 con envío gratis y pagas al recibir.\n\n¿Quieres que te deje lista la impresora para despacho? Solo dime tu nombre y ciudad.",
+        "fecha": "2026-11-30T19:09:58.799Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSOTE2MkNEMzcxQjI0MzRBM0JDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Cuando resuelvas tus dudas, ¿te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-11-30T19:09:59.338Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSRDlENTg3RTg3NEE0RTE3OTcyAA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "conversando",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
