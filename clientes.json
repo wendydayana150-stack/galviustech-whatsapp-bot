@@ -73,8 +73,8 @@
     "telefono": "573018490069",
     "nombre": "Carmen Elisa",
     "primerContacto": "2026-11-29T20:04:51.064Z",
-    "ultimoContacto": "2026-11-29T20:36:48.153Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-11-30T14:04:25.793Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -250,6 +250,18 @@
         "fecha": "2026-11-30T14:03:05.384Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4NDkwMDY5FQIAERgSODdBMkU0QTYyRDAxMTg1MDc1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola Ya *no* estoy interesada\nMuchas gracias.",
+        "fecha": "2026-11-30T14:04:19.871Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias a ti por escribir, Carmen. 😊 Si en algún momento quieres internet confiable y portátil, aquí estaré para ayudarte.\n\nQue tengas un buen día. 🌟",
+        "fecha": "2026-11-30T14:04:24.926Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4NDkwMDY5FQIAERgSRTdGQzY1NUNEOUVCNjQ0OUM3AA=="
       }
     ],
     "paso": "conversando",
@@ -260,17 +272,14 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-11-29T22:42:50.996Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-11-30"
   },
