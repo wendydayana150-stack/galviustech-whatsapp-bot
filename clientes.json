@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:40:06.269Z",
-    "mensajes": 48,
+    "ultimoContacto": "2026-12-01T00:40:43.531Z",
+    "mensajes": 49,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9215,6 +9215,18 @@
         "fecha": "2026-12-01T00:40:05.647Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSODFCQkIwNUJFNUU3N0NGRTQwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No me deja hacer nada",
+        "fecha": "2026-12-01T00:40:41.116Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Parece que algo no está funcionando bien con el módem, ¿es que no conecta o qué problema específico tienes?\n\nSi quieres, puedo ayudarte a configurarlo o, si prefieres, podemos ver otra solución que se ajuste mejor a lo que necesitas.\n\n¿Me dices cuál es el problema exacto para darte la mejor ayuda?",
+        "fecha": "2026-12-01T00:40:42.866Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSOUNDNjlFODk4QTUyOEExRDNEAA=="
       }
     ],
     "paso": "conversando",
@@ -9224,7 +9236,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No me sirvió para nada\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No me deja hacer nada\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
