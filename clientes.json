@@ -3,8 +3,8 @@
     "telefono": "573234904982",
     "nombre": "Luc😎🥺",
     "primerContacto": "2026-12-01T19:26:54.408Z",
-    "ultimoContacto": "2026-12-01T19:26:54.408Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T19:28:47.562Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-01T19:26:53.783Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSMzI1OEJENkVCMkIwRjAzMzFFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Veredaa quire esaa",
+        "fecha": "2026-12-01T19:28:42.848Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, si lo vas a usar en vereda, lo mejor es el *Modem WiFi Portátil 4G/5G* por su versatilidad, porque funciona donde haya señal 4G o 5G, ideal para zonas rurales donde puede que aún no haya 5G estable.\n\nLa inversión sería de $199.900 + $26.000 de envío. Conecta hasta 10 dispositivos y aguanta hasta 14 horas de uso con batería recargable USB-C.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe a tu casa o prefieres recogerlo en la oficina de la transportadora?",
+        "fecha": "2026-12-01T19:28:46.284Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSOERGQkYzNUMxMzE3MzExRUNGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-01T19:28:46.890Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSQzZCQ0UzNjRCODlFRjU1QTE4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/8MKwYFqFX",
       "fecha": "2026-12-01T19:26:52.560Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573159115831",
