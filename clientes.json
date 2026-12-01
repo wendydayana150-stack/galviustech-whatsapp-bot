@@ -3,8 +3,8 @@
     "telefono": "573142362160",
     "nombre": "🌟🙏🇨🇴🇻🇪",
     "primerContacto": "2026-12-01T22:46:44.182Z",
-    "ultimoContacto": "2026-12-01T22:46:44.182Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T22:58:02.084Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-01T22:46:43.445Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSRDQ4Q0ZFNjM0NzI0MTNDNTMyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuanto tiempo dura ?",
+        "fecha": "2026-12-01T22:57:58.750Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "La batería del módem dura hasta 14 horas en uso continuo con una carga completa, así que no tendrás que estar preocupándote por cargarlo todo el tiempo.\n\n¿Para qué lo necesitas principalmente? Así te recomiendo la versión que más te conviene según tu uso.\n\n💰 *Modem 4G/5G*: $ 199.900 + $26.000 de envío. 🔥 Ya con 30% de descuento.\n✅ Pagas al recibir (contra entrega).",
+        "fecha": "2026-12-01T22:58:00.867Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSQUI3QTI2Nzc0MTU1NDhFREQzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-01T22:58:01.361Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSNkU1MDVFN0ZDRjQ1ODVEQ0Q5AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/iE70gViWN",
       "fecha": "2026-12-01T22:46:42.388Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573132895382",
