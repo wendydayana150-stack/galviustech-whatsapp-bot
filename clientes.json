@@ -3,8 +3,8 @@
     "telefono": "573148651022",
     "nombre": "olveiroramosperez",
     "primerContacto": "2026-12-01T17:58:15.910Z",
-    "ultimoContacto": "2026-12-01T17:58:15.910Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T17:58:29.066Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-01T17:58:15.189Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSRDg0NTYwNEE5NDQwNEUzMkU4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hl",
+        "fecha": "2026-12-01T17:58:26.751Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, ¿en qué municipio o vereda lo vas a utilizar? Así te oriento cuál de los modems portátiles 4G, 4G/5G o 5G de GalviusTech es el mejor para ti. ¿Para qué lo necesitas, trabajo, estudio, o casa?",
+        "fecha": "2026-12-01T17:58:28.281Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSM0E2MDM2RDc4NUREQzAxOUY5AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/iE70gViWN",
       "fecha": "2026-12-01T17:58:14.142Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573213540238",
