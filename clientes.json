@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:39:02.324Z",
-    "mensajes": 46,
+    "ultimoContacto": "2026-12-01T00:39:06.344Z",
+    "mensajes": 47,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9191,6 +9191,18 @@
         "fecha": "2026-12-01T00:39:01.657Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSRjk2QTY3N0E4QkY3MzcxNjNCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No me sirvió para nada",
+        "fecha": "2026-12-01T00:39:03.618Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Lamento mucho que no te haya servido 😞 Recuerda que tienes garantía de 30 días para hacer la devolución si el producto no cumple con lo prometido.\n\n¿Quieres que te ayude a enviar la solicitud de devolución o prefieres que te apoye con otra solución que se adapte mejor a lo que necesitas?",
+        "fecha": "2026-12-01T00:39:05.765Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSNDdGNzNDMEM0MDQyRTkzMzMyAA=="
       }
     ],
     "paso": "conversando",
@@ -9199,8 +9211,8 @@
     "etapaManual": "Subir a Dropi",
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": false,
-    "motivoAtencion": null,
+    "necesitaAtencion": true,
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No me sirvió para nada\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
