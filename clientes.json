@@ -3,8 +3,8 @@
     "telefono": "573213540238",
     "nombre": "Maria Aide Castillo",
     "primerContacto": "2026-12-01T17:49:56.562Z",
-    "ultimoContacto": "2026-12-01T17:49:56.562Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T17:51:25.316Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-01T17:49:56.039Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzNTQwMjM4FQIAERgSQzQ2RjVDRjY0Nzk0RjI5NTg4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cumaribo vichada",
+        "fecha": "2026-12-01T17:51:20.111Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por contarme que estás en Cumaribo, Vichada. Ten en cuenta que el envío a ese municipio cuesta $39.900 además del valor del producto.\n\nTe cuento:  \n📶 Los módems portátiles GalviusTech tienen antenas potentes que captan mejor señal que un celular común, ideales para sitios sin fibra óptica como tu zona.\n\nTe recomiendo la versión 4G/5G, que funciona donde haya señal 4G o 5G, perfecta para que puedas usar internet en Cumaribo sin depender de una instalación fija.\n\nLa inversión sería de $199.900 + $39.900 de envío = $239.800, pagas al recibir con garantía de 30 días.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Para qué necesitas el modem, trabajo, estudio, negocio o casa? Así te ayudo mejor.",
+        "fecha": "2026-12-01T17:51:24.199Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzNTQwMjM4FQIAERgSOTNEODkxODJDMDNGQzg4NTk4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-01T17:51:24.678Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzNTQwMjM4FQIAERgSMjhBRDRDQTIzMkU0NkVEQzVGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/iE70gViWN",
       "fecha": "2026-12-01T17:49:54.823Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573215522094",
