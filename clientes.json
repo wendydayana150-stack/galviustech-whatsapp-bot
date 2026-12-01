@@ -3,8 +3,8 @@
     "telefono": "573215522094",
     "nombre": "TeAmoDeybidYJhoselinfaci😘",
     "primerContacto": "2026-12-01T16:00:56.435Z",
-    "ultimoContacto": "2026-12-01T16:06:49.134Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-01T16:07:05.163Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -123,16 +123,29 @@
         "fecha": "2026-12-01T16:06:48.226Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE1NTIyMDk0FQIAERgSNTkzNkY1NzM3NDIzMkU4NDU2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3215522094",
+        "fecha": "2026-12-01T16:07:04.315Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-01T16:07:04.315Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE1NTIyMDk0FQIAERgSQjdGRjM3RjZBOTFGRkU3MTBGAA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573215522094",
       "departamento": "Caldas",
-      "nombreCliente": "Luis Eduardo cainas"
+      "nombreCliente": "Luis Eduardo cainas",
+      "celular": "3215522094"
     },
     "pausado": false,
     "etapaManual": null,
