@@ -1346,8 +1346,8 @@
     "telefono": "CO.4777520272482680",
     "nombre": "Jeffer ✨",
     "primerContacto": "2026-12-01T15:15:49.396Z",
-    "ultimoContacto": "2026-12-01T15:15:49.396Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T22:47:28.227Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1394,13 +1394,25 @@
         "fecha": "2026-12-01T17:22:50.102Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjg4Qjc5NzM3NDM3MTBGNjU2NwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Municipio de tangua Nariño",
+        "fecha": "2026-12-01T22:47:16.877Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, para Tangua, Nariño, te recomiendo el *Modem WiFi Portátil 4G/5G* por ser la opción más segura y versátil: conecta donde haya 4G o 5G, ideal para fincas o sitios sin fibra óptica.\n\nLa inversión sería de $199.900 + $26.000 de envío.\n\nConecta hasta 10 dispositivos, batería para todo el día, y fácil de usar y transportar.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Lo quieres para estudiar, trabajar, en casa o para viajar? Así te ayudo a hacer el pedido.",
+        "fecha": "2026-12-01T22:47:27.308Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjZEMTRCQTJFQUVCRTJEQUM0MwA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -1416,10 +1428,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-01T17:22:51.260Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
