@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:43:33.812Z",
-    "mensajes": 50,
+    "ultimoContacto": "2026-12-01T00:43:39.937Z",
+    "mensajes": 51,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9239,6 +9239,18 @@
         "fecha": "2026-12-01T00:43:33.214Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSOTg5ODc4MTlBMTRDMjY0OTNEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Lo único que quiero es devolverlo",
+        "fecha": "2026-12-01T00:43:37.812Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, lamento que no te haya funcionado como esperabas. Para iniciar la devolución, ya mismo paso tu caso para que el equipo de soporte te contacte y te ayude con el proceso.\n\nEn breve recibirás respuesta personalizada.",
+        "fecha": "2026-12-01T00:43:39.164Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSMTJGMUQ0RjBGNzUyQzM3MTI3AA=="
       }
     ],
     "paso": "conversando",
@@ -9248,7 +9260,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No me deja hacer nada\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Lo único que quiero es devolverlo\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
