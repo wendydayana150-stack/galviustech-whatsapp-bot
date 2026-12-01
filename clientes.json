@@ -145,6 +145,13 @@
         "fecha": "2026-12-01T20:16:47.549Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI4NjE4NjY4FQIAERgSQTgwMTM1REFCNzY2NERFODQ1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-01T21:22:50.100Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI4NjE4NjY4FQIAERgSMDA3QjlFMjlGRDEyNTQyMkQ0AA=="
       }
     ],
     "paso": "conversando",
@@ -162,7 +169,9 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-01T21:22:51.124Z"
     }
   },
   {
