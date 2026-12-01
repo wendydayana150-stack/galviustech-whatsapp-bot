@@ -1547,6 +1547,13 @@
         "fecha": "2026-12-01T22:51:42.444Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEkRENDNBQzc5QkRBNEI0RTQ1NAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Jefferson! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ JEFFERSON Leodan Martínez Martínez\n✅ Cel: 3150985587\n✅ Municipio de tangua Nariño, Narino\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-01T23:22:50.166Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjM2NzBCOTkzNEI3OEY2RjJERQA="
       }
     ],
     "paso": "pedido_direccion",
@@ -1578,7 +1585,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-01T23:22:51.279Z"
     }
   },
   {
