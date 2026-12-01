@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:53:38.859Z",
-    "mensajes": 60,
+    "ultimoContacto": "2026-12-01T00:54:06.519Z",
+    "mensajes": 61,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9359,6 +9359,18 @@
         "fecha": "2026-12-01T00:53:38.182Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSQURERUJCREUwOTZCNUMwNzMxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y muchas gente me dice que ustedes no devuelven la plata",
+        "fecha": "2026-12-01T00:54:04.248Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Te entiendo, esas dudas son muy comunes, pero en GalviusTech trabajamos para que nuestros clientes tengan respaldo y garantía real durante la compra.\n\nTu devolución será manejada por el equipo especializado, que te dará la información clara y pasos para que todo quede bien.\n\n¿Quieres que te deje el soporte pendiente para que te expliquen todo lo que necesitas saber?",
+        "fecha": "2026-12-01T00:54:05.852Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSQTc1QjBGQTc4Qzg4NDgyNDdBAA=="
       }
     ],
     "paso": "conversando",
@@ -9368,7 +9380,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"La plata con la que compré no es mia\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Y muchas gente me dice que ustedes no devuelven la plata\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
