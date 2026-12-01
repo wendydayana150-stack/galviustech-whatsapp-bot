@@ -3,8 +3,8 @@
     "telefono": "573234904982",
     "nombre": "Luc😎🥺",
     "primerContacto": "2026-12-01T19:26:54.408Z",
-    "ultimoContacto": "2026-12-01T19:30:19.157Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-01T19:30:22.934Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,6 +80,18 @@
         "fecha": "2026-12-01T19:30:18.477Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSMkUyQzJGMjNFMDVDMUNFQjUxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Estoy ubicado en el bajo baudo pizarro choco",
+        "fecha": "2026-12-01T19:30:20.463Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Excelente! El módem 4G/5G que te recomendé funciona perfecto para zonas como Bajo Baudó y Pizarro, porque su antena capta señal más fuerte que un celular.\n\nLlega en 1 a 3 días hábiles después de que se despache el pedido, y lo pagas al recibir, sin complicaciones.\n\n¿Me confirmas la dirección completa para dejarte el pedido listo y enviártelo?",
+        "fecha": "2026-12-01T19:30:22.001Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSRjQyRjVDNEQ2QTM2RkQyRTJDAA=="
       }
     ],
     "paso": "conversando",
@@ -100,7 +112,10 @@
       "url": "https://fb.me/8MKwYFqFX",
       "fecha": "2026-12-01T19:26:52.560Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-01T19:30:20.463Z",
+      "texto": "Estoy ubicado en el bajo baudo pizarro choco"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
