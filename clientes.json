@@ -1346,8 +1346,8 @@
     "telefono": "CO.4777520272482680",
     "nombre": "Jeffer ✨",
     "primerContacto": "2026-12-01T15:15:49.396Z",
-    "ultimoContacto": "2026-12-01T22:51:29.670Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-01T22:51:43.299Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1461,9 +1461,21 @@
         "fecha": "2026-12-01T22:51:28.863Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjg3Rjc0NDg0MkFDNjE2RDEyNwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Municipio de tangua Nariño",
+        "fecha": "2026-12-01T22:51:42.442Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-01T22:51:42.444Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEkRENDNBQzc5QkRBNEI0RTQ1NAA="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -1471,7 +1483,8 @@
       "telefono": "CO.4777520272482680",
       "departamento": "Narino",
       "nombreCliente": "JEFFERSON Leodan Martínez Martínez",
-      "celular": "3150985587"
+      "celular": "3150985587",
+      "ciudad": "Municipio de tangua Nariño"
     },
     "pausado": false,
     "etapaManual": null,
