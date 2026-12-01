@@ -3,8 +3,8 @@
     "telefono": "573127526503",
     "nombre": "Росс",
     "primerContacto": "2026-12-01T15:55:47.015Z",
-    "ultimoContacto": "2026-12-01T15:55:47.015Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T15:55:52.850Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-01T15:55:46.243Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3NTI2NTAzFQIAERgSMjRFNjVBRUU1MDcxM0M3N0Q3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hasta dónde tienen villas",
+        "fecha": "2026-12-01T15:55:49.333Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Qué emoción que estés viendo opciones para villas! Solo para confirmar, ¿estás buscando un módem para conectarte en una villa específica o en una zona rural/villa donde no llega fibra óptica?\n\nCuéntame un poco más, ¿en qué lugar o municipio queda esa villa? Así te confirmo cuál modelo te da mejor señal y cobertura.",
+        "fecha": "2026-12-01T15:55:51.984Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3NTI2NTAzFQIAERgSRUY5MjhGMkY1OTdBNzIwNjUyAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/8MKwYFqFX",
       "fecha": "2026-12-01T15:55:44.842Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.4777520272482680",
