@@ -3,8 +3,8 @@
     "telefono": "573234904982",
     "nombre": "Luc😎🥺",
     "primerContacto": "2026-12-01T19:26:54.408Z",
-    "ultimoContacto": "2026-12-01T19:32:17.323Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-01T19:33:17.487Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -123,10 +123,29 @@
         "fecha": "2026-12-01T19:32:16.684Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSOEI5RTIyQTNERDExNDMzNzY0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-01T19:33:16.140Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu departamento y tu ciudad, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-01T19:33:16.763Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSQUFBQkRCMjcwNTVCODIxQTdCAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "573234904982",
+      "departamento": "Choco",
+      "ciudad": "Bajo Baudó"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
