@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:54:06.519Z",
-    "mensajes": 61,
+    "ultimoContacto": "2026-12-01T00:54:25.758Z",
+    "mensajes": 62,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9371,6 +9371,18 @@
         "fecha": "2026-12-01T00:54:05.852Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSQTc1QjBGQTc4Qzg4NDgyNDdBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y que al rato me bloquean",
+        "fecha": "2026-12-01T00:54:23.578Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo ese miedo y quiero asegurarte que aquí valoramos tu confianza y no bloqueamos a nuestros clientes.\n\nTu caso ya está en manos del equipo de soporte que te ayudará con la devolución sin problemas y con transparencia.\n\n¿Quieres que te confirme que quedó registrado el proceso para que te contacten cuanto antes?",
+        "fecha": "2026-12-01T00:54:25.021Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSMUU0QTkxMTE2QzQ5MTNDM0Y5AA=="
       }
     ],
     "paso": "conversando",
@@ -9380,7 +9392,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Y muchas gente me dice que ustedes no devuelven la plata\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Y que al rato me bloquean\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
