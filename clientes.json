@@ -3,8 +3,8 @@
     "telefono": "573215522094",
     "nombre": "TeAmoDeybidYJhoselinfaci😘",
     "primerContacto": "2026-12-01T16:00:56.435Z",
-    "ultimoContacto": "2026-12-01T16:05:12.683Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-01T16:06:23.100Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -99,10 +99,28 @@
         "fecha": "2026-12-01T16:05:12.047Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE1NTIyMDk0FQIAERgSNzVDQTg4QjMwM0Y2OTlBQjVFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-01T16:06:19.481Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu departamento, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-01T16:06:21.280Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE1NTIyMDk0FQIAERgSRTIxQkZBMEE2QzJGRjFGMUJBAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "573215522094",
+      "departamento": "Caldas"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
