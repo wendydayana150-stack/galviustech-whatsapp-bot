@@ -3,8 +3,8 @@
     "telefono": "573127526503",
     "nombre": "Росс",
     "primerContacto": "2026-12-01T15:55:47.015Z",
-    "ultimoContacto": "2026-12-01T15:55:52.850Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-01T15:57:03.484Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -49,13 +49,32 @@
         "fecha": "2026-12-01T15:55:51.984Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3NTI2NTAzFQIAERgSRUY5MjhGMkY1OTdBNzIwNjUyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "en aguachica",
+        "fecha": "2026-12-01T15:56:58.359Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Aguachica queda bien cubierto por los operadores más grandes en 4G y 5G. Para esa zona te recomiendo el *Modem WiFi Portatil 4G/5G* por su versatilidad: funciona donde haya 4G o 5G, ideal para que tengas conexión estable en la villa.\n\nLa inversión es de $199.900 + $26.000 de envío. Conecta hasta 10 dispositivos y trae batería recargable que dura hasta 14 horas.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe a tu casa en Aguachica o prefieres recogerlo en la oficina de transportadora?",
+        "fecha": "2026-12-01T15:57:01.459Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3NTI2NTAzFQIAERgSOUUyQ0YzQTQzMzdFRDRCMDRGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-01T15:57:02.366Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3NTI2NTAzFQIAERgSQTc3Qjg3NzJFNTIwODFCOEI3AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
