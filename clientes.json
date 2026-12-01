@@ -1346,8 +1346,8 @@
     "telefono": "CO.4777520272482680",
     "nombre": "Jeffer ✨",
     "primerContacto": "2026-12-01T15:15:49.396Z",
-    "ultimoContacto": "2026-12-01T22:49:25.777Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-01T22:50:25.856Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1425,10 +1425,28 @@
         "fecha": "2026-12-01T22:49:24.913Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjhGNDBCQ0FCMzFCNUE5M0FCNwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-01T22:50:24.691Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu departamento, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-01T22:50:25.087Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjY2QzZCNUJDMDBCNEU1OTI4NAA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "CO.4777520272482680",
+      "departamento": "Narino"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
