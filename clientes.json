@@ -8535,8 +8535,8 @@
     "telefono": "573217371152",
     "nombre": "Marilyn",
     "primerContacto": "2026-11-22T15:59:27.017Z",
-    "ultimoContacto": "2026-12-01T00:53:22.295Z",
-    "mensajes": 59,
+    "ultimoContacto": "2026-12-01T00:53:38.859Z",
+    "mensajes": 60,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9347,6 +9347,18 @@
         "fecha": "2026-12-01T00:53:21.638Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSOUEyQ0QzMTNBOURCOEUzQjM5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "La plata con la que compré no es mia",
+        "fecha": "2026-12-01T00:53:36.402Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Comprendo que eso complica más la situación, por eso el equipo de soporte va a guiarte para que el proceso de devolución sea transparente y sencillo, sin problema.\n\n¿Quieres que te confirme ahora que he pasado la información para que te contacten ya?",
+        "fecha": "2026-12-01T00:53:38.182Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3MzcxMTUyFQIAERgSQURERUJCREUwOTZCNUMwNzMxAA=="
       }
     ],
     "paso": "conversando",
@@ -9356,7 +9368,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No me quiero quedar con eso\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"La plata con la que compré no es mia\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
