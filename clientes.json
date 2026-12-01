@@ -3,8 +3,8 @@
     "telefono": "573128618668",
     "nombre": "el diomeh",
     "primerContacto": "2026-12-01T20:16:45.801Z",
-    "ultimoContacto": "2026-12-01T20:16:45.801Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-01T20:16:48.220Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,25 @@
         "fecha": "2026-12-01T20:16:44.342Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI4NjE4NjY4FQIAERgSNDE4NTM4RjExQjQ1QkFFM0ZBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "¡Hola! Quiero más información",
+        "fecha": "2026-12-01T20:16:46.927Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! 😊 Aquí tienes todo el catálogo con fotos y precios 👇\n\n🛍️ https://claude.ai/artifact/92hei6649bhtiRhrzYwrdt\n\nToca abajo el producto que te interesa y te muestro fotos y precio al instante 📸",
+        "fecha": "2026-12-01T20:16:46.928Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI4NjE4NjY4FQIAERgSQTgyNjJDNUQzMjUyNDRBMEMzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio menu de categorias]",
+        "fecha": "2026-12-01T20:16:47.549Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI4NjE4NjY4FQIAERgSQTgwMTM1REFCNzY2NERFODQ1AA=="
       }
     ],
     "paso": "conversando",
@@ -39,7 +58,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573234904982",
