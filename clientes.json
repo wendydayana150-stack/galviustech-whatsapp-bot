@@ -45,8 +45,8 @@
     "telefono": "573187502147",
     "nombre": "Jesús Centeno",
     "primerContacto": "2026-12-02T14:41:02.140Z",
-    "ultimoContacto": "2026-12-02T14:41:02.140Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T14:42:02.427Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -79,6 +79,25 @@
         "fecha": "2026-12-02T14:41:01.293Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg3NTAyMTQ3FQIAERgSMzdBNEM0RkU0RTY4N0Y3RTBGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Como funciona",
+        "fecha": "2026-12-02T14:42:01.221Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Video] Como funciona (modelo similar)",
+        "fecha": "2026-12-02T14:42:01.223Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg3NTAyMTQ3FQIAERgSMURFNzc3QTk3RTU2REFENjczAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "📖 *Modo de uso*\n\n1. Abre la tapa trasera y coloca la SIM Card (como la de tu celular).\n2. Cierra la tapa y manten presionado el boton de encendido unos segundos.\n3. Espera a que la pantalla muestre senal y la palabra WiFi.\n4. En tu celular o computador, busca la red WiFi que aparece en la pantalla del modem o en la etiqueta de atras.\n5. Ingresa la contrasena que tambien viene en la etiqueta de atras del equipo.\n6. Listo, ya tienes internet portatil donde quieras!\n\nLa bateria dura varias horas y se carga por cable USB-C.",
+        "fecha": "2026-12-02T14:42:01.693Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg3NTAyMTQ3FQIAERgSM0EzQkJDMjlCNTUwQzdDRUI3AA=="
       }
     ],
     "paso": "conversando",
@@ -99,7 +118,10 @@
       "url": "https://fb.me/7LZXFvjua",
       "fecha": "2026-12-02T14:41:00.335Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573107563049",
