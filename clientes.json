@@ -2810,8 +2810,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T00:40:45.480Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-02T22:03:14.320Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -2870,6 +2870,18 @@
         "fecha": "2026-12-02T12:02:57.478Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSN0ZFNTZGMUI4MTQxMDc1Q0RCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Me interesa es el internet pero usted dice q se necesita señal",
+        "fecha": "2026-12-02T22:03:08.413Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! El módem usa la señal móvil de tu operador para darte internet, pero gracias a su antena más potente que un celular común, agarra mejor esa señal, especialmente en veredas o fincas donde el celular no llega bien.\n\nO sea, es la mejor opción para tener WiFi donde no hay fibra ni internet fijo, sin instalaciones ni cables complicados.\n\n¿En qué municipio o zona lo necesitas para recomendarte la versión ideal? Así no te queda duda y aprovechas la promo.",
+        "fecha": "2026-12-02T22:03:13.558Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSRkNCMTZGOTJBMUQyRUZGM0U4AA=="
       }
     ],
     "paso": "conversando",
@@ -2892,10 +2904,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-02T12:02:58.405Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-2"
   },
