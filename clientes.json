@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T15:05:57.579Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T15:07:15.655Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,38 @@
         "fecha": "2026-12-02T15:05:56.830Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSRTJFRjBCODRBMENERTREN0FFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "internet 🛜",
+        "fecha": "2026-12-02T15:07:13.391Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Bienvenida de modems: pregunta municipio y uso]",
+        "fecha": "2026-12-02T15:07:13.399Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem Portatiles",
+        "fecha": "2026-12-02T15:07:13.400Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNzhDMkFDREMyNkNBQkE1QTA1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Video] Mira cómo funciona el módem WiFi portátil 📶🎥",
+        "fecha": "2026-12-02T15:07:14.188Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSM0RDMjAzREY0ODQ0QkFGMEEzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 👋 Gracias por interesarte en los módems Wi-Fi portátiles 4G/5G de GALVIUSTECH.\n\n🔥 *30% de descuento* en todos los módems:\n• *Modem 4G*: $ 199.900 con *envío GRATIS* 🚚\n• *Modem 4G/5G*: $ 199.900 + $26.000 de envío\n• *Modem 5G*: $ 199.900 + $26.000 de envío\n\n✅ *Pagas al recibir* (contra entrega) y tienen *garantía de 30 días*. Funcionan con la SIM de tu operador.\n\n📍 ¿En qué municipio o vereda lo vas a usar? Así te digo cuál te funciona mejor.",
+        "fecha": "2026-12-02T15:07:14.697Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSMzlDRUI0QzlFMzZEM0UwQ0Q2AA=="
       }
     ],
     "paso": "conversando",
@@ -31,7 +63,7 @@
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": null,
-    "ultimaCategoria": null,
+    "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
     "pausarSeguimiento": false,
@@ -39,7 +71,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573053037386",
