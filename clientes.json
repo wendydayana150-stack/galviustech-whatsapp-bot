@@ -1740,6 +1740,13 @@
         "fecha": "2026-12-02T14:04:35.548Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSQTQyMzIyRUM3Q0NDOTM1MjgyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G/5G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-02T14:49:02.294Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSQzRCNzAxRUEwODg2NDM1OUE3AA=="
       }
     ],
     "paso": "conversando",
@@ -1765,7 +1772,9 @@
       "texto": "Que garantía tiene?"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-02T14:49:05.525Z"
     },
     "escasezFecha": "2026-12-2"
   },
@@ -3331,6 +3340,13 @@
         "fecha": "2026-12-01T23:22:50.166Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEjM2NzBCOTkzNEI3OEY2RjJERQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "🚨 ¡Hola! 😊 Tenemos pendiente tu pedido de *GALVIUSTECH*.\n\n¡No queremos que te quedes sin tu *MODEM WIFI PORTATIL 4G/5G* 📶🔥\n\nEstamos organizando los pedidos y quedan las *últimas unidades* disponibles.\n\n🎁 Recuerda que tienes:\n🚚 *ENVÍO A TODA COLOMBIA.*\n💵 *PAGO CONTRAENTREGA.*\n📦 Recibes y pagas al momento de la entrega.\n\n¡Aprovecha la disponibilidad actual!\n\nSolo necesitamos tus datos para dejar tu pedido listo. ❤️\n\n¿Te enviamos tu *Módem*?\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-02T14:49:03.247Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDc3NzUyMDI3MjQ4MjY4MBUUABEYEkE1QUU2RjkxNzFEODJCOUU3MAA="
       }
     ],
     "paso": "pedido_direccion",
@@ -3362,9 +3378,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-01T23:22:51.279Z"
+      "ultimoEnvio": "2026-12-02T14:49:05.525Z",
+      "horas1": true
     }
   },
   {
@@ -5273,18 +5290,6 @@
     "conversacion": [
       {
         "rol": "bot",
-        "texto": "Disculpa, no logro entender bien qué necesitas. ¿Me puedes contar para qué usas la impresora y qué tipo de papeles o documentos quieres imprimir? Así te doy la mejor recomendación para que te funcione perfecto. \n\n¿Será para documentos tamaño carta, recibos o etiquetas?",
-        "fecha": "2026-11-25T18:49:20.537Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNzgxOEQ0MkFFREZFM0M4MTI3AA=="
-      },
-      {
-        "rol": "cliente",
-        "texto": "Que es el destinatario de este mensaje",
-        "fecha": "2026-11-25T18:49:35.156Z"
-      },
-      {
-        "rol": "bot",
         "texto": "¡Hola! Yo soy Michell, la asesora de GalviusTech. Por aquí te ayudo con todo lo que necesites sobre la Impresora Térmica Portátil NETUM y otros productos. \n\nSi quieres, dime para qué necesitas la impresora o qué dudas tienes, y te ayudo a dejar tu pedido listo para que la recibas pronto. \n\n¿Quieres que te la envíe a tu casa o negocio?",
         "fecha": "2026-11-25T18:49:36.980Z",
         "estado": "enviado",
@@ -6528,6 +6533,20 @@
         "fecha": "2026-12-02T14:07:49.362Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNDA2NURGMjA0NjA2QkQxOUJFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Video] Mira cómo imprime la NETUM 🖨️ Sin tinta y en hoja tamaño carta",
+        "fecha": "2026-12-02T14:49:04.115Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNjdENDY2OUM4M0FGMUU1QkVEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Así imprime 😍 Hoy *$ 249.900* con *envío GRATIS* y *pagas al recibir*. ¿Te la envío? 🚚\n[Opciones: ✅ LA QUIERO | Ver otros]",
+        "fecha": "2026-12-02T14:49:04.728Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSRTRDNTc5RTY0MDk1QzE4MEE3AA=="
       }
     ],
     "paso": "conversando",
@@ -6565,8 +6584,10 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 0,
-      "rescatePedido": true
+      "seguimientosEnviados": 1,
+      "rescatePedido": true,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-02T14:49:05.525Z"
     },
     "escasezFecha": "2026-12-2"
   },
