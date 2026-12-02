@@ -3,8 +3,8 @@
     "telefono": "573123464184",
     "nombre": "hortalizas la sábana",
     "primerContacto": "2026-12-02T03:05:29.295Z",
-    "ultimoContacto": "2026-12-02T03:05:29.295Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T03:07:12.631Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-02T03:05:28.561Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTIzNDY0MTg0FQIAERgSRDhGRkI0NjJDQjMxQTgxN0NEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y qien me garantiza que eso sí funciona",
+        "fecha": "2026-12-02T03:07:07.266Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Comprendo tu duda, es súper válido querer estar seguro antes de invertir.\n\nLos módems de GalviusTech están diseñados con antenas potentes para captar mejor la señal donde el celular común suele fallar, especialmente en zonas rurales o veredas. Además, tienen garantía de 30 días con soporte directo de nuestra tienda, así que si llegara a presentar algún problema te ayudamos sin problemas.\n\n¿Me cuentas dónde exactamente necesitas internet? Así te confirmo cuál modelo es ideal y te explico cómo te ayudamos con la instalación o configuración cuando te llegue. ¿Qué me dices?",
+        "fecha": "2026-12-02T03:07:11.825Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTIzNDY0MTg0FQIAERgSQkM0RURDQUVCNkQ0NDMwRkFEAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/iE70gViWN",
       "fecha": "2026-12-02T03:05:27.428Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573158598977",
