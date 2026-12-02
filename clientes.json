@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T15:28:02.358Z",
-    "mensajes": 13,
+    "ultimoContacto": "2026-12-02T15:29:07.705Z",
+    "mensajes": 14,
     "conversacion": [
       {
         "rol": "cliente",
@@ -209,9 +209,21 @@
         "fecha": "2026-12-02T15:28:01.484Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSMjkwRTMxOTlCMzlERTE0ODJDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "asta en mi comunidad",
+        "fecha": "2026-12-02T15:29:06.864Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-02T15:29:06.867Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNjEwRkExQURBODgxMjZBN0QxAA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -219,7 +231,8 @@
       "telefono": "573127876050",
       "departamento": "Antioquia",
       "nombreCliente": "Gilber",
-      "celular": "3019057239"
+      "celular": "3019057239",
+      "ciudad": "asta en mi comunidad"
     },
     "pausado": false,
     "etapaManual": null,
