@@ -1803,8 +1803,8 @@
     "telefono": "573212463566",
     "nombre": "Marleny machado",
     "primerContacto": "2026-11-29T21:47:56.021Z",
-    "ultimoContacto": "2026-11-30T18:22:20.003Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-02T01:05:18.650Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1884,17 +1884,29 @@
         "fecha": "2026-12-01T14:02:50.067Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEyNDYzNTY2FQIAERgSQzQ3QjQwNDEzRTk5RjlEQzMxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Gracias cualquier cosa les estare informando",
+        "fecha": "2026-12-02T01:05:15.793Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro Marleny, quedo atenta para ayudarte cuando quieras 😊 Recuerda que la promo es por tiempo limitado y las unidades están volando. \n\nSi quieres, puedo dejarte el pedido listo para que no pierdas la oferta cuando decidas. ¿Quieres que haga eso por ti?",
+        "fecha": "2026-12-02T01:05:17.868Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEyNDYzNTY2FQIAERgSQkQ4QURCNEI0MzI1RUZBMzM2AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
