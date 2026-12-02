@@ -5866,21 +5866,9 @@
     "telefono": "573188606201",
     "nombre": "w de caros",
     "primerContacto": "2026-11-25T17:45:37.765Z",
-    "ultimoContacto": "2026-12-01T14:42:02.755Z",
-    "mensajes": 95,
+    "ultimoContacto": "2026-12-02T15:56:13.354Z",
+    "mensajes": 96,
     "conversacion": [
-      {
-        "rol": "bot",
-        "texto": "¡Hola! Yo soy Michell, la asesora de GalviusTech. Por aquí te ayudo con todo lo que necesites sobre la Impresora Térmica Portátil NETUM y otros productos. \n\nSi quieres, dime para qué necesitas la impresora o qué dudas tienes, y te ayudo a dejar tu pedido listo para que la recibas pronto. \n\n¿Quieres que te la envíe a tu casa o negocio?",
-        "fecha": "2026-11-25T18:49:36.980Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSM0YxNUY1QTIzQUE3QjdGNzg3AA=="
-      },
-      {
-        "rol": "cliente",
-        "texto": "Al final de la empresa para que me han",
-        "fecha": "2026-11-25T18:51:35.676Z"
-      },
       {
         "rol": "bot",
         "texto": "Claro que sí, la Impresora NETUM es perfecta para empresas que necesitan imprimir documentos y facturas tamaño carta sin depender de impresoras grandes o tinta. Es portátil, fácil y rápida. \n\n¿Me cuentas qué tipo de documentos imprimirías más para recomendarte mejor? ¿Facturas, cotizaciones o guías?",
@@ -7128,16 +7116,27 @@
         "fecha": "2026-12-02T14:49:04.728Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSRTRDNTc5RTY0MDk1QzE4MEE3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ LA QUIERO",
+        "fecha": "2026-12-02T15:56:12.240Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Impresora Térmica Portátil NETUM* ($ 249.900) 🙌 Ya tengo tu nombre, no hace falta repetirlo.\n\nSolo me falta: Cual es tu numero de celular?",
+        "fecha": "2026-12-02T15:56:12.686Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSODdCNUQzMTM4RTUyQTc2MUI5AA=="
       }
     ],
-    "paso": "conversando",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
       "precio": 249900,
       "telefono": "573188606201",
-      "nombreCliente": "Ver otros",
-      "medioPago": "tarjeta"
+      "nombreCliente": "Ver otros"
     },
     "pausado": false,
     "etapaManual": null,
@@ -7165,11 +7164,7 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "rescatePedido": true,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-02T15:50:41.143Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-2"
   },
