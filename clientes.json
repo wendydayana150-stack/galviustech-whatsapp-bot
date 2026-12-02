@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T15:34:15.978Z",
-    "mensajes": 17,
+    "ultimoContacto": "2026-12-02T15:35:03.664Z",
+    "mensajes": 18,
     "conversacion": [
       {
         "rol": "cliente",
@@ -264,6 +264,25 @@
         "fecha": "2026-12-02T15:34:15.237Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNkU2RDBGQTU5RkMwNzQ4OTQxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "ok",
+        "fecha": "2026-12-02T15:35:00.429Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Te ayudo a dejar el pedido listo para enviarte el módem 4G/5G y tengas internet donde lo necesites.\n\nEn breve el sistema te pedirá tus datos para coordinar todo.",
+        "fecha": "2026-12-02T15:35:02.076Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSQjJDODU4M0VEQkNDNEIyRERFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre, tu celular, tu departamento y tu ciudad, no hace falta repetirlo.\n\nSolo me falta: Cual es tu direccion completa?",
+        "fecha": "2026-12-02T15:35:02.983Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSQjRBQTlFOTcwMTBBMEUwNEEzAA=="
       }
     ],
     "paso": "pedido_direccion",
@@ -272,9 +291,9 @@
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573127876050",
-      "departamento": "Antioquia",
       "nombreCliente": "Gilber",
       "celular": "3019057239",
+      "departamento": "Antioquia",
       "ciudad": "asta en mi comunidad"
     },
     "pausado": false,
