@@ -2878,8 +2878,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T22:24:59.436Z",
-    "mensajes": 37,
+    "ultimoContacto": "2026-12-02T22:31:37.143Z",
+    "mensajes": 38,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3429,6 +3429,25 @@
         "fecha": "2026-12-02T22:24:58.755Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNjhGRjZBQTg2NDhENURGRkE3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Solo quiero el internet",
+        "fecha": "2026-12-02T22:31:33.539Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, enfocado solo en el internet entonces 😊\n\nTu módem WiFi 4G/5G es una inversión que te da conexión rápida y estable para varios dispositivos, ideal para que no te quedes sin internet en casa, finca o mientras viajas.\n\n¿Quieres que te deje el pedido listo para enviártelo o recogerlo en la oficina?",
+        "fecha": "2026-12-02T22:31:35.856Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSQjc1M0E2NUZERkQxQkJEQzU5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Tranquilo, tu pedido del *Modem WiFi Portatil 4G/5G* ya quedó confirmado y registrado, no hace falta confirmarlo de nuevo 😊 En cuanto se despache te comparto el número de guía.",
+        "fecha": "2026-12-02T22:31:36.498Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNjBGOEE4MDAyNDJGQTJDOUI1AA=="
       }
     ],
     "paso": "conversando",
@@ -3449,7 +3468,10 @@
       "url": "https://fb.me/8MKwYFqFX",
       "fecha": "2026-12-02T00:33:59.542Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-02T22:31:33.540Z",
+      "texto": "Solo quiero el internet"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     },
