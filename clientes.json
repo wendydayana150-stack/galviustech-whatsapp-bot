@@ -3,8 +3,8 @@
     "telefono": "573169737380",
     "nombre": "papy wilo",
     "primerContacto": "2026-12-02T12:22:36.557Z",
-    "ultimoContacto": "2026-12-02T12:22:36.557Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T12:22:51.965Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-02T12:22:35.873Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSMDE3RTM3OEFBOUU2MkM4NkExAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Donde están ubicados",
+        "fecha": "2026-12-02T12:22:48.101Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "📍 Somos de *Espinal, Tolima* y hacemos envíos a *toda Colombia* 🚚 Te llega hasta la puerta de tu casa.\n\nVolviendo a lo del módem, ¿en qué municipio o vereda lo necesitas para recomendarte el modelo ideal?",
+        "fecha": "2026-12-02T12:22:51.146Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSNDBEQ0JDNkYyMzk5OEU0QTY4AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,13 @@
       "url": "https://fb.me/8Bk2V9i6M",
       "fecha": "2026-12-02T12:22:34.652Z"
     },
-    "caliente": null
+    "caliente": {
+      "fecha": "2026-12-02T12:22:48.101Z",
+      "texto": "Donde están ubicados"
+    },
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573247233662",
