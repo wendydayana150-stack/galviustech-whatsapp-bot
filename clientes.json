@@ -3,8 +3,8 @@
     "telefono": "573169737380",
     "nombre": "papy wilo",
     "primerContacto": "2026-12-02T12:22:36.557Z",
-    "ultimoContacto": "2026-12-02T12:24:05.639Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-02T12:24:13.847Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -87,10 +87,28 @@
         "fecha": "2026-12-02T12:24:04.827Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSRjY0RjEzMDFDODlDMEMyRjJCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-02T12:24:12.711Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu departamento, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-02T12:24:13.111Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSRTk2NjU1Q0ZDQ0E1OTEzMUIyAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "573169737380",
+      "departamento": "Cauca"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
