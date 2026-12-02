@@ -138,8 +138,8 @@
     "telefono": "573142362160",
     "nombre": "🌟🙏🇨🇴🇻🇪",
     "primerContacto": "2026-12-01T22:46:44.182Z",
-    "ultimoContacto": "2026-12-02T01:01:18.502Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-02T01:02:23.532Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -246,6 +246,18 @@
         "fecha": "2026-12-02T01:01:17.704Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSODhFM0YxRjJEMjFBQ0VFNzFCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Que garantía tiene?",
+        "fecha": "2026-12-02T01:02:20.582Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem tiene garantía de 30 días con GalviusTech para cualquier problema de funcionamiento, además de soporte personalizado si necesitas ayuda.\n\nPagas al recibir, sin riesgos, y puedes revisarlo antes de dar el pago.\n\n¿Quieres que te deje el pedido listo para enviártelo a Cúcuta centro?",
+        "fecha": "2026-12-02T01:02:22.704Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQyMzYyMTYwFQIAERgSMUNCMjMyNUZGMUUxRjY0ODQxAA=="
       }
     ],
     "paso": "conversando",
@@ -266,7 +278,10 @@
       "url": "https://fb.me/iE70gViWN",
       "fecha": "2026-12-01T22:46:42.388Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-02T01:02:20.582Z",
+      "texto": "Que garantía tiene?"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
