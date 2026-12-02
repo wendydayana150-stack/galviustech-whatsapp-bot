@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T16:02:44.716Z",
-    "mensajes": 29,
+    "ultimoContacto": "2026-12-02T16:03:39.661Z",
+    "mensajes": 30,
     "conversacion": [
       {
         "rol": "cliente",
@@ -525,6 +525,18 @@
         "fecha": "2026-12-02T16:02:43.956Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSRTBGQjhFMUFGRjYyQUZFRDQ2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "bueno lo espero mi pedido",
+        "fecha": "2026-12-02T16:03:36.278Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, queda atento entonces a que llegue el aviso de la transportadora para recoger tu módem 4G/5G en la oficina de Dabeiba.\n\nCualquier duda o consulta, aquí estaré para ayudarte.\n\n¡Gracias por confiar en GalviusTech y esperamos que disfrutes tu conexión pronto! 😊",
+        "fecha": "2026-12-02T16:03:38.942Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNDA0REYzQzFBNjk0MUQ4NUQzAA=="
       }
     ],
     "paso": "conversando",
@@ -535,7 +547,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
