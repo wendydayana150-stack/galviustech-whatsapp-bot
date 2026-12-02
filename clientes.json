@@ -3,8 +3,8 @@
     "telefono": "573146573542",
     "nombre": "Mirledys😍",
     "primerContacto": "2026-12-02T07:11:07.066Z",
-    "ultimoContacto": "2026-12-02T07:11:07.066Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T07:15:37.633Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-02T07:11:06.351Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ2NTczNTQyFQIAERgSMzJEMTkxRUIxNzcxRjM1ODExAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Este internet necesita señal para poder funcionar??",
+        "fecha": "2026-12-02T07:15:32.426Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Sí, claro que necesita señal para funcionar, porque estos módems convierten la señal móvil de la SIM en WiFi para tus dispositivos.\n\nLo bueno es que tienen antenas de alta potencia que captan señal mucho mejor que un celular común, especialmente en fincas, veredas y lugares sin fibra óptica.\n\n¿Me cuentas en qué municipio o vereda lo usarías para recomendarte el modelo que mejor te sirve?",
+        "fecha": "2026-12-02T07:15:36.940Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ2NTczNTQyFQIAERgSNTAwNzA5NEI2MzMyODU2OUQ3AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7LZXFvjua",
       "fecha": "2026-12-02T07:11:05.122Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573157332176",
