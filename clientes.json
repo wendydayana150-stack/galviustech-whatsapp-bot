@@ -210,6 +210,13 @@
         "fecha": "2026-12-02T12:53:55.580Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ1MTgyMjY3FQIAERgSMzA0ODMwN0IxQTIxNTEzRUJGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-02T14:02:50.567Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ1MTgyMjY3FQIAERgSQUI0MTk3MEY5NkIzMDc2MzU3AA=="
       }
     ],
     "paso": "conversando",
@@ -230,7 +237,12 @@
       "url": "https://fb.me/7LZXFvjua",
       "fecha": "2026-12-02T12:53:54.413Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-02T14:02:53.309Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573169737380",
@@ -396,6 +408,13 @@
         "fecha": "2026-12-02T13:02:50.487Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSQ0E2MUFBMkI5RUNCOTRBMzNDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "🚨 ¡Hola! 😊 Tenemos pendiente tu pedido de *GALVIUSTECH*.\n\n¡No queremos que te quedes sin tu *MODEM WIFI PORTATIL 4G/5G* 📶🔥\n\nEstamos organizando los pedidos y quedan las *últimas unidades* disponibles.\n\n🎁 Recuerda que tienes:\n🚚 *ENVÍO A TODA COLOMBIA.*\n💵 *PAGO CONTRAENTREGA.*\n📦 Recibes y pagas al momento de la entrega.\n\n¡Aprovecha la disponibilidad actual!\n\nSolo necesitamos tus datos para dejar tu pedido listo. ❤️\n\n¿Te enviamos tu *Módem*?\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-02T14:02:51.662Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSNTYxQTg5NDc0QjdCOTlERTFFAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -427,9 +446,10 @@
       "texto": "Donde están ubicados"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-02T13:02:52.439Z"
+      "ultimoEnvio": "2026-12-02T14:02:53.309Z",
+      "horas1": true
     }
   },
   {
@@ -477,6 +497,13 @@
         "fecha": "2026-12-02T13:02:51.553Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSNzcwMDdFQzc1QUI2QzJBQ0M0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola de nuevo! 👋 ¿Pudiste decidirte?\n\n🔥 *Aprovecha la promoción*: el *30% de descuento* es por *últimos días* y *últimas unidades*, y *pagas al recibir* ✅ (lo revisas antes de pagar).\n\nY si buscas algo diferente, también tenemos estas opciones muy buenas 👇\n\n📶 *Módem WiFi portátil* 4G y 4G/5G\n🖨️ *Impresoras térmicas* (sin tinta, para negocio y estudio)\n🔥☀️ *Combo x2 Lámparas Solares Jortan 500W* con control remoto: $249.900 con *envío GRATIS*\n🆕☀️ *Reflectores solares* 100W, 500W, 1000W y 2000W (desde $138.900) con *envío GRATIS*\n💡 *Lámparas solares* con sensor de movimiento\n📹 *Cámaras de seguridad*\n⌚ *Relojes inteligentes*\n🕰️ *Relojes*\n📽️ *Proyectores*\n🎁 *Combos con descuento*\n\n¿Te dejo listo tu pedido o te muestro alguna? 😍\n\n🛍️ Catálogo con fotos y precios: https://claude.ai/artifact/92hei6649bhtiRhrzYwrdt",
+        "fecha": "2026-12-02T14:02:52.284Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSRjlEQ0U1RUY5NTM0NDkxRURCAA=="
       }
     ],
     "paso": "conversando",
@@ -500,8 +527,9 @@
     "caliente": null,
     "recordatorios": {
       "horas1": true,
-      "ultimoEnvio": "2026-12-02T13:02:52.439Z",
-      "seguimientosEnviados": 1
+      "ultimoEnvio": "2026-12-02T14:02:53.309Z",
+      "seguimientosEnviados": 2,
+      "horas3": true
     }
   },
   {
