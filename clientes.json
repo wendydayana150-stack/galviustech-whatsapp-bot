@@ -3,8 +3,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T00:34:01.410Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T00:38:41.115Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-02T00:34:00.712Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNEYyMjBBMzAwMzRBQzQ5OTE1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero se necesita señal para poder usarlo",
+        "fecha": "2026-12-02T00:38:36.894Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, el módem necesita señal de algún operador móvil (Claro, Movistar, Tigo, WOM, ETB) para funcionar, porque convierte esa señal en WiFi para tus dispositivos.\n\nLa ventaja es que tiene una antena más potente que el celular y capta mejor la señal, ideal para zonas rurales o veredas donde el celular normalmente no agarra bien.\n\n¿En qué municipio o vereda lo usarías para confirmarte cuál versión te conviene más?",
+        "fecha": "2026-12-02T00:38:40.407Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNDc0QjI1RTk5MkZCRUE2RTI0AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/8MKwYFqFX",
       "fecha": "2026-12-02T00:33:59.542Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573142362160",
