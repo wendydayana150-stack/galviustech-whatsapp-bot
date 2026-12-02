@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T15:29:07.705Z",
-    "mensajes": 14,
+    "ultimoContacto": "2026-12-02T15:29:58.188Z",
+    "mensajes": 15,
     "conversacion": [
       {
         "rol": "cliente",
@@ -221,6 +221,25 @@
         "fecha": "2026-12-02T15:29:06.867Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNjEwRkExQURBODgxMjZBN0QxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "de que dirección",
+        "fecha": "2026-12-02T15:29:52.622Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, ya tenemos claro que es para Amoladora en Dabeiba, Antioquia.\n\nCuando confirmes el pedido, el sistema te pedirá que envíes la dirección completa para el envío.",
+        "fecha": "2026-12-02T15:29:56.890Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSQ0I2QjVGQUNEMzhCODVCNTM5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu direccion completa?",
+        "fecha": "2026-12-02T15:29:57.416Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNEUyRUQwMzEyQkQ4QUI2NEIxAA=="
       }
     ],
     "paso": "pedido_direccion",
