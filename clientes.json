@@ -216,6 +216,13 @@
         "fecha": "2026-12-02T12:25:43.785Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSMkUyQkRBNjgyMzEyQUFGQzhEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Cauca\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-02T13:02:50.487Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTY5NzM3MzgwFQIAERgSQ0E2MUFBMkI5RUNCOTRBMzNDAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -247,7 +254,9 @@
       "texto": "Donde están ubicados"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-02T13:02:52.439Z"
     }
   },
   {
@@ -288,6 +297,13 @@
         "fecha": "2026-12-02T12:01:43.781Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSQkNGMjYwNjBGRTk2QTA4NUYxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-02T13:02:51.553Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSNzcwMDdFQzc1QUI2QzJBQ0M0AA=="
       }
     ],
     "paso": "conversando",
@@ -308,7 +324,12 @@
       "url": "https://fb.me/8Bk2V9i6M",
       "fecha": "2026-12-02T12:01:42.549Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-02T13:02:52.439Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573146573542",
