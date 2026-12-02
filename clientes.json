@@ -2810,8 +2810,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T22:12:05.898Z",
-    "mensajes": 13,
+    "ultimoContacto": "2026-12-02T22:12:42.452Z",
+    "mensajes": 14,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3031,15 +3031,28 @@
         "fecha": "2026-12-02T22:12:04.871Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNDQwRkQwNzJEMENGRkQxRTIxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Eugenio Higuita",
+        "fecha": "2026-12-02T22:12:41.690Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-02T22:12:41.691Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSRkUxM0M2Q0QzMkIwQzEwRTE5AA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573018255305",
-      "direccion": "Recoge en oficina de la transportadora"
+      "direccion": "Recoge en oficina de la transportadora",
+      "nombreCliente": "Eugenio Higuita"
     },
     "pausado": false,
     "etapaManual": null,
