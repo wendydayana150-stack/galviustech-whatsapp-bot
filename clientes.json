@@ -2810,8 +2810,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T22:13:31.152Z",
-    "mensajes": 16,
+    "ultimoContacto": "2026-12-02T22:13:46.352Z",
+    "mensajes": 17,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3067,9 +3067,21 @@
         "fecha": "2026-12-02T22:13:30.065Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSN0IyQzk3MEY0NjFEOEM2MUVFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Sabanalarga Antioquia",
+        "fecha": "2026-12-02T22:13:45.590Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Por ultimo, que medio de pago prefieres? (contraentrega, transferencia, Nequi, llave Bre-B, Sistecrédito a cuotas u otro)",
+        "fecha": "2026-12-02T22:13:45.592Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNEZDNzIwOTA4ODRGRkVBMUY0AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_pago",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -3078,7 +3090,8 @@
       "direccion": "Recoge en oficina de la transportadora",
       "nombreCliente": "Eugenio Higuita",
       "celular": "3018255305",
-      "departamento": "Antioquia"
+      "departamento": "Antioquia",
+      "ciudad": "Sabanalarga Antioquia"
     },
     "pausado": false,
     "etapaManual": null,
