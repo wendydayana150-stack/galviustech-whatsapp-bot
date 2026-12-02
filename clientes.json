@@ -2810,8 +2810,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T22:12:03.563Z",
-    "mensajes": 12,
+    "ultimoContacto": "2026-12-02T22:12:05.898Z",
+    "mensajes": 13,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3019,6 +3019,18 @@
         "fecha": "2026-12-02T22:12:02.859Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSODIzRTRBNUVERUY2M0Q2MDgyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Jj",
+        "fecha": "2026-12-02T22:12:04.869Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Disculpa, no logre leer bien tu nombre. Me lo puedes escribir de nuevo?",
+        "fecha": "2026-12-02T22:12:04.871Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSNDQwRkQwNzJEMENGRkQxRTIxAA=="
       }
     ],
     "paso": "pedido_nombre",
