@@ -3,8 +3,8 @@
     "telefono": "573127876050",
     "nombre": "GILBER ☠️",
     "primerContacto": "2026-12-02T15:05:57.579Z",
-    "ultimoContacto": "2026-12-02T15:39:17.110Z",
-    "mensajes": 20,
+    "ultimoContacto": "2026-12-02T15:46:07.079Z",
+    "mensajes": 21,
     "conversacion": [
       {
         "rol": "cliente",
@@ -307,6 +307,25 @@
         "fecha": "2026-12-02T15:39:16.224Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSNDc1RTc2QkE3NTEwN0U0QzgxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "cómo asi",
+        "fecha": "2026-12-02T15:46:02.934Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, para el envío a la oficina de transportadora no hace falta la dirección exacta ni calle, solo el nombre y celular para que te contacten cuando llegue tu pedido.\n\nAsí recoges fácil sin que te compliques con direcciones.",
+        "fecha": "2026-12-02T15:46:05.826Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSM0VBODQ4NEUxREJCOTNENTE2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿en que barrio queda esa direccion?",
+        "fecha": "2026-12-02T15:46:06.404Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3ODc2MDUwFQIAERgSQ0Y4RjFFQTBCNTgxQ0RDRDdCAA=="
       }
     ],
     "paso": "pedido_barrio",
