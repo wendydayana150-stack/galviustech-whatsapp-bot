@@ -3,8 +3,8 @@
     "telefono": "573236203806",
     "nombre": "Laura Sofía",
     "primerContacto": "2026-12-02T16:09:43.724Z",
-    "ultimoContacto": "2026-12-02T16:09:43.724Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-02T16:23:09.267Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-02T16:09:43.004Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM2MjAzODA2FQIAERgSMDQzRTA4MzIxMUYxNzc1MkY4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola. ¿Puedes darme más información sobre COMBO, Modem + Reloj",
+        "fecha": "2026-12-02T16:23:03.781Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, pero antes de mostrarte detalles de combos, te recuerdo que además de los módems portátiles, en GalviusTech tenemos estas categorías:\n\n📶 Módem WiFi  \n🖨️ Impresoras térmicas  \n💡 Lámparas solares  \n📹 Cámaras de seguridad  \n⌚ Relojes inteligentes  \n🎁 Combos  \n\nRespecto al combo de Modem + Reloj, tenemos uno por $279.900 + $26.000 de envío.\n\nPara ayudarte mejor, ¿me dices para qué necesitas el módem? ¿Trabajo, estudio, hogar o viajes? Así te recomiendo el modelo ideal y el reloj que mejor te sirve.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Qué me cuentas?",
+        "fecha": "2026-12-02T16:23:08.233Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM2MjAzODA2FQIAERgSOTgxRTdCN0JEOUVGQjlDRTk0AA=="
       }
     ],
     "paso": "conversando",
@@ -52,7 +64,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573127876050",
