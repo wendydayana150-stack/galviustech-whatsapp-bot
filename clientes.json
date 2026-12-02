@@ -2810,8 +2810,8 @@
     "telefono": "573018255305",
     "nombre": "Higuita",
     "primerContacto": "2026-12-02T00:34:01.410Z",
-    "ultimoContacto": "2026-12-02T22:11:43.040Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-02T22:12:03.563Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3000,6 +3000,25 @@
         "fecha": "2026-12-02T22:11:42.483Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSRTQ2NjgwMzVBNDhGOUIxOTUyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero se puede para Sabanalarga Antioquia",
+        "fecha": "2026-12-02T22:12:00.222Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Sí, claro que sí, hacemos envíos a toda Colombia, incluyendo Sabanalarga, Antioquia.\n\nTu pedido llegará en 1 a 3 días hábiles y queda en la oficina de la transportadora para que lo recojas.",
+        "fecha": "2026-12-02T22:12:02.466Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSRDNGRDUwODM4M0M0OERDQzM5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-02T22:12:02.859Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE4MjU1MzA1FQIAERgSODIzRTRBNUVERUY2M0Q2MDgyAA=="
       }
     ],
     "paso": "pedido_nombre",
