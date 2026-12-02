@@ -6157,26 +6157,9 @@
     "telefono": "573188606201",
     "nombre": "w de caros",
     "primerContacto": "2026-11-25T17:45:37.765Z",
-    "ultimoContacto": "2026-12-02T15:56:15.590Z",
-    "mensajes": 97,
+    "ultimoContacto": "2026-12-02T18:48:18.486Z",
+    "mensajes": 98,
     "conversacion": [
-      {
-        "rol": "cliente",
-        "texto": "Que es el destinatario de este año se realizará",
-        "fecha": "2026-11-25T18:53:06.550Z"
-      },
-      {
-        "rol": "bot",
-        "texto": "Me parece que quieres saber para qué sirve o qué puede hacer esta impresora para tu negocio o empresa. \n\nLa Impresora Térmica NETUM es ideal para imprimir documentos tamaño carta como facturas, cotizaciones o documentos importantes sin tinta ni cartuchos, rápido y portátil. \n\n¿Quieres que te ayude a dejar el pedido listo para envío gratis?",
-        "fecha": "2026-11-25T18:53:08.474Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNURDODg0QkZBMDU4RDk0QkUwAA=="
-      },
-      {
-        "rol": "cliente",
-        "texto": "La misma se encuentra en el perfil completo y",
-        "fecha": "2026-11-25T18:58:41.448Z"
-      },
       {
         "rol": "bot",
         "texto": "Dame un segundito, no entiendo bien tu mensaje. ¿Quieres saber si la impresora NETUM incluye todo lo necesario para usarla? \n\nTe confirmo que viene lista para usar, incluye papel térmico tamaño carta y se conecta fácil por Bluetooth a tu celular. \n\n¿Quieres que te la envíe con envío gratis?",
@@ -7419,6 +7402,25 @@
         "fecha": "2026-12-02T16:50:37.612Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSQTVDRTMzNDAzOTVEQzFCQkQ4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Gracias a Dios que es el destinatario del",
+        "fecha": "2026-12-02T18:48:09.718Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola! La *Impresora Termica Portátil NETUM* imprime en hojas tamaño carta, sin tinta, portatil y facil de usar desde tu celular. Su bateria dura hasta 30 horas y mide 27.5 x 6.5 x 5 cm, perfecta para llevar en bolso o mochila.\n\nLa inversión es de $249.900 con envío gratis y pagas al recibir.",
+        "fecha": "2026-12-02T18:48:17.280Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMEQ1QTVDMzZBNDkwQTM2MEQ5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu numero de celular?",
+        "fecha": "2026-12-02T18:48:17.765Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMEQ4MTg3NDkwQjhFMjdCQzRGAA=="
       }
     ],
     "paso": "pedido_celular",
@@ -7455,9 +7457,7 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 0,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-12-02T16:50:38.726Z"
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-2"
   },
