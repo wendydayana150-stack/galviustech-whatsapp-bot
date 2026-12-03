@@ -3,8 +3,8 @@
     "telefono": "573147703468",
     "nombre": "Díaz",
     "primerContacto": "2026-12-03T17:03:15.900Z",
-    "ultimoContacto": "2026-12-03T17:03:15.900Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T17:04:44.245Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-03T17:03:15.146Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3NzAzNDY4FQIAERgSOEU2QjMzOUZENjFCRUZENTczAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En cacarica",
+        "fecha": "2026-12-03T17:04:34.743Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por contarme que es en Cacarica.\n\nEstos son los módems que manejamos para que elijas el que más te convenga según tu necesidad y cobertura:\n\n📶 Modem WiFi Portátil 4G: $199.900 con envío GRATIS. Ideal si quieres economizar y solo necesitas 4G.\n\n📶 Modem WiFi Portátil 4G/5G: $199.900 + $26.000 envío. Recomendado para cobertura dual 4G y 5G, mayor seguridad en conexión.\n\n📶 Modem WiFi Portátil 5G: $199.900 + $26.000 envío. Para zonas con buena cobertura 5G y máxima velocidad.\n\nTodos conectan varios dispositivos, son fáciles de usar y portátiles.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Para qué lo necesitas, trabajo, estudio o casa? Así te ayudo a elegir el mejor.",
+        "fecha": "2026-12-03T17:04:42.802Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3NzAzNDY4FQIAERgSMTgwQTY3MDY2QzYyREEyNDgwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-03T17:04:43.278Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3NzAzNDY4FQIAERgSREUxNUMzNUQ3ODRGNDUwMkMzAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/5nwCBikVN",
       "fecha": "2026-12-03T17:03:13.834Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573145242607",
