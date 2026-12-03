@@ -3,8 +3,8 @@
     "telefono": "573213843034",
     "nombre": "carmenceciliaespejogonzal",
     "primerContacto": "2026-12-03T20:04:16.334Z",
-    "ultimoContacto": "2026-12-03T20:05:34.563Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-03T20:05:40.895Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -56,6 +56,25 @@
         "fecha": "2026-12-03T20:05:33.701Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSMDQwOUY0NUUxOTAyRDRFNEM4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Quiero",
+        "fecha": "2026-12-03T20:05:35.715Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! Ya voy a dejar tu pedido listo con la Impresora Térmica Portátil NETUM. Es la mejor inversión para imprimir tus documentos al instante sin depender de una papelería, y con envío GRATIS a toda Colombia.",
+        "fecha": "2026-12-03T20:05:39.461Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSNzM0N0JFREZDQkI1NDE5QTMwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-03T20:05:40.077Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSMTgzQzMxMkQyNjlDNkQ0MUExAA=="
       }
     ],
     "paso": "pedido_nombre",
