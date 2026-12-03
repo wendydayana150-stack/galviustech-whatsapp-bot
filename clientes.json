@@ -272,6 +272,13 @@
         "fecha": "2026-12-03T18:25:46.020Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSNEQ4RDAzOTc1MDI0NTkzNDFDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Mayer! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Mayer\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu numero de celular?",
+        "fecha": "2026-12-03T19:03:32.681Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSQTdEQUE1OTREQjZDRTQ5ODk3AA=="
       }
     ],
     "paso": "pedido_celular",
@@ -300,7 +307,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-03T19:03:34.847Z"
     }
   },
   {
@@ -341,6 +350,13 @@
         "fecha": "2026-12-03T18:01:49.447Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE2MTM3OTQ3FQIAERgSRDVFNkUzMkQzMDZCQjY0QkNFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-03T19:03:33.725Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE2MTM3OTQ3FQIAERgSQzc5MTZGRDkyNTFGMDc1MEQxAA=="
       }
     ],
     "paso": "conversando",
@@ -361,7 +377,12 @@
       "url": "https://fb.me/5fFwLhosE",
       "fecha": "2026-12-03T18:01:48.189Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-03T19:03:34.847Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573147703468",
