@@ -345,8 +345,8 @@
     "telefono": "573206516783",
     "nombre": "Quien Te La Llevo",
     "primerContacto": "2026-12-03T15:42:04.826Z",
-    "ultimoContacto": "2026-12-03T18:05:34.027Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-03T18:05:48.489Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -405,13 +405,32 @@
         "fecha": "2026-12-03T18:05:31.771Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA2NTE2NzgzFQIAERgSNENGN0MyNjNGREJFMDhDNUNGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Godine",
+        "fecha": "2026-12-03T18:05:43.478Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Godine. Ahora mismo te cuento las tres opciones con sus precios para que elijas la que más te conviene:\n\n📶 *Modem WiFi Portátil 4G*  \n- Conexión 4G estable y buena cobertura en zonas rurales  \n- Conecta hasta 10 dispositivos  \n- Batería dura hasta 14 horas  \n- Precio: *$199.900 con envío GRATIS*  \n\n📶 *Modem WiFi Portátil 4G/5G*  \n- Funciona con redes 4G y 5G para más velocidad donde haya señal 5G  \n- Ideal para trabajo, estudio y viajes  \n- Precio: *$199.900* + $26.000 de envío  \n\n📶 *Modem WiFi Portátil 5G*  \n- Para los que tengan cobertura 5G y quieren máxima velocidad  \n- Fácil de instalar y transportar  \n- Precio: *$199.900* + $26.000 de envío  \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Dónde prefieres que te lo envíe, a tu casa o prefieres recogerlo en la oficina de la transportadora?",
+        "fecha": "2026-12-03T18:05:47.019Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA2NTE2NzgzFQIAERgSRDk3MDU3NTNBNjBBRjBGRDE5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-03T18:05:47.651Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA2NTE2NzgzFQIAERgSNEVFQzMwQTgxNjlCREZFOUIwAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
