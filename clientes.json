@@ -3,8 +3,8 @@
     "telefono": "573213843034",
     "nombre": "carmenceciliaespejogonzal",
     "primerContacto": "2026-12-03T20:04:16.334Z",
-    "ultimoContacto": "2026-12-03T20:06:52.847Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-03T20:07:03.609Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -87,15 +87,28 @@
         "fecha": "2026-12-03T20:06:51.510Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSQkQzRjIzNTIwNzhGQjlEM0UyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3213843034",
+        "fecha": "2026-12-03T20:07:02.461Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-03T20:07:02.462Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSQ0IyQkNBQUIwNERFOUY3RjQ4AA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
       "precio": 249900,
       "telefono": "573213843034",
-      "nombreCliente": "Sebastián  gonzales"
+      "nombreCliente": "Sebastián  gonzales",
+      "celular": "3213843034"
     },
     "pausado": false,
     "etapaManual": null,
