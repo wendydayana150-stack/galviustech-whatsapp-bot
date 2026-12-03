@@ -3,8 +3,8 @@
     "telefono": "573186666966",
     "nombre": "Luis Saa",
     "primerContacto": "2026-12-03T01:01:44.122Z",
-    "ultimoContacto": "2026-12-03T01:01:44.122Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T01:05:22.115Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-03T01:01:43.549Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg2NjY2OTY2FQIAERgSQjg2MzMxODBDRDhCN0MxRjk3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Funciona en partes lejanas dónde no aya señal",
+        "fecha": "2026-12-03T01:05:16.778Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem está diseñado justamente para zonas rurales o fincas donde la señal del celular no es buena, porque tiene una antena más potente que capta mejor la señal 4G o 5G de tu operador.\n\nSi me dices en qué municipio o vereda vas a usarlo, te confirmo con más seguridad y te recomiendo la mejor versión para esa zona.\n\n¿Me cuentas dónde lo usarías principalmente?",
+        "fecha": "2026-12-03T01:05:21.490Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg2NjY2OTY2FQIAERgSNUQ1RjUxQTMzQTYxNzcyMDdEAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7LZXFvjua",
       "fecha": "2026-12-03T01:01:42.726Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573225006549",
