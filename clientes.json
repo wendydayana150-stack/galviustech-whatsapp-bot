@@ -3,8 +3,8 @@
     "telefono": "573213843034",
     "nombre": "carmenceciliaespejogonzal",
     "primerContacto": "2026-12-03T20:04:16.334Z",
-    "ultimoContacto": "2026-12-03T20:09:10.556Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-03T20:10:06.813Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -135,9 +135,21 @@
         "fecha": "2026-12-03T20:09:09.505Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSM0RFMjA2Mjg0OTBDNzk3NUQwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Parque principal a lado de estación de policía es una oficina",
+        "fecha": "2026-12-03T20:10:05.557Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, lo recoges en la oficina 👍 No hace falta el barrio.\n\nPor ultimo, que medio de pago prefieres? (contraentrega, transferencia, Nequi, llave Bre-B, Sistecrédito a cuotas u otro)",
+        "fecha": "2026-12-03T20:10:05.558Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSMTlFMDg1NzM0MDZDRkIyOUQyAA=="
       }
     ],
-    "paso": "pedido_barrio",
+    "paso": "pedido_pago",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
@@ -147,7 +159,8 @@
       "celular": "3213843034",
       "departamento": "Santander",
       "ciudad": "Landazuri",
-      "direccion": "Interrrapidicimo"
+      "direccion": "Interrrapidicimo (recoge en oficina de la transportadora)",
+      "barrio": "No aplica (recoge en oficina)"
     },
     "pausado": false,
     "etapaManual": null,
