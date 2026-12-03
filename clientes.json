@@ -3,8 +3,8 @@
     "telefono": "573116278792",
     "nombre": "...N...",
     "primerContacto": "2026-12-03T02:36:11.081Z",
-    "ultimoContacto": "2026-12-03T02:36:11.081Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T02:46:11.782Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -50,6 +50,13 @@
         "fecha": "2026-12-03T02:36:10.531Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE2Mjc4NzkyFQIAERgSQ0JDQTA1NDAzMDQzM0NFMzQ1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te gustó alguna de las opciones del catálogo? 😊 Cuéntame cuál te llamó la atención y te ayudo con tu pedido. Pagas cuando lo recibes en tu casa 🚚",
+        "fecha": "2026-12-03T02:46:10.543Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE2Mjc4NzkyFQIAERgSRTk0NzhFMkMwNzMxMEExRkNGAA=="
       }
     ],
     "paso": "conversando",
@@ -70,7 +77,10 @@
       "url": "https://fb.me/4frPBcJxf",
       "fecha": "2026-12-03T02:36:08.844Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573022773200",
