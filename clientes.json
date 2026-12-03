@@ -385,8 +385,8 @@
     "telefono": "573225006549",
     "nombre": "Janer López",
     "primerContacto": "2026-12-03T00:33:51.923Z",
-    "ultimoContacto": "2026-12-03T00:43:34.428Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-03T11:01:10.989Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -426,6 +426,18 @@
         "fecha": "2026-12-03T11:00:38.814Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1MDA2NTQ5FQIAERgSMTUxODI3QUY4MzdDQjMxNTExAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola",
+        "fecha": "2026-12-03T11:01:06.278Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! Soy Michell, ¿en qué municipio o vereda necesitas el módem y para qué lo usarías? Así te puedo recomendar el mejor para ti. ¿Para estudiar, trabajar, tu negocio o tu hogar?",
+        "fecha": "2026-12-03T11:01:09.979Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1MDA2NTQ5FQIAERgSOEI1RDgxQjEzN0E1NzdCQTU4AA=="
       }
     ],
     "paso": "conversando",
@@ -448,9 +460,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-03T11:00:42.229Z"
+      "seguimientosEnviados": 0
     }
   },
   {
