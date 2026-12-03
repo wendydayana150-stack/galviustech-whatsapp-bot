@@ -345,8 +345,8 @@
     "telefono": "573206516783",
     "nombre": "Quien Te La Llevo",
     "primerContacto": "2026-12-03T15:42:04.826Z",
-    "ultimoContacto": "2026-12-03T15:42:04.826Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T18:05:34.027Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -393,6 +393,18 @@
         "fecha": "2026-12-03T17:43:32.575Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA2NTE2NzgzFQIAERgSRjJBOUJGM0ZENzMxMDY3RDlDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Godine",
+        "fecha": "2026-12-03T18:05:28.992Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por contarme tu ubicación, Godine. \n\nPara que me ayudes a recomendarte el mejor módem, ¿para qué lo necesitas principalmente? ¿Trabajo, estudio, tu negocio o para la casa? Así te cuento cuál tiene mejor balance entre velocidad y cobertura para ti.",
+        "fecha": "2026-12-03T18:05:31.771Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA2NTE2NzgzFQIAERgSNENGN0MyNjNGREJFMDhDNUNGAA=="
       }
     ],
     "paso": "conversando",
@@ -415,10 +427,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-03T17:43:33.769Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
