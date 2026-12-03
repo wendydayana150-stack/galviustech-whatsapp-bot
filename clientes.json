@@ -3,8 +3,8 @@
     "telefono": "573003220484",
     "nombre": "cr",
     "primerContacto": "2026-12-03T18:40:01.244Z",
-    "ultimoContacto": "2026-12-03T18:40:01.244Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T18:40:14.053Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-03T18:40:00.409Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAzMjIwNDg0FQIAERgSRjkxMzI4MkQxRjUyNThFRTFGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "El modem trae interner",
+        "fecha": "2026-12-03T18:40:10.593Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí 😊 El módem convierte la señal móvil 4G y 5G en WiFi para que conectes varios dispositivos al internet donde lo necesites, sin depender de fibra óptica ni cables.\n\nPor ejemplo, te sirve para tu finca, casa, estudiar, trabajar o viajar con conexión propia y estable.\n\n¿En qué municipio o vereda quieres usarlo para recomendarte la mejor opción?",
+        "fecha": "2026-12-03T18:40:13.170Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAzMjIwNDg0FQIAERgSOUM0NkU4MjAzQzA3MzlGQTE1AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/8suce8oJz",
       "fecha": "2026-12-03T18:39:59.128Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573225634120",
