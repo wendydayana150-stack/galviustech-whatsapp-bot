@@ -3,8 +3,8 @@
     "telefono": "573213843034",
     "nombre": "carmenceciliaespejogonzal",
     "primerContacto": "2026-12-03T20:04:16.334Z",
-    "ultimoContacto": "2026-12-03T20:04:16.334Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T20:05:34.563Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,10 +37,34 @@
         "fecha": "2026-12-03T20:04:15.487Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSQzlEQ0FEMDgwQ0E5NDEzMzI2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si lo queiro",
+        "fecha": "2026-12-03T20:05:18.884Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Perfecto! 🙌 Entonces te ayudo a dejar tu pedido listo de la Impresora Térmica Portátil NETUM, que imprime hojas tamaño carta sin tinta, es súper portátil, y tiene batería que dura hasta 30 horas. Mide 27.5 cm de largo, cabe perfecto en tu bolso o maleta. ¿Me pasas la dirección para el envío gratuito?",
+        "fecha": "2026-12-03T20:05:32.668Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSOTE4NTdDNEFCOTJGMTJEMzg2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Excelente decisión! 😍🎉\n\nVamos a preparar tu impresora térmica NETUM para que puedas disfrutar de sus beneficios.\n\n🚚 *ENVÍO GRATIS*\n💵 *PAGO CONTRAENTREGA*\n\n🔥 ¡Aprovecha la promoción mientras tengamos unidades disponibles!\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-03T20:05:33.701Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSMDQwOUY0NUUxOTAyRDRFNEM4AA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "impresora-termica",
+      "nombreProducto": "Impresora Térmica Portátil NETUM",
+      "precio": 249900,
+      "telefono": "573213843034"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "impresora-termica",
@@ -57,7 +81,10 @@
       "url": "https://fb.me/8mckO7kLv",
       "fecha": "2026-12-03T20:04:14.454Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573015011766",
