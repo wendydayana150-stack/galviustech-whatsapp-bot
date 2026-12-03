@@ -3,8 +3,8 @@
     "telefono": "573225634120",
     "nombre": "SmanJarrez",
     "primerContacto": "2026-12-03T18:17:02.935Z",
-    "ultimoContacto": "2026-12-03T18:21:03.299Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-03T18:23:15.992Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -92,6 +92,25 @@
         "fecha": "2026-12-03T18:21:02.485Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSMjlFQTlGN0UxQUQ2NEFGRjMyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Su papa me",
+        "fecha": "2026-12-03T18:23:12.339Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "No entendí muy bien,",
+        "fecha": "2026-12-03T18:23:13.999Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSMzY4RkYyMTA3NzM0ODhBQkM5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu numero de celular?",
+        "fecha": "2026-12-03T18:23:14.520Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSNkY3NUFFNzEzNjEzNTcxRTgwAA=="
       }
     ],
     "paso": "pedido_celular",
