@@ -4705,8 +4705,8 @@
     "telefono": "573234904982",
     "nombre": "Luc😎🥺",
     "primerContacto": "2026-12-01T19:26:54.408Z",
-    "ultimoContacto": "2026-12-03T01:37:07.386Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-03T01:37:45.657Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4915,9 +4915,28 @@
         "fecha": "2026-12-03T01:37:06.635Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSRTBCMTcyMUI3NEFDNTcxQjFCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y eso si es seguroo",
+        "fecha": "2026-12-03T01:37:42.210Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, totalmente seguro.\n\nPagas al recibir, puedes abrir y revisar el equipo antes de dar cualquier pago. Además, tienes garantía de 30 días y soporte directo de GalviusTech.\n\n¿Te lo dejo listo para enviar a la dirección que tienes? Así empiezas a disfrutar de internet donde lo necesites.",
+        "fecha": "2026-12-03T01:37:44.473Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSMkIzQUEzMkM1OThCQjZERDQ1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Cuando resuelvas tus dudas, ¿te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-03T01:37:44.937Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSQkE4NDY5MjdCRjZERDIxOUJGAA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "conversando",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
