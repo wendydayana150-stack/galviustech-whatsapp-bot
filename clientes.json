@@ -3,8 +3,8 @@
     "telefono": "573213843034",
     "nombre": "carmenceciliaespejogonzal",
     "primerContacto": "2026-12-03T20:04:16.334Z",
-    "ultimoContacto": "2026-12-03T20:08:08.951Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-03T20:09:10.556Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -123,9 +123,21 @@
         "fecha": "2026-12-03T20:08:08.052Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSNzgwQTM0REJEMTMxNTlBMjZBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Interrrapidicimo",
+        "fecha": "2026-12-03T20:09:09.503Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que barrio queda esa direccion?",
+        "fecha": "2026-12-03T20:09:09.505Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzODQzMDM0FQIAERgSM0RFMjA2Mjg0OTBDNzk3NUQwAA=="
       }
     ],
-    "paso": "pedido_direccion",
+    "paso": "pedido_barrio",
     "pedido": {
       "productoId": "impresora-termica",
       "nombreProducto": "Impresora Térmica Portátil NETUM",
@@ -134,7 +146,8 @@
       "nombreCliente": "Sebastián  gonzales",
       "celular": "3213843034",
       "departamento": "Santander",
-      "ciudad": "Landazuri"
+      "ciudad": "Landazuri",
+      "direccion": "Interrrapidicimo"
     },
     "pausado": false,
     "etapaManual": null,
