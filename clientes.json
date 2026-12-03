@@ -3,8 +3,8 @@
     "telefono": "573225634120",
     "nombre": "SmanJarrez",
     "primerContacto": "2026-12-03T18:17:02.935Z",
-    "ultimoContacto": "2026-12-03T18:17:02.935Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T18:18:40.336Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-03T18:17:02.257Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSQTczQTUzM0FDNjcxNDhDRTUxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Rafael",
+        "fecha": "2026-12-03T18:18:36.872Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola Rafael, gracias por escribir. ¿Me cuentas en qué municipio o vereda vas a usar el módem y para qué lo necesitas? (trabajo, estudio, hogar, negocios o viajes). Así te recomiendo el mejor modelo para ti.\n\n¿Dónde lo usarías principalmente?",
+        "fecha": "2026-12-03T18:18:39.456Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NjM0MTIwFQIAERgSMkU3QTUxMkVERjdCOUFCRTE0AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/5fFwLhosE",
       "fecha": "2026-12-03T18:17:01.174Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573216137947",
