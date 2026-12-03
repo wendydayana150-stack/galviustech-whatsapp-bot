@@ -4705,8 +4705,8 @@
     "telefono": "573234904982",
     "nombre": "Luc😎🥺",
     "primerContacto": "2026-12-01T19:26:54.408Z",
-    "ultimoContacto": "2026-12-01T19:33:17.487Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-03T01:36:24.050Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4851,6 +4851,32 @@
         "fecha": "2026-12-01T21:12:50.118Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSNzUxRjc2N0QxQzE1N0FCMTJEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Luc😎🥺, sobre modem WiFi portátil",
+        "fecha": "2026-12-02T18:45:36.480Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSODBDQ0E5NTZCN0E5NDg4MEVBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y como lo envian",
+        "fecha": "2026-12-03T01:36:17.919Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Llega en 1 a 3 días hábiles después del despacho, generalmente por Interrapidísimo o Coordinadora según cobertura en tu zona.\n\nSi vives en vereda o zona rural sin entrega a domicilio, lo dejas en la oficina de la transportadora para que lo recojas sin problema.",
+        "fecha": "2026-12-03T01:36:22.537Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSODU5RDVGMzREOEJCNUI2OTNBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-03T01:36:23.248Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0OTA0OTgyFQIAERgSN0NEMjBCNzJGNEIwMDIxQkZEAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -4883,12 +4909,7 @@
       "texto": "Estoy ubicado en el bajo baudo pizarro choco"
     },
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-12-01T22:12:50.407Z",
-      "horas1": true,
-      "horas3": true,
-      "rescatePedido": true
+      "seguimientosEnviados": 0
     }
   },
   {
