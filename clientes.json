@@ -85,8 +85,8 @@
     "telefono": "573135115284",
     "nombre": "Leidy",
     "primerContacto": "2026-12-03T23:31:51.959Z",
-    "ultimoContacto": "2026-12-03T23:31:51.959Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T23:41:52.282Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -132,6 +132,13 @@
         "fecha": "2026-12-03T23:31:51.132Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM1MTE1Mjg0FQIAERgSM0Q5OEVGNDkxRjUyREU2QzdDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te gustó alguna de las opciones del catálogo? 😊 Cuéntame cuál te llamó la atención y te ayudo con tu pedido. Pagas cuando lo recibes en tu casa 🚚",
+        "fecha": "2026-12-03T23:41:51.135Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM1MTE1Mjg0FQIAERgSMzQ2RjlEOTU1NUQ5MTBCQjJGAA=="
       }
     ],
     "paso": "conversando",
@@ -152,7 +159,10 @@
       "url": "https://fb.me/8ENzXOg2H",
       "fecha": "2026-12-03T23:31:49.332Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573144893753",
