@@ -67,8 +67,9 @@
     "caliente": null,
     "recordatorios": {
       "horas1": true,
-      "ultimoEnvio": "2026-12-03T14:11:48.587Z",
-      "seguimientosEnviados": 1
+      "ultimoEnvio": "2026-12-03T15:13:34.815Z",
+      "seguimientosEnviados": 2,
+      "horas3": true
     }
   },
   {
@@ -780,9 +781,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-03T14:11:48.587Z"
+      "ultimoEnvio": "2026-12-03T15:13:34.815Z",
+      "horas3": true
     }
   },
   {
@@ -1582,9 +1584,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-03T14:11:48.587Z"
+      "ultimoEnvio": "2026-12-03T15:13:34.815Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-3"
   },
@@ -2624,9 +2627,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-03T14:11:48.587Z"
+      "ultimoEnvio": "2026-12-03T15:13:34.815Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-3"
   },
@@ -8692,11 +8696,6 @@
     "mensajes": 98,
     "conversacion": [
       {
-        "rol": "cliente",
-        "texto": "J de la empresa para que me lo puedes",
-        "fecha": "2026-11-25T19:01:45.241Z"
-      },
-      {
         "rol": "bot",
         "texto": "Dale, la Impresora NETUM te sirve para tu empresa si necesitas imprimir documentos, contratos, facturas o guías tamaño carta rápido y sin tinta. Es portátil y la puedes llevar a cualquier lado. \n\n¿Cuál es el uso principal que le darías? Así te ayudo a dejar tu pedido listo.",
         "fecha": "2026-11-25T19:01:47.227Z",
@@ -9952,6 +9951,13 @@
         "fecha": "2026-12-03T14:11:47.494Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSMjUyNzE4RTBGNjc3N0MwN0QxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "🚨 ¡Hola! 😊 Tenemos pendiente tu pedido de *GALVIUSTECH*.\n\n¡No queremos que te quedes sin tu *IMPRESORA TÉRMICA PORTÁTIL NETUM* 🖨️🔥\n\nEstamos organizando los pedidos y quedan las *últimas unidades* disponibles.\n\n🎁 Recuerda que tienes:\n🚚 *ENVÍO GRATIS.*\n💵 *PAGO CONTRAENTREGA.*\n📦 Recibes y pagas al momento de la entrega.\n\n¡Aprovecha la disponibilidad actual!\n\nSolo necesitamos tus datos para dejar tu pedido listo. ❤️\n\n¿Te enviamos tu *Impresora*?\n\n👉 Cual es tu numero de celular?",
+        "fecha": "2026-12-03T15:13:33.692Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg4NjA2MjAxFQIAERgSNzE5OTQ5MzUxNjIzQzQxRjQ5AA=="
       }
     ],
     "paso": "pedido_celular",
@@ -9988,9 +9994,10 @@
       "texto": "Hola Mariluz te envío el perfil completo de caros pero de todas formas de pago de los datos de caros y no me lo dices y "
     },
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-03T14:11:48.587Z"
+      "ultimoEnvio": "2026-12-03T15:13:34.815Z",
+      "horas1": true
     },
     "escasezFecha": "2026-12-2"
   },
