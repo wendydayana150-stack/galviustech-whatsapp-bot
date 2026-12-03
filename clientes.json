@@ -3126,8 +3126,8 @@
     "telefono": "573245182267",
     "nombre": "Maikol Medina",
     "primerContacto": "2026-12-02T12:53:56.265Z",
-    "ultimoContacto": "2026-12-02T12:53:56.265Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T15:07:10.261Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3167,6 +3167,13 @@
         "fecha": "2026-12-02T14:02:50.567Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ1MTgyMjY3FQIAERgSQUI0MTk3MEY5NkIzMDc2MzU3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Maikol Medina, sobre nuestros productos",
+        "fecha": "2026-12-03T15:07:09.450Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ1MTgyMjY3FQIAERgSNjYyMkIyMEM3RTc0RDdCQUVDAA=="
       }
     ],
     "paso": "conversando",
@@ -3189,10 +3196,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-02T15:00:37.485Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-3"
   },
