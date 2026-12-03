@@ -336,8 +336,8 @@
     "telefono": "573235644365",
     "nombre": "😒🫩",
     "primerContacto": "2026-12-03T19:36:57.307Z",
-    "ultimoContacto": "2026-12-03T19:36:57.307Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T20:55:21.192Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -377,6 +377,18 @@
         "fecha": "2026-12-03T20:43:32.634Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM1NjQ0MzY1FQIAERgSRjg3NUNBQTI5Mjc2QUJDRjBGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Es satélital",
+        "fecha": "2026-12-03T20:55:15.712Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por aclarar. El módem funciona con SIM de operadores móviles (Claro, Movistar, Tigo, WOM), no con internet satelital. \n\nSi en tu zona no hay señal de ningún operador, lamentablemente no te servirá este equipo. \n\n¿Tu celular no capta señal ahí? A veces el módem tiene mejor antena y puede captar señal débil que el celular no. ¿Lo has probado? \n\n¿Dónde estás exactamente? Así te ayudo mejor.",
+        "fecha": "2026-12-03T20:55:20.085Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM1NjQ0MzY1FQIAERgSRjNFOUExRUZDMTA2N0IxQ0U0AA=="
       }
     ],
     "paso": "conversando",
@@ -399,9 +411,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-03T20:43:34.657Z",
-      "seguimientosEnviados": 1
+      "seguimientosEnviados": 0
     }
   },
   {
