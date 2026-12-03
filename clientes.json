@@ -3,8 +3,8 @@
     "telefono": "573147703468",
     "nombre": "Díaz",
     "primerContacto": "2026-12-03T17:03:15.900Z",
-    "ultimoContacto": "2026-12-03T17:05:41.179Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-03T17:07:14.468Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,6 +80,18 @@
         "fecha": "2026-12-03T17:05:40.417Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3NzAzNDY4FQIAERgSOTM2NzhCMEE1MjNCMkU2QUEwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "206",
+        "fecha": "2026-12-03T17:07:11.817Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Dame un segundito, ¿206 es tu número celular o la dirección donde quieres el envío? \n\nPara poder dejar tu pedido listo, solo necesito que me confirmes tu nombre completo y la dirección exacta donde te lo envío. \n\n¿Me compartes esos datos para avanzar? 😊",
+        "fecha": "2026-12-03T17:07:13.714Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3NzAzNDY4FQIAERgSQzhFOERBQjVBQ0YxMkM1MEQ4AA=="
       }
     ],
     "paso": "conversando",
@@ -91,7 +103,7 @@
     "necesitaAtencion": false,
     "motivoAtencion": null,
     "pausarSeguimiento": false,
-    "esperandoDatosPedidoLibre": null,
+    "esperandoDatosPedidoLibre": "2026-12-03T17:07:14.226Z",
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": {
