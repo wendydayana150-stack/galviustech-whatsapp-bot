@@ -3414,8 +3414,8 @@
     "telefono": "573247233662",
     "nombre": "Steven Alejandro Criollo",
     "primerContacto": "2026-12-02T12:01:44.406Z",
-    "ultimoContacto": "2026-12-02T12:01:44.406Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T15:07:23.285Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3462,6 +3462,13 @@
         "fecha": "2026-12-02T14:02:52.284Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSRjlEQ0U1RUY5NTM0NDkxRURCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Steven Alejandro Criollo, sobre nuestros productos",
+        "fecha": "2026-12-03T15:07:22.306Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ3MjMzNjYyFQIAERgSOEQwMDUzRUQ2MjhCQ0FBM0U1AA=="
       }
     ],
     "paso": "conversando",
@@ -3484,10 +3491,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-02T14:02:53.309Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-3"
   },
