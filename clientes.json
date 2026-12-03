@@ -3596,8 +3596,8 @@
     "telefono": "573157332176",
     "nombre": "William Arévalo Martínez",
     "primerContacto": "2026-12-02T05:47:28.970Z",
-    "ultimoContacto": "2026-12-02T05:47:28.970Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-03T15:07:48.831Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3644,6 +3644,13 @@
         "fecha": "2026-12-02T12:02:51.300Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTU3MzMyMTc2FQIAERgSMzA3QzYyOEFGNDQ0OEJCRkU5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola William Arévalo Martínez, sobre nuestros productos",
+        "fecha": "2026-12-03T15:07:48.093Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTU3MzMyMTc2FQIAERgSQTc0RTAwRUNGREE1MDAxNDE3AA=="
       }
     ],
     "paso": "conversando",
@@ -3666,10 +3673,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-02T12:02:58.405Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-3"
   },
