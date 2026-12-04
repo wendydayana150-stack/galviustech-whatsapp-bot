@@ -623,8 +623,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T16:48:24.176Z",
-    "mensajes": 85,
+    "ultimoContacto": "2026-12-04T16:50:24.935Z",
+    "mensajes": 86,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1830,6 +1830,18 @@
         "fecha": "2026-12-04T16:48:23.154Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSQjVGMTJGQUVEMzJBMTg0NzBCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Amigo   yatusa ves. Qeu   mi Po ago.  Es el para enero. Cómo  para el. 15: de enero",
+        "fecha": "2026-12-04T16:50:21.780Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claudia, los pedidos no se apartan ni reservan para fechas futuras porque son unidades en promoción y quedan pocas.\n\nSi quieres, puedes hacer el pedido ahora y si prefieres, lo recibes y pagas cuando te llegue, sin adelantar dinero.\n\n¿Quieres que te deje el pedido listo ya para que aproveches la promoción antes de que se acabe? 😊",
+        "fecha": "2026-12-04T16:50:23.899Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSRkQyRDhGMTU4OUY4Q0M3NEZDAA=="
       }
     ],
     "paso": "conversando",
@@ -1842,7 +1854,12 @@
     "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Dónde queda eso coordinadora\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
-    "esperaCompra": null,
+    "esperaCompra": {
+      "fecha": "2027-01-01",
+      "texto": "Amigo   yatusa ves. Qeu   mi Po ago.  Es el para enero. Cómo  para el. 15: de enero",
+      "desde": "2026-12-04T16:50:21.781Z",
+      "avisado": false
+    },
     "interesColor": null,
     "anuncio": {
       "titulo": "Importech Colombia",
