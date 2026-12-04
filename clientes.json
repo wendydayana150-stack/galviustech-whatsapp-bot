@@ -3,8 +3,8 @@
     "telefono": "573243835391",
     "nombre": "Cristian Tejada",
     "primerContacto": "2026-12-04T04:17:59.677Z",
-    "ultimoContacto": "2026-12-04T04:31:07.330Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-04T04:32:39.966Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -120,6 +120,18 @@
         "fecha": "2026-12-04T04:31:06.436Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQzODM1MzkxFQIAERgSRTk0QTU4MTRBRTQwM0NDRTkzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Desde q lo tengo no e cambiado nada",
+        "fecha": "2026-12-04T04:32:36.285Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, ya sé por dónde vamos.\n\nEl módem viene con una contraseña WiFi por defecto, si quieres la modificamos sin problema cuando tengas acceso a la configuración; la forma más segura es conectarte al WiFi del módem y entrar a la IP 192.168.0.1 (o 192.168.1.1) en el navegador, con usuario y clave admin.\n\nSi esto no te deja entrar, dime: ¿qué modelo exacto es el que tienes?, y en qué municipio estás, para orientarte mejor y ayudarte a que lo configures sin líos.",
+        "fecha": "2026-12-04T04:32:39.121Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQzODM1MzkxFQIAERgSQkU2MjcxN0M5RjEyOERDNTZBAA=="
       }
     ],
     "paso": "conversando",
