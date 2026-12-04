@@ -63,8 +63,8 @@
     "telefono": "573145192516",
     "nombre": "canticusrosa5",
     "primerContacto": "2026-12-04T18:44:23.741Z",
-    "ultimoContacto": "2026-12-04T19:53:30.305Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-04T19:54:57.952Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -255,15 +255,28 @@
         "fecha": "2026-12-04T19:53:29.298Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSREVDQjZBQ0FBMDhFNkUzNDIwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3145192516",
+        "fecha": "2026-12-04T19:54:56.838Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-04T19:54:56.839Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSODc1MjMwMDBCODFBMkFFNkYwAA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "modem-portatil-5g",
       "nombreProducto": "Modem WiFi Portatil 5G",
       "precio": 199900,
       "telefono": "573145192516",
-      "nombreCliente": "Andinson Armando Canticus"
+      "nombreCliente": "Andinson Armando Canticus",
+      "celular": "3145192516"
     },
     "pausado": false,
     "etapaManual": null,
