@@ -63,8 +63,8 @@
     "telefono": "573145192516",
     "nombre": "canticusrosa5",
     "primerContacto": "2026-12-04T18:44:23.741Z",
-    "ultimoContacto": "2026-12-04T19:49:31.391Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-04T19:50:15.204Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -188,13 +188,25 @@
         "fecha": "2026-12-04T19:49:30.557Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSRjI2N0E5MDI2OUZDREJBMDI2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "El de abajo cuánto está",
+        "fecha": "2026-12-04T19:50:12.033Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El que está abajo del 4G/5G es el *Modem WiFi Portátil 5G*, que cuesta $199.900 + $26.000 de envío.\n\nTiene la ventaja de ofrecer máxima velocidad 5G donde haya buena señal, ideal para quienes quieren lo último en conexión móvil.\n\n¿Este te interesa o prefieres que te recomiende el que mejor funciona para tu zona?",
+        "fecha": "2026-12-04T19:50:14.194Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSMkQ4MzQ0RUYxNkEyM0YxMjFBAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
