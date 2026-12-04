@@ -214,8 +214,8 @@
     "telefono": "573135115284",
     "nombre": "Leidy",
     "primerContacto": "2026-12-03T23:31:51.959Z",
-    "ultimoContacto": "2026-12-03T23:41:52.282Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-04T00:53:35.569Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -275,6 +275,18 @@
         "fecha": "2026-12-04T00:43:32.770Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM1MTE1Mjg0FQIAERgSNDMxODk1Q0EyNDgwQjI3NEU2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No dejemos así muchas gracias",
+        "fecha": "2026-12-04T00:53:28.835Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias a ti por escribir, cualquier cosa aquí estaré para ayudarte cuando necesites 😊 Que tengas un buen día.",
+        "fecha": "2026-12-04T00:53:32.719Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM1MTE1Mjg0FQIAERgSODY3NDJGRDcyRThFMzIwODBEAA=="
       }
     ],
     "paso": "conversando",
@@ -285,7 +297,7 @@
     "ultimaCategoria": "reflector",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
@@ -297,9 +309,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T00:43:33.686Z"
+      "seguimientosEnviados": 0
     }
   },
   {
