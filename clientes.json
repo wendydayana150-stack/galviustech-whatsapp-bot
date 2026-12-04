@@ -3,8 +3,8 @@
     "telefono": "CO.1541926917766354",
     "nombre": "Xiomara Ibargüen",
     "primerContacto": "2026-12-04T14:43:14.129Z",
-    "ultimoContacto": "2026-12-04T14:43:14.129Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T14:44:16.757Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-04T14:43:13.050Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTU0MTkyNjkxNzc2NjM1NBUUABEYEkQxNTZFMEE2RjYwNTI1NjdGMQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cómo que con el sim?",
+        "fecha": "2026-12-04T14:44:10.292Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! El módem necesita una SIM Card de cualquier operador móvil en Colombia (Claro, Movistar, Tigo, WOM, ETB) para funcionar.\n\nCon la SIM, el módem convierte la señal celular en WiFi para que puedas conectar tus dispositivos donde estés, especialmente útil en fincas y zonas sin fibra óptica.\n\n¿En qué municipio o vereda piensas usarlo? Así te ayudo con la mejor opción para tu lugar.",
+        "fecha": "2026-12-04T14:44:15.578Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTU0MTkyNjkxNzc2NjM1NBUUABEYEjc3RDIxRjIwNjg0QTUyQjI3OQA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -52,7 +64,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573104330730",
