@@ -339,8 +339,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T15:08:01.414Z",
-    "mensajes": 19,
+    "ultimoContacto": "2026-12-04T15:08:51.294Z",
+    "mensajes": 20,
     "conversacion": [
       {
         "rol": "cliente",
@@ -637,10 +637,49 @@
         "fecha": "2026-12-04T15:08:00.429Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSN0Y0N0I2NEU2ODc4NDFCRDk2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "A como si enviarlo  como si",
+        "fecha": "2026-12-04T15:08:46.837Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-04T15:08:49.136Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSRTU3MUU5MDRGRjBCMEU5MTIxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G/5G]",
+        "fecha": "2026-12-04T15:08:49.626Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "La inversión es de $199.900, más envío GRATIS 🚚\n\nCon este módem 4G/5G tienes internet donde no llega fibra, para conectar varios dispositivos fácilmente, y llevarlo donde quieras sin complicaciones.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe ya a Campiña Real?",
+        "fecha": "2026-12-04T15:08:49.630Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSOUI2QzlDMzlDOTgwMTZDQ0Q5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre y cómo pagas, no hace falta repetirlo.\n\nSolo me falta: Cual es tu numero de celular?",
+        "fecha": "2026-12-04T15:08:50.458Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSRUFENDE0RDAzQkFGRUQ3NTQ1AA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_celular",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "573017831097",
+      "medioPago": "Bancolombia",
+      "nombreCliente": "Claudia  estre biloria castiya"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
