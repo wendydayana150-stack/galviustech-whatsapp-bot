@@ -2881,8 +2881,8 @@
     "telefono": "573107226508",
     "nombre": "Marha",
     "primerContacto": "2026-12-03T19:21:46.567Z",
-    "ultimoContacto": "2026-12-03T22:18:35.711Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-04T14:49:11.252Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -2955,6 +2955,18 @@
         "fecha": "2026-12-04T14:14:52.312Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA3MjI2NTA4FQIAERgSMzYzMjQ0Q0U0NzRGMERDQkMxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola",
+        "fecha": "2026-12-04T14:49:06.515Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! Soy Michell, ¿en qué ciudad o vereda necesitas el módem? ¿Y para qué lo usarías, trabajo, estudio, hogar o viajes? Así te recomiendo el que mejor se adapte a lo que necesitas. ¿Me cuentas?",
+        "fecha": "2026-12-04T14:49:10.132Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA3MjI2NTA4FQIAERgSNUJEQTk4MDMzQ0RGNzc5MDVEAA=="
       }
     ],
     "paso": "conversando",
@@ -2977,9 +2989,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z"
+      "seguimientosEnviados": 0
     }
   },
   {
