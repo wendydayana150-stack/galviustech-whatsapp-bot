@@ -63,8 +63,8 @@
     "telefono": "573145192516",
     "nombre": "canticusrosa5",
     "primerContacto": "2026-12-04T18:44:23.741Z",
-    "ultimoContacto": "2026-12-04T19:59:42.954Z",
-    "mensajes": 14,
+    "ultimoContacto": "2026-12-04T20:00:43.728Z",
+    "mensajes": 15,
     "conversacion": [
       {
         "rol": "cliente",
@@ -329,6 +329,25 @@
         "fecha": "2026-12-04T19:59:41.742Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSRkM2OTE4NDEwNjIxNzZERUUxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Aaa yaaa",
+        "fecha": "2026-12-04T20:00:35.284Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Quieres que te ayude a dejar el pedido listo para que lo recibas en Chical? Así puedes empezar a tener internet seguro y rápido en el panel solar.\n\n¿Me pasas tu nombre y celular para confirmar?",
+        "fecha": "2026-12-04T20:00:41.831Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSNUQ2NzAxQkMwMkE2OTEwRkQ5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre, tu celular y tu ciudad, no hace falta repetirlo.\n\nSolo me falta: En que departamento vives?",
+        "fecha": "2026-12-04T20:00:42.852Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSOTk1RTEyRkU1RDQwNjZEOTdDAA=="
       }
     ],
     "paso": "pedido_departamento",
@@ -338,7 +357,8 @@
       "precio": 199900,
       "telefono": "573145192516",
       "nombreCliente": "Andinson Armando Canticus",
-      "celular": "3145192516"
+      "celular": "3145192516",
+      "ciudad": "Partamento Chical"
     },
     "pausado": false,
     "etapaManual": null,
