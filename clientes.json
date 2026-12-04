@@ -3,8 +3,8 @@
     "telefono": "573128409338",
     "nombre": "Aldemar",
     "primerContacto": "2026-12-04T18:23:53.006Z",
-    "ultimoContacto": "2026-12-04T18:23:53.006Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T18:24:55.328Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-04T18:23:52.137Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI4NDA5MzM4FQIAERgSNjcxMkFDNDYzRkRCQzVDMUJFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "🤳🏻 Qué  en persona",
+        "fecha": "2026-12-04T18:24:48.809Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! 😊 Somos de *Espinal, Tolima* y hacemos envíos a *toda Colombia* 🚚 Te llega hasta la puerta de tu casa o a la oficina de la transportadora en tu municipio.\n\nSi prefieres pasar personalmente, somos tienda virtual, pero podemos coordinar para que, si estás cerca, puedas pasar a ver el producto.\n\n¿En qué ciudad estás para ver cómo te queda mejor la entrega? ¿Y para qué lo necesitas, para que te recomiende el mejor módem para ti?",
+        "fecha": "2026-12-04T18:24:54.479Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI4NDA5MzM4FQIAERgSMjA2OURFRTY2OTg1MENDRTU3AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/5mNsLkqBs",
       "fecha": "2026-12-04T18:23:51.180Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.1183842000893786",
