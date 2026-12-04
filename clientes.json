@@ -351,8 +351,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T15:18:24.156Z",
-    "mensajes": 22,
+    "ultimoContacto": "2026-12-04T15:18:31.601Z",
+    "mensajes": 23,
     "conversacion": [
       {
         "rol": "cliente",
@@ -712,16 +712,29 @@
         "fecha": "2026-12-04T15:18:23.282Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSNEI4QTFFMTI0RjVFM0Q3MkY3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "1047:395339",
+        "fecha": "2026-12-04T15:18:30.660Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-04T15:18:30.665Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSODEyRjY5NDQ2QTIwNUY5NEU2AA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573017831097",
       "medioPago": "Bancolombia",
-      "nombreCliente": "Claudia  estre biloria castiya"
+      "nombreCliente": "Claudia  estre biloria castiya",
+      "celular": "1047:395339"
     },
     "pausado": false,
     "etapaManual": null,
