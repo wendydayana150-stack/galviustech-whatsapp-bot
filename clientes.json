@@ -351,8 +351,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T15:18:33.985Z",
-    "mensajes": 24,
+    "ultimoContacto": "2026-12-04T15:18:37.844Z",
+    "mensajes": 25,
     "conversacion": [
       {
         "rol": "cliente",
@@ -736,6 +736,18 @@
         "fecha": "2026-12-04T15:18:32.904Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSQTEwREI3NkQzRkMxQ0RDOTQ3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Es mi número del celular",
+        "fecha": "2026-12-04T15:18:35.442Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "No reconocí ese departamento 🤔 ¿En qué departamento vives? Por ejemplo: Antioquia, Tolima o Valle del Cauca.",
+        "fecha": "2026-12-04T15:18:35.445Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSQzVFMjNENDNEMjdBQzZEMzM2AA=="
       }
     ],
     "paso": "pedido_departamento",
