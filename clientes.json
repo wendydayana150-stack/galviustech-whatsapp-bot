@@ -3906,8 +3906,8 @@
     "telefono": "573148132743",
     "nombre": "Hebert",
     "primerContacto": "2026-12-03T15:57:12.815Z",
-    "ultimoContacto": "2026-12-03T15:57:12.815Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T15:30:04.760Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3961,13 +3961,25 @@
         "fecha": "2026-12-04T14:08:30.654Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ4MTMyNzQzFQIAERgSN0Y1MDNDRDNBNDg1MzRDRTg3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola buenas",
+        "fecha": "2026-12-04T15:30:00.448Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, soy Michell de GalviusTech 😊\n\n¿En qué municipio o vereda necesitas el módem y para qué lo vas a usar? (trabajo, estudio, hogar, viajes, negocio)\n\nAsí te recomiendo el modelo ideal para ti y te cuento la inversión exacta. ¿Me cuentas?",
+        "fecha": "2026-12-04T15:30:03.648Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4MTMyNzQzFQIAERgSMkJDMTgyQjc5MUVCMjM4Q0U4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -3983,10 +3995,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-03T18:03:33.788Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-4"
   },
