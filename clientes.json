@@ -2671,8 +2671,8 @@
     "telefono": "573235644365",
     "nombre": "😒🫩",
     "primerContacto": "2026-12-03T19:36:57.307Z",
-    "ultimoContacto": "2026-12-03T20:55:37.959Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-04T14:20:50.471Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -2750,6 +2750,18 @@
         "fecha": "2026-12-04T14:14:51.271Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM1NjQ0MzY1FQIAERgSNDMwNUFDN0EyNkUxMDc0OEE3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero usted dijo que necesitaba tarjeta SIM y dónde yo estoy no hay señal",
+        "fecha": "2026-12-04T14:20:44.850Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Exacto, el módem necesita SIM de un operador móvil para funcionar porque convierte esa señal en WiFi. Si donde estás no hay señal de ningún operador, el módem no te servirá.\n\nSin embargo, si me dices dónde estás, puedo confirmar si hay cobertura mínima o si el módem se podría usar en algún punto cercano donde sí haya señal.\n\n¿Dónde exactamente estás ubicado? Así te ayudo mejor.",
+        "fecha": "2026-12-04T14:20:49.518Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM1NjQ0MzY1FQIAERgSOUYyRTE3Qjk0Q0ZGMDkyMTM5AA=="
       }
     ],
     "paso": "conversando",
@@ -2772,9 +2784,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z"
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-4"
   },
