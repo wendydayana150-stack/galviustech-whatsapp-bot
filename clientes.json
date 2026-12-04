@@ -3327,8 +3327,8 @@
     "telefono": "573127910569",
     "nombre": "Jose francisco",
     "primerContacto": "2026-12-04T01:59:40.807Z",
-    "ultimoContacto": "2026-12-04T01:59:40.807Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T23:21:20.882Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3375,13 +3375,52 @@
         "fecha": "2026-12-04T12:03:33.999Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI3OTEwNTY5FQIAERgSRjc5QjA0RUI3QUVCMTZBNTk4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Lo voy a usar en ciénaga magdalena a dos kilómetros del perímetro urbano",
+        "fecha": "2026-12-04T23:21:13.837Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-04T23:21:17.842Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3OTEwNTY5FQIAERgSNUY2RTZCOTVEQjk2RTUxMjA0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Curren 8475 (Hombre)",
+        "fecha": "2026-12-04T23:21:18.600Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3OTEwNTY5FQIAERgSQkVCOTQ2NjJDQTlFMEQ5Qzc3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G/5G, Curren 8475 (Hombre)]",
+        "fecha": "2026-12-04T23:21:19.227Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Ciénaga Magdalena. Para esa zona, te recomiendo el *Módem WiFi Portátil 4G/5G*. Funciona bien tanto en áreas con señal 4G como en donde ya hay cobertura 5G, así tienes la mejor compatibilidad y velocidad.\n\nLa inversión sería de $199.900 + $26.000 de envío, pagas al recibir y tienes garantía de 30 días.\n\nAdemás, el reloj Curren 8475 Original para Hombre está por $159.900, es elegante y resistente para el día a día.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te arme el combo modem + reloj y te lo envíe a tu dirección?",
+        "fecha": "2026-12-04T23:21:19.231Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3OTEwNTY5FQIAERgSOTU5NUUyM0FEODY5Q0Y1MTlGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-04T23:21:19.879Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI3OTEwNTY5FQIAERgSQzk1MTgzN0IxNkU0N0ZDQUNDAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -3397,10 +3436,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T12:03:37.170Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-4"
   },
