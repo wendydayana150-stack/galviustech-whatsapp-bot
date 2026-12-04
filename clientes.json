@@ -621,8 +621,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T16:32:42.321Z",
-    "mensajes": 69,
+    "ultimoContacto": "2026-12-04T16:34:55.977Z",
+    "mensajes": 70,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1622,6 +1622,18 @@
         "fecha": "2026-12-04T16:32:41.442Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSREZDNkQyRUIzMDgzMkNGNEI0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Dónde queda eso coordinadora",
+        "fecha": "2026-12-04T16:34:52.403Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claudia, la oficina de Coordinadora más cercana a La Campiña Real suele estar en el centro del municipio o una zona comercial. \n\nCuando el pedido salga, te envío la dirección exacta y el número de guía para que puedas ir sin problema.\n\n¿Quieres que te avise apenas esté listo y te paso esa info al instante?",
+        "fecha": "2026-12-04T16:34:55.185Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSQzFENjUxRkUyQ0E4MEU0MzVGAA=="
       }
     ],
     "paso": "conversando",
@@ -1631,7 +1643,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Pero dime  dónde Yolo BOi a buscar.  Yo te digo. Dónde es  donde queda\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Dónde queda eso coordinadora\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
