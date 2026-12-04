@@ -3,8 +3,8 @@
     "telefono": "573239806740",
     "nombre": "Yohana Epinayu",
     "primerContacto": "2026-12-04T12:26:06.530Z",
-    "ultimoContacto": "2026-12-04T12:26:06.530Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T12:27:11.539Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-04T12:26:05.638Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM5ODA2NzQwFQIAERgSNTc0MzFCODc1QTQ4RDU1Nzc2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y eso es recargable",
+        "fecha": "2026-12-04T12:26:56.141Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, los módems WiFi portátiles son recargables. La batería dura hasta 14 horas en uso continuo con una sola carga completa, para que puedas usarlos todo el día sin preocuparte.\n\n¿En qué zona o municipio planeas usarlo? Así te recomiendo el modelo que mejor te sirve.",
+        "fecha": "2026-12-04T12:27:10.587Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM5ODA2NzQwFQIAERgSREFCOEU1MzMxM0NDNkZBQzVCAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/5mNsLkqBs",
       "fecha": "2026-12-04T12:26:04.425Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573243835391",
