@@ -647,21 +647,9 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T17:23:35.248Z",
-    "mensajes": 120,
+    "ultimoContacto": "2026-12-04T17:23:52.587Z",
+    "mensajes": 121,
     "conversacion": [
-      {
-        "rol": "bot",
-        "texto": "Llega en 1 a 3 días hábiles después de despachado. Te llega a Campiña Real en Castilla, Bolívar, justo a la dirección que me diste.\n\nPago al recibir y con garantía de 30 días.\n\n¿Te ayudo a dejar tu pedido listo para enviar? 😊",
-        "fecha": "2026-12-04T15:24:22.318Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSMTBGN0I5NTNFMDI4RTU1NkU1AA=="
-      },
-      {
-        "rol": "cliente",
-        "texto": "Cuandoe melonbian",
-        "fecha": "2026-12-04T15:25:50.303Z"
-      },
       {
         "rol": "bot",
         "texto": "El pedido se despacha en horas de la tarde y suele llegar en 1 a 3 días hábiles después.\n\nSi confirmas hoy, el envío sale hoy mismo por la tarde.\n\n¿Quieres que te deje el pedido listo ya para que te lo envíen? 😊",
@@ -1867,6 +1855,18 @@
         "fecha": "2026-12-04T17:23:34.146Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSNDQyMUFDQ0Q4MTZFOUJBOTc1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No nada",
+        "fecha": "2026-12-04T17:23:50.329Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Listo, Claudia 😊 Quedo atenta para ayudarte cuando necesites algo más.\n\n¡Qué disfrutes mucho tu nuevo módem!",
+        "fecha": "2026-12-04T17:23:51.570Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSMzcwMTBGOEE4Q0MxMTJBNzA3AA=="
       }
     ],
     "paso": "conversando",
@@ -1877,7 +1877,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
     "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Dónde queda eso coordinadora\"",
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": {
       "fecha": "2027-01-01",
