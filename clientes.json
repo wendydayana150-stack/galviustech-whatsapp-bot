@@ -372,6 +372,13 @@
         "fecha": "2026-12-04T20:02:44.583Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSMDEwODhCQzhGNTM4QUU5MjdEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Andinson! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Andinson Armando Canticus\n✅ Cel: 3145192516\n✅ Partamento Chical\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 En que departamento vives?",
+        "fecha": "2026-12-04T20:46:37.284Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSODg4RkU4QkQ0MDQyNDFDNDZBAA=="
       }
     ],
     "paso": "pedido_departamento",
@@ -402,7 +409,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-04T20:46:39.468Z"
     }
   },
   {
@@ -450,6 +459,13 @@
         "fecha": "2026-12-04T19:46:38.454Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDI1MzQ5NzU4FQIAERgSMDdBNEVGOTU0RDJDMEExODg2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola de nuevo! 👋 ¿Pudiste decidirte?\n\n🔥 *Aprovecha la promoción*: el *30% de descuento* es por *últimos días* y *últimas unidades*, y *pagas al recibir* ✅ (lo revisas antes de pagar).\n\nY si buscas algo diferente, también tenemos estas opciones muy buenas 👇\n\n📶 *Módem WiFi portátil* 4G y 4G/5G\n🖨️ *Impresoras térmicas* (sin tinta, para negocio y estudio)\n🔥☀️ *Combo x2 Lámparas Solares Jortan 500W* con control remoto: $249.900 con *envío GRATIS*\n🆕☀️ *Reflectores solares* 100W, 500W, 1000W y 2000W (desde $138.900) con *envío GRATIS*\n💡 *Lámparas solares* con sensor de movimiento\n📹 *Cámaras de seguridad*\n⌚ *Relojes inteligentes*\n🕰️ *Relojes*\n📽️ *Proyectores*\n🎁 *Combos con descuento*\n\n¿Te dejo listo tu pedido o te muestro alguna? 😍\n\n🛍️ Catálogo con fotos y precios: https://claude.ai/artifact/92hei6649bhtiRhrzYwrdt",
+        "fecha": "2026-12-04T20:46:38.296Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDI1MzQ5NzU4FQIAERgSQjk3RDREN0FFRDAzNjY1NThEAA=="
       }
     ],
     "paso": "conversando",
@@ -473,8 +489,9 @@
     "caliente": null,
     "recordatorios": {
       "horas1": true,
-      "ultimoEnvio": "2026-12-04T19:46:40.340Z",
-      "seguimientosEnviados": 1
+      "ultimoEnvio": "2026-12-04T20:46:39.468Z",
+      "seguimientosEnviados": 2,
+      "horas3": true
     }
   },
   {
