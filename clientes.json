@@ -619,8 +619,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T16:21:35.524Z",
-    "mensajes": 61,
+    "ultimoContacto": "2026-12-04T16:22:54.081Z",
+    "mensajes": 62,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1517,6 +1517,18 @@
         "fecha": "2026-12-04T16:21:34.714Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSMUE0QzhCRDI2NEFGRTZCRDczAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Amigo Po or qei. No meyama. Ymedise. Yo lo recojo.",
+        "fecha": "2026-12-04T16:22:50.145Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claudia, tranquilo, tu pedido ya está registrado y en proceso de despacho. \n\nLlega en 1 a 3 días hábiles después de que salga, y en cuanto esté listo, te enviaré el número de guía para que lo recojas en la oficina.\n\nSi necesitas que confirme algo o quieres cambiar la fecha o lugar de recogida, me dices y lo gestiono con el equipo. ¿Quieres que te ayude con eso?",
+        "fecha": "2026-12-04T16:22:53.017Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSOEMwQ0I4QjIzNTAxRjJFQTZDAA=="
       }
     ],
     "paso": "conversando",
@@ -1525,8 +1537,8 @@
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": false,
-    "motivoAtencion": null,
+    "necesitaAtencion": true,
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Amigo Po or qei. No meyama. Ymedise. Yo lo recojo.\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
