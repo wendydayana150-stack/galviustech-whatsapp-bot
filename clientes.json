@@ -619,8 +619,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T16:22:54.081Z",
-    "mensajes": 62,
+    "ultimoContacto": "2026-12-04T16:24:36.634Z",
+    "mensajes": 63,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1529,6 +1529,18 @@
         "fecha": "2026-12-04T16:22:53.017Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSOEMwQ0I4QjIzNTAxRjJFQTZDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Por eso dime. Y yo lo recojo   dime dónde y yo. Loboiavuscar",
+        "fecha": "2026-12-04T16:24:33.182Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claudia, como estás en La Campiña Real, tu pedido queda en la oficina de la transportadora Interrapidísimo o Coordinadora más cercana a esa zona.\n\nCuando el pedido esté listo para recoger, te aviso con la dirección exacta y el número de guía para que lo puedas buscar sin problema.\n\n¿Quieres que te mantenga al tanto en este chat hasta que te confirmen todo?",
+        "fecha": "2026-12-04T16:24:35.710Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSMTgyQUZGNUI4QjdGRTM0MEYwAA=="
       }
     ],
     "paso": "conversando",
@@ -1538,7 +1550,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Amigo Po or qei. No meyama. Ymedise. Yo lo recojo.\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Por eso dime. Y yo lo recojo   dime dónde y yo. Loboiavuscar\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
