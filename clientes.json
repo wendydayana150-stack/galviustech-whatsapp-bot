@@ -63,8 +63,8 @@
     "telefono": "573145192516",
     "nombre": "canticusrosa5",
     "primerContacto": "2026-12-04T18:44:23.741Z",
-    "ultimoContacto": "2026-12-04T19:56:35.345Z",
-    "mensajes": 12,
+    "ultimoContacto": "2026-12-04T19:57:47.680Z",
+    "mensajes": 13,
     "conversacion": [
       {
         "rol": "cliente",
@@ -298,12 +298,31 @@
         "fecha": "2026-12-04T19:56:34.521Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSRDRDNkJCMDZBQkE1QzQ5QUMyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Por en Chical por la montaña para conectar en el panel solar el internet",
+        "fecha": "2026-12-04T19:57:43.022Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Perfecto! Para Chical, por la montaña, te recomiendo el *Modem WiFi Portátil 4G/5G* por $199.900 + $26.000 de envío.\n\nEs ideal porque funciona tanto en señal 4G como en 5G si hay cobertura, y tiene mejor alcance que el celular común para zonas rurales.\n\n¿Quieres que te lo deje listo para envío?",
+        "fecha": "2026-12-04T19:57:45.617Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSODUzMTAxNTA0MDhBNzdFRjQ1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre y tu celular, no hace falta repetirlo.\n\nSolo me falta: En que departamento vives?",
+        "fecha": "2026-12-04T19:57:46.508Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSRjM0NDAwRkVDRDc2OEEzN0ZGAA=="
       }
     ],
     "paso": "pedido_departamento",
     "pedido": {
-      "productoId": "modem-portatil-5g",
-      "nombreProducto": "Modem WiFi Portatil 5G",
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573145192516",
       "nombreCliente": "Andinson Armando Canticus",
@@ -311,7 +330,7 @@
     },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-portatil-5g",
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
