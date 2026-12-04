@@ -351,8 +351,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T15:18:37.844Z",
-    "mensajes": 25,
+    "ultimoContacto": "2026-12-04T15:20:12.958Z",
+    "mensajes": 26,
     "conversacion": [
       {
         "rol": "cliente",
@@ -748,9 +748,21 @@
         "fecha": "2026-12-04T15:18:35.445Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSQzVFMjNENDNEMjdBQzZEMzM2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cartagena  de indias  bolivar",
+        "fecha": "2026-12-04T15:20:11.696Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-04T15:20:11.703Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSN0U3NDcyNjNFNkIwRjhEMjVGAA=="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -758,7 +770,8 @@
       "telefono": "573017831097",
       "medioPago": "Bancolombia",
       "nombreCliente": "Claudia  estre biloria castiya",
-      "celular": "1047:395339"
+      "celular": "1047:395339",
+      "departamento": "Bolivar"
     },
     "pausado": false,
     "etapaManual": null,
