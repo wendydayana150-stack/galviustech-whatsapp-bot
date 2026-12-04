@@ -3,8 +3,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-04T16:21:08.204Z",
-    "ultimoContacto": "2026-12-04T16:21:08.204Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T16:22:35.956Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,52 @@
         "fecha": "2026-12-04T16:21:07.304Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMTQwQTdBRTJFNUZCOUQ3MzYyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "El combo en cuanto queda",
+        "fecha": "2026-12-04T16:22:29.554Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, el combo que tenemos es el COMBO Estudio y Trabajo que incluye:\n\n📶 *Modem WiFi Portatil 4G/5G* + 🖨️ *Impresora Termica Portatil Tamaño Carta NETUM*  \nPor una inversión total de *$370.000 + $26.000 de envío*. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nEs perfecto para que tengas internet estable donde sea y puedas imprimir sin depender de papelerías. ¿Quieres que te ayude a dejar tu pedido listo y te lo enviamos a tu casa o prefieres recogerlo en la transportadora?",
+        "fecha": "2026-12-04T16:22:33.383Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSNEJBMjFCMERDRDVDNDdCRUI5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Video] Mira la calidad de impresión de la NETUM 🖨️",
+        "fecha": "2026-12-04T16:22:33.867Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSOEFBQjdBMzc4MTQ0MUQ1Mzc4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-04T16:22:34.474Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSODVERDA5QjQ0RkJEODVDRTUzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Impresora NETUM",
+        "fecha": "2026-12-04T16:22:35.007Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSODgzODAwOEQ1MTU3NjFBNkVFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Impresora NETUM]",
+        "fecha": "2026-12-04T16:22:35.516Z",
+        "estado": "enviado"
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +96,10 @@
       "url": "https://fb.me/7hPcuenN7",
       "fecha": "2026-12-04T16:21:06.249Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573113375333",
