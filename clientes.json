@@ -313,6 +313,13 @@
         "fecha": "2026-12-04T14:07:20.945Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE1NTQxNjI4FQIAERgSOUY3QUM2RjcxQzI2MzUzMjNBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-04T15:16:37.568Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE1NTQxNjI4FQIAERgSRkU3MzBBRDMyQThBRDg1MEVEAA=="
       }
     ],
     "paso": "conversando",
@@ -333,7 +340,12 @@
       "url": "https://fb.me/8VtAJs0u5",
       "fecha": "2026-12-04T14:07:19.804Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-04T15:16:40.281Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573017831097",
@@ -1065,8 +1077,9 @@
     "caliente": null,
     "recordatorios": {
       "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z",
-      "seguimientosEnviados": 1
+      "ultimoEnvio": "2026-12-04T15:16:40.281Z",
+      "seguimientosEnviados": 2,
+      "horas3": true
     }
   },
   {
@@ -2356,9 +2369,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z"
+      "ultimoEnvio": "2026-12-04T15:16:40.281Z",
+      "horas3": true
     }
   },
   {
@@ -3915,9 +3929,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z"
+      "ultimoEnvio": "2026-12-04T15:16:40.281Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-4"
   },
@@ -8330,9 +8345,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-04T14:14:55.238Z"
+      "ultimoEnvio": "2026-12-04T15:16:40.281Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-4"
   },
