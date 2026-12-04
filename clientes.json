@@ -4081,8 +4081,8 @@
     "telefono": "CO.1149436371114338",
     "nombre": "Muestra Lo Tuyo",
     "primerContacto": "2026-12-03T11:58:15.859Z",
-    "ultimoContacto": "2026-12-03T11:58:15.859Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T15:10:15.580Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4129,6 +4129,13 @@
         "fecha": "2026-12-03T14:00:36.743Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE0OTQzNjM3MTExNDMzOBUUABEYEkMwNzQ3OEE3QTA4NEJERDY2OQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Muestra Lo Tuyo, sobre nuestros productos",
+        "fecha": "2026-12-04T15:10:14.488Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE0OTQzNjM3MTExNDMzOBUUABEYEkFCQTNENjU5MzE3QkQ5NEQ0MwA="
       }
     ],
     "paso": "conversando",
@@ -4151,10 +4158,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-03T14:00:37.761Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-4"
   },
