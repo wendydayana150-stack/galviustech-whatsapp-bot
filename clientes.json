@@ -3,8 +3,8 @@
     "telefono": "573138844394",
     "nombre": "Nancy",
     "primerContacto": "2026-12-04T13:30:41.167Z",
-    "ultimoContacto": "2026-12-04T13:30:41.167Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T13:31:07.417Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-04T13:30:40.274Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMUJEMjI5NTQ1REVCQTg3RkFDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "💖",
+        "fecha": "2026-12-04T13:31:03.015Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Qué lindo emoji 😄 Cuéntame, ¿dónde quieres usar el módem? ¿Para qué lo necesitas, trabajo, estudio, tu hogar o viajar? Así te ayudo a elegir el mejor para ti. ¿Me cuentas?",
+        "fecha": "2026-12-04T13:31:06.303Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMDExMUI1ODBCMTdDOUNDMkNBAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/5mNsLkqBs",
       "fecha": "2026-12-04T13:30:38.971Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573184202274",
