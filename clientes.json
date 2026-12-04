@@ -339,8 +339,8 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T15:08:51.294Z",
-    "mensajes": 20,
+    "ultimoContacto": "2026-12-04T15:10:07.417Z",
+    "mensajes": 21,
     "conversacion": [
       {
         "rol": "cliente",
@@ -669,6 +669,25 @@
         "fecha": "2026-12-04T15:08:50.458Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSRUFENDE0RDAzQkFGRUQ3NTQ1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Amigo tono tengo  la pla ta  enmano",
+        "fecha": "2026-12-04T15:10:03.942Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claudia, entiendo que no tienes el dinero en este momento.\n\nRecuerda que puedes pagar al recibir el módem, sea en efectivo o con Sistecredito a cuotas si prefieres.\n\nSolo me dices dirección y teléfono.",
+        "fecha": "2026-12-04T15:10:05.901Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSMTY0RjM1REZEMjk3OUI2RTJDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu numero de celular?",
+        "fecha": "2026-12-04T15:10:06.549Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSNERERDU0NzRGQjk5Q0M5QjdBAA=="
       }
     ],
     "paso": "pedido_celular",
