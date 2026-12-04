@@ -3,8 +3,8 @@
     "telefono": "573243835391",
     "nombre": "Cristian Tejada",
     "primerContacto": "2026-12-04T04:17:59.677Z",
-    "ultimoContacto": "2026-12-04T04:17:59.677Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-04T04:18:38.304Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -17,6 +17,18 @@
         "fecha": "2026-12-04T04:17:58.616Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQzODM1MzkxFQIAERgSMUE0QUVGMDJCMDBBMDA4ODUxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Chica quiero cambiarle la contraseña q mi módem como ago",
+        "fecha": "2026-12-04T04:18:31.325Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, para cambiar la contraseña del módem WiFi portátil 4G/5G debes conectarte al WiFi del módem, abrir el navegador y entrar a la IP que trae el equipo en la guía o etiqueta (usualmente 192.168.0.1 o 192.168.1.1). Ahí te piden usuario y clave (suelen ser admin/admin). En el menú de configuración puedes cambiar el nombre y la contraseña del WiFi. \n\n¿Quieres te ayude con más detalles o prefieres que te guíe paso a paso? ¿En qué municipio usas el módem?",
+        "fecha": "2026-12-04T04:18:37.257Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQzODM1MzkxFQIAERgSQTBCNEYyQzI3RDVEMTg1MzYyAA=="
       }
     ],
     "paso": "conversando",
@@ -32,7 +44,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573116936055",
