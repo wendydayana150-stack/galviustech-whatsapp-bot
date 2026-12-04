@@ -1311,8 +1311,8 @@
     "telefono": "CO.2639184686560771",
     "nombre": "EdicksonBorgesDelCampo🪖🫡🐮",
     "primerContacto": "2026-12-03T22:05:31.586Z",
-    "ultimoContacto": "2026-12-04T12:58:28.910Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-04T12:58:46.974Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1371,13 +1371,41 @@
         "fecha": "2026-12-04T12:58:27.662Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMjYzOTE4NDY4NjU2MDc3MRUUABEYEjA3Q0YyQUNCRTdCQjBENjdBNQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] Skmei Black Malla",
+        "fecha": "2026-12-04T12:58:44.580Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Skmei Black Malla",
+        "fecha": "2026-12-04T12:58:44.581Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjYzOTE4NDY4NjU2MDc3MRUUABEYEjc2NURBNzMyRUNDMDc1Q0JEMwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "*Reloj Skmei Minimalista Black Edition (malla metálica)*\n💰 *$ 164.900* ya con *30% de descuento* 🔥\n🚚 Envío $26.000 y *pagas al recibir*\n🎨 Colores: Negro",
+        "fecha": "2026-12-04T12:58:45.297Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjYzOTE4NDY4NjU2MDc3MRUUABEYEjUzRURERUM3QTI2NzMwMzQyNQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver la tienda]",
+        "fecha": "2026-12-04T12:58:45.899Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjYzOTE4NDY4NjU2MDc3MRUUABEYEkU2N0YwMTQzMkY5OTU0Q0Y3RQA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "confirmar_producto",
+    "pedido": {
+      "productoId": "reloj-skmei-minimalista-black-edition-malla"
+    },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "reloj-skmei-minimalista-black-edition-malla",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
