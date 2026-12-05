@@ -3059,8 +3059,8 @@
     "telefono": "573138844394",
     "nombre": "Nancy",
     "primerContacto": "2026-12-04T13:30:41.167Z",
-    "ultimoContacto": "2026-12-05T15:06:49.351Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-05T15:07:17.673Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3119,13 +3119,59 @@
         "fecha": "2026-12-05T15:06:48.390Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSQjcxMTQwOTZFODkxRjczRkI2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "QPN",
+        "fecha": "2026-12-05T15:07:08.832Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-05T15:07:14.105Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMEM1N0JCQ0ZEMTVENUIwNDYyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-05T15:07:14.846Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMDQyNjdBNDZFMkY4MDlFNUU3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 5G",
+        "fecha": "2026-12-05T15:07:15.435Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMDE2N0ZCNDRCMkZBMzM0NjBBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G, Modem 4G/5G, Modem 5G]",
+        "fecha": "2026-12-05T15:07:15.842Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! Aquí te va:\n\n📶 *Módem WiFi Portátil 4G* por $199.900 con envío GRATIS. Tiene conexión 4G, permite conectar hasta 10 dispositivos, es fácil de usar y perfecto para fincas, veredas, viajes y trabajo sin depender de fibra óptica.\n\n📶 *Módem WiFi Portátil 4G/5G* por $199.900 + $26.000 envío. Con tecnología 4G/5G, ideal para zonas con señal 4G o 5G, conecta celulares, computadoras y tablets.\n\n📶 *Módem WiFi Portátil 5G* por $199.900 + $26.000 envío. Máxima velocidad 5G, ideal si en tu zona hay buena cobertura 5G, para mantener tu conexión rápida en casa, trabajo o viajes.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿En qué lugar lo usarías principalmente para recomendarte el mejor? 😊",
+        "fecha": "2026-12-05T15:07:15.858Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMTEwOTk0OTUwRTYxMjNFOEFCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-05T15:07:16.395Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSMEVGM0E4MkREMjJEOTE5MjVGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
