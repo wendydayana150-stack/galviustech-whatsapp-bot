@@ -1497,8 +1497,8 @@
     "telefono": "573122054514",
     "nombre": "kelly contrela",
     "primerContacto": "2026-12-04T14:26:29.305Z",
-    "ultimoContacto": "2026-12-04T14:26:29.305Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-05T15:05:58.937Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1538,6 +1538,13 @@
         "fecha": "2026-12-04T15:26:37.455Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTIyMDU0NTE0FQIAERgSNTBERkQ1MTYxNzE0QzY4RTM5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola kelly contrela, sobre nuestros productos",
+        "fecha": "2026-12-05T15:05:57.577Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTIyMDU0NTE0FQIAERgSMEExRjI3MjUyMjU5ODMyNTgzAA=="
       }
     ],
     "paso": "conversando",
@@ -1555,10 +1562,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T16:26:37.568Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
