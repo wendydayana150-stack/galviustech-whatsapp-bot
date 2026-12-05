@@ -3059,8 +3059,8 @@
     "telefono": "573138844394",
     "nombre": "Nancy",
     "primerContacto": "2026-12-04T13:30:41.167Z",
-    "ultimoContacto": "2026-12-04T13:31:21.059Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-05T15:06:49.351Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3112,6 +3112,13 @@
         "fecha": "2026-12-04T14:34:48.943Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSODMwRUJFRkY4MTdFOEY0ODY0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Nancy, sobre nuestros productos",
+        "fecha": "2026-12-05T15:06:48.390Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4ODQ0Mzk0FQIAERgSQjcxMTQwOTZFODkxRjczRkI2AA=="
       }
     ],
     "paso": "conversando",
@@ -3134,10 +3141,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T15:36:38.462Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
