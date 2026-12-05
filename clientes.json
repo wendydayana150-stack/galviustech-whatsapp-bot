@@ -1570,8 +1570,8 @@
     "telefono": "573147764685",
     "nombre": "Pinedo Ipuana",
     "primerContacto": "2026-12-04T14:21:14.105Z",
-    "ultimoContacto": "2026-12-04T14:21:14.105Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-05T15:06:11.628Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1611,6 +1611,13 @@
         "fecha": "2026-12-04T15:26:38.364Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3NzY0Njg1FQIAERgSQTY0QkREQTUwRTVENjY0QzIxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Pinedo Ipuana, sobre nuestros productos",
+        "fecha": "2026-12-05T15:06:10.540Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3NzY0Njg1FQIAERgSMzI1MjQyMThCMUQwQTQ4MEY4AA=="
       }
     ],
     "paso": "conversando",
@@ -1633,10 +1640,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T16:26:37.568Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
