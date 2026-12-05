@@ -569,6 +569,13 @@
         "fecha": "2026-12-04T20:46:37.284Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSODg4RkU4QkQ0MDQyNDFDNDZBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "🚨 ¡Hola! 😊 Tenemos pendiente tu pedido de *GALVIUSTECH*.\n\n¡No queremos que te quedes sin tu *MODEM WIFI PORTATIL 4G/5G* 📶🔥\n\nEstamos organizando los pedidos y quedan las *últimas unidades* disponibles.\n\n🎁 Recuerda que tienes:\n🚚 *ENVÍO A TODA COLOMBIA.*\n💵 *PAGO CONTRAENTREGA.*\n📦 Recibes y pagas al momento de la entrega.\n\n¡Aprovecha la disponibilidad actual!\n\nSolo necesitamos tus datos para dejar tu pedido listo. ❤️\n\n¿Te enviamos tu *Módem*?\n\n👉 En que departamento vives?",
+        "fecha": "2026-12-05T14:10:57.566Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1MTkyNTE2FQIAERgSMEFFOTlFMzE2RkM2RDJCRUQ3AA=="
       }
     ],
     "paso": "pedido_departamento",
@@ -599,9 +606,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-04T20:46:39.468Z"
+      "ultimoEnvio": "2026-12-05T14:11:00.341Z",
+      "horas1": true
     }
   },
   {
@@ -6464,6 +6472,13 @@
         "fecha": "2026-12-04T16:16:38.795Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQ1NDcyNjYwFQIAERgSMDZFRTVCNjlDMDNEMzlCMjMxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-05T14:10:59.258Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQ1NDcyNjYwFQIAERgSMkE5ODU3ODIxNkIxNDk2MzQyAA=="
       }
     ],
     "paso": "conversando",
@@ -6486,7 +6501,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-05T14:11:00.341Z"
     },
     "escasezFecha": "2026-12-4"
   },
