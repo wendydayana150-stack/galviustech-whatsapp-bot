@@ -2981,8 +2981,8 @@
     "telefono": "CO.3220453711497792",
     "nombre": "Dinny",
     "primerContacto": "2026-12-04T13:36:25.735Z",
-    "ultimoContacto": "2026-12-04T13:36:25.735Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-05T15:06:36.712Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3022,6 +3022,13 @@
         "fecha": "2026-12-04T14:44:48.538Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMzIyMDQ1MzcxMTQ5Nzc5MhUUABEYEjJBQTU3NTQ2QkYwMzcwM0Y5QQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Dinny, sobre nuestros productos",
+        "fecha": "2026-12-05T15:06:35.835Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMzIyMDQ1MzcxMTQ5Nzc5MhUUABEYEkY0QTE4MTdCMkQ0QzQ2MzVDOQA="
       }
     ],
     "paso": "conversando",
@@ -3044,10 +3051,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T15:46:40.196Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
