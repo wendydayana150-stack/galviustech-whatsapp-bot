@@ -3149,8 +3149,8 @@
     "telefono": "573184202274",
     "nombre": "Arboleda",
     "primerContacto": "2026-12-04T13:29:16.737Z",
-    "ultimoContacto": "2026-12-04T13:29:16.737Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-05T15:07:02.205Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3190,6 +3190,13 @@
         "fecha": "2026-12-04T14:34:50.374Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg0MjAyMjc0FQIAERgSQ0VBRjEyMzNGOTQ5RUVDN0UxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Arboleda, sobre nuestros productos",
+        "fecha": "2026-12-05T15:07:01.018Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg0MjAyMjc0FQIAERgSMTYxQUEyMzEzMkYzQzA1MjNDAA=="
       }
     ],
     "paso": "conversando",
@@ -3207,10 +3214,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T15:36:38.462Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
