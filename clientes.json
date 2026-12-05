@@ -3222,8 +3222,8 @@
     "telefono": "CO.1703098548066700",
     "nombre": "mis hijos son los mejores",
     "primerContacto": "2026-12-04T13:26:26.345Z",
-    "ultimoContacto": "2026-12-04T13:26:26.345Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-05T15:07:15.317Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3263,6 +3263,13 @@
         "fecha": "2026-12-04T14:34:51.313Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTcwMzA5ODU0ODA2NjcwMBUUABEYEkJCREJBMTRCNTgyRDRERkE3NgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola mis hijos son los mejores, sobre nuestros productos",
+        "fecha": "2026-12-05T15:07:14.440Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTcwMzA5ODU0ODA2NjcwMBUUABEYEkQ1NDk3QzkxN0ZDN0Q2MTI2RAA="
       }
     ],
     "paso": "conversando",
@@ -3285,10 +3292,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-04T15:36:38.462Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-5"
   },
