@@ -63,8 +63,8 @@
     "telefono": "573123164207",
     "nombre": "Maria",
     "primerContacto": "2026-12-06T02:52:28.788Z",
-    "ultimoContacto": "2026-12-06T02:52:28.788Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-06T03:02:29.127Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -110,6 +110,13 @@
         "fecha": "2026-12-06T02:52:27.982Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTIzMTY0MjA3FQIAERgSMUZGNTc2Mjg1ODA5QzlGNzFEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te gustó alguna de las opciones del catálogo? 😊 Cuéntame cuál te llamó la atención y te ayudo con tu pedido. Pagas cuando lo recibes en tu casa 🚚",
+        "fecha": "2026-12-06T03:02:27.982Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTIzMTY0MjA3FQIAERgSMTU2MUVEMDdCNTAxNDYyQjhFAA=="
       }
     ],
     "paso": "conversando",
@@ -130,7 +137,10 @@
       "url": "https://fb.me/53bLes4lX",
       "fecha": "2026-12-06T02:52:25.820Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573148651022",
