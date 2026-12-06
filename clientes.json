@@ -247,8 +247,8 @@
     "telefono": "573148651022",
     "nombre": "olveiroramosperez",
     "primerContacto": "2026-12-05T21:39:14.455Z",
-    "ultimoContacto": "2026-12-05T21:39:14.455Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-06T15:54:16.190Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -289,13 +289,59 @@
         "fecha": "2026-12-06T14:04:04.904Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSODFBQkE1MzI3RjVCNUI5NTdCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si claro mándame fotos y precio",
+        "fecha": "2026-12-06T15:54:11.894Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos solicitadas]",
+        "fecha": "2026-12-06T15:54:11.915Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-06T15:54:11.915Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSMEI1QjA2NDdDMjM2RTE0MjQ4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-06T15:54:12.794Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSODg2NzU2NTFFNDMxNjM4NzE4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-06T15:54:13.454Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSNTlGNkEyQkVDMTZBOUNFMzk3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-06T15:54:14.163Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSNDhCNTcwMURENTA1MDhDODRDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Ahí tienes las fotos! 📸 🔥 Ya con 30% de descuento.\n¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-06T15:54:14.946Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjUxMDIyFQIAERgSOUE2Q0UxRkNCRjg0ODUyMTA2AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": null,
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -306,10 +352,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-05T23:43:36.271Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-6"
   },
