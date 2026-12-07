@@ -3,8 +3,8 @@
     "telefono": "573019999255",
     "nombre": "TM😘ZORAIDA😘",
     "primerContacto": "2026-12-07T05:56:53.380Z",
-    "ultimoContacto": "2026-12-07T06:05:31.884Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-07T06:05:53.498Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -185,16 +185,29 @@
         "fecha": "2026-12-07T06:05:31.138Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE5OTk5MjU1FQIAERgSQjhGQTkxMjFBQ0VFRjZGMUVGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3019999255",
+        "fecha": "2026-12-07T06:05:52.599Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-07T06:05:52.601Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE5OTk5MjU1FQIAERgSMjE2NTNDMDRDN0QyN0IyOTBDAA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573019999255",
       "departamento": "Vichada",
-      "nombreCliente": "Entonces seguimos"
+      "nombreCliente": "Entonces seguimos",
+      "celular": "3019999255"
     },
     "pausado": false,
     "etapaManual": null,
