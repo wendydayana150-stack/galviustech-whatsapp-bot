@@ -534,8 +534,8 @@
     "telefono": "CO.2299158424001414",
     "nombre": "Jol Frey R’M",
     "primerContacto": "2026-12-07T12:31:12.737Z",
-    "ultimoContacto": "2026-12-07T12:39:21.471Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-07T15:55:50.484Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -599,6 +599,18 @@
         "fecha": "2026-12-07T13:48:36.105Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMjI5OTE1ODQyNDAwMTQxNBUUABEYEkNDMjYzRjY2N0RGMzg5RkQ3RAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola y no tiene algún dispositivo que sea la señal satélital",
+        "fecha": "2026-12-07T15:55:44.776Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, por ahora en GalviusTech no manejamos dispositivos de internet satelital, solo módems que usan SIM de operadores móviles como Claro, Movistar, Tigo o WOM.\n\nSi buscas internet en zona sin señal móvil, el módem no es opción; sin embargo, tenemos otros productos como impresoras portátiles, cámaras y lámparas solares que pueden ayudarte en tu lugar.\n\n¿Quieres que te muestre alguna de esas opciones? 📶🖨️📹💡",
+        "fecha": "2026-12-07T15:55:49.473Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjI5OTE1ODQyNDAwMTQxNBUUABEYEjM4NDgyQzUyNTU1NkNBOTA4RAA="
       }
     ],
     "paso": "conversando",
@@ -624,10 +636,7 @@
       "texto": "Estoy ubicado en el sur de bolívar y estoy en un lugar donde no hay ningún tipo de señal solo señal satelital osa por ST"
     },
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T14:52:26.126Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
