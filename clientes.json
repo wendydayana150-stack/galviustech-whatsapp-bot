@@ -3,8 +3,8 @@
     "telefono": "573176904832",
     "nombre": "Alexander Márquez 🥁🥁",
     "primerContacto": "2026-12-07T02:35:37.538Z",
-    "ultimoContacto": "2026-12-07T02:35:37.538Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T02:36:27.132Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-07T02:35:36.683Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSMDA1OTYwMjNGQjgzQUJGN0M2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Un reloj quiero",
+        "fecha": "2026-12-07T02:36:26.199Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio lista: Relojes]",
+        "fecha": "2026-12-07T02:36:26.201Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSODhERDQ4REQ2MjNEM0FCNzNEAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/8t8ACVPBn",
       "fecha": "2026-12-07T02:35:35.463Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573128747446",
