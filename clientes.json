@@ -3,8 +3,8 @@
     "telefono": "573226638420",
     "nombre": "Santiago",
     "primerContacto": "2026-12-07T01:46:04.667Z",
-    "ultimoContacto": "2026-12-07T01:50:47.823Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-07T01:51:35.849Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -99,6 +99,25 @@
         "fecha": "2026-12-07T01:50:46.937Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSRkJCREE1OTBGOTdENjg4RjVDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ya enseguida te envío todos los datos correctos",
+        "fecha": "2026-12-07T01:51:32.600Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, quedo atenta para recibirlos y dejar tu pedido listo apenas los tengas.",
+        "fecha": "2026-12-07T01:51:34.186Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSNTEzMEY4QkExOUE5RjZBRTY3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-07T01:51:34.817Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSMDI0NkFBMTQ5NERGMzVERDNCAA=="
       }
     ],
     "paso": "pedido_nombre",
