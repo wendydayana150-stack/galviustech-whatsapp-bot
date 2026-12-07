@@ -3,8 +3,8 @@
     "telefono": "573124701005",
     "nombre": "H.F.j Y.K.s.j.l,,E.M.j.m",
     "primerContacto": "2026-12-07T13:17:25.320Z",
-    "ultimoContacto": "2026-12-07T13:19:45.782Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-07T13:19:56.536Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -92,6 +92,18 @@
         "fecha": "2026-12-07T13:19:44.857Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSMkM0ODI4RDMxNjVFNUNDOTVFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Muchas gracias",
+        "fecha": "2026-12-07T13:19:54.035Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias a ti por escribirme 😊 Cuando decidas, aquí estaré para ayudarte con el módem 4G/5G que necesitas.\n\n¿Quieres que te deje el precio y beneficios otra vez por si decides más adelante?",
+        "fecha": "2026-12-07T13:19:55.819Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSNjA0MDgxQ0M4MEJDODc4QzcyAA=="
       }
     ],
     "paso": "conversando",
@@ -102,7 +114,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": {
       "fecha": "2026-12-11",
