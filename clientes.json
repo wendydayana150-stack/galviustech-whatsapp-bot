@@ -63,8 +63,8 @@
     "telefono": "573042437771",
     "nombre": "Jaider",
     "primerContacto": "2026-12-07T18:45:39.616Z",
-    "ultimoContacto": "2026-12-07T19:05:48.292Z",
-    "mensajes": 12,
+    "ultimoContacto": "2026-12-07T19:05:57.078Z",
+    "mensajes": 13,
     "conversacion": [
       {
         "rol": "cliente",
@@ -250,6 +250,25 @@
         "fecha": "2026-12-07T19:05:47.576Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSNUQ2QjUzMzgyNzRBNkRGMkEwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuando llega",
+        "fecha": "2026-12-07T19:05:54.548Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El pedido llega en 1 a 3 días hábiles después de ser despachado.",
+        "fecha": "2026-12-07T19:05:56.105Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSOEUyMDU3NjFDNUZDRDJEQ0Q1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu numero de celular?",
+        "fecha": "2026-12-07T19:05:56.484Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSOEJEQjlFNThEQjhGMDNENzE5AA=="
       }
     ],
     "paso": "pedido_celular",
