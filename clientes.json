@@ -3,8 +3,8 @@
     "telefono": "573502313047",
     "nombre": "Andres Guerrero",
     "primerContacto": "2026-12-07T12:11:31.368Z",
-    "ultimoContacto": "2026-12-07T12:11:31.368Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T12:19:17.052Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-07T12:11:30.529Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczNTAyMzEzMDQ3FQIAERgSOTRBRDQ4QkZCQjA4REJERUU1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Orito Putumayo vivo",
+        "fecha": "2026-12-07T12:19:11.500Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, gracias por el dato. En Orito Putumayo, lo ideal es el *Modem WiFi Portátil 4G/5G* porque tiene la ventaja de captar señal 4G y 5G, funcionando bien en zonas donde puede haber 4G sin 5G aún.\n\nLa inversión sería de $199.900 + $26.000 de envío. \n\nCon este equipo puedes conectar varios dispositivos, trabajar o estudiar sin problema, y llevar tu internet a donde vayas. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Lo necesitas para trabajo, estudio, tu negocio o para la casa?",
+        "fecha": "2026-12-07T12:19:15.617Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczNTAyMzEzMDQ3FQIAERgSMkEyMjVEQ0UyRjkyRTI0QjQyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-07T12:19:16.290Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczNTAyMzEzMDQ3FQIAERgSQjJCQzdGRTkyQzBBNTM5QURCAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://www.instagram.com/p/DfV1zodMh50/",
       "fecha": "2026-12-07T12:11:29.528Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573105971402",
