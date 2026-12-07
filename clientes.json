@@ -63,8 +63,8 @@
     "telefono": "573042437771",
     "nombre": "Jaider",
     "primerContacto": "2026-12-07T18:45:39.616Z",
-    "ultimoContacto": "2026-12-07T19:03:51.302Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-07T19:04:19.246Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -226,6 +226,18 @@
         "fecha": "2026-12-07T19:03:50.094Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSMTY3NDFFNjQxN0JENDNCMzhGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Sí",
+        "fecha": "2026-12-07T19:04:15.213Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por confiar en GalviusTech 🤗 Para dejar tu pedido listo solo necesito que me indiques ciudad o municipio y dirección exacta donde quieres que te lo enviemos. \n¿Me la puedes enviar?",
+        "fecha": "2026-12-07T19:04:18.520Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSREE0RDVBODY2QkEyRTJGODdCAA=="
       }
     ],
     "paso": "pedido_celular",
