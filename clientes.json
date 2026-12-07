@@ -377,6 +377,13 @@
         "fecha": "2026-12-07T01:52:00.387Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSRUE3N0YzNTIwMzE3Qjg1OUZEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Antioquia\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-07T02:28:34.989Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSOTZENjUyMzE5MzlENDhEQkE3AA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -405,7 +412,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-07T02:28:36.036Z"
     }
   },
   {
