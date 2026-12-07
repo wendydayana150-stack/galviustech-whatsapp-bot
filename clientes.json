@@ -2946,8 +2946,8 @@
     "telefono": "573234018117",
     "nombre": "alejo12345😃😃😃",
     "primerContacto": "2026-12-07T02:42:39.710Z",
-    "ultimoContacto": "2026-12-07T02:42:46.167Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-07T22:43:22.720Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3006,13 +3006,45 @@
         "fecha": "2026-12-07T12:08:37.980Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSMjNGQzgwMjgyM0Y3NDlEMUNEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola. ¿Puedes darme más información sobre COMBO, Modem + Reloj",
+        "fecha": "2026-12-07T22:43:17.720Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-07T22:43:21.168Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSMzQ2OTJDNjJFNjJGMTFFQjYwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G/5G]",
+        "fecha": "2026-12-07T22:43:21.656Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, el combo Modem + Reloj de GalviusTech tiene un precio de $279.900 + $26.000 de envío y es una inversión que te ofrece internet propio y comodidad de un buen reloj.\n\nEl módem WiFi portátil 4G/5G te da internet estable donde no llega la fibra, conecta varios dispositivos y es fácil de transportar.\n\nEl reloj inteligente te ayuda a organizar tu día, controlar tus actividades y complementar tu estilo.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Me cuentas en qué ciudad o vereda lo usarías y para qué principalmente? Así te confirmo que es la mejor opción para ti.",
+        "fecha": "2026-12-07T22:43:21.661Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSNjRENkMxNDYzRDVGODExMkM1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-07T22:43:22.052Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSNUNBOEIyNkYxRTFDOEIyOEJFAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -3028,10 +3060,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T12:08:45.647Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-7"
   },
