@@ -3,8 +3,8 @@
     "telefono": "573176904832",
     "nombre": "Alexander Márquez 🥁🥁",
     "primerContacto": "2026-12-07T02:35:37.538Z",
-    "ultimoContacto": "2026-12-07T02:37:11.626Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-07T02:37:29.786Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,13 +80,41 @@
         "fecha": "2026-12-07T02:37:10.774Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSNjRDNjI0RDdCQzAyRkEwODhEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] Curren 8475 (Hombre)",
+        "fecha": "2026-12-07T02:37:27.772Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Curren 8475 (Hombre)",
+        "fecha": "2026-12-07T02:37:27.773Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSNzFDOUVENjU4NzlCMjU3ODAxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "*Reloj Curren 8475 Original Para Hombre*\n💰 *$ 159.900* ya con *30% de descuento* 🔥\n✅ Diseño deportivo negro mate con detalles en verde\n✅ Cronógrafo funcional\n✅ Caja y correa metálica resistente\n🚚 Envío $26.000 y *pagas al recibir*",
+        "fecha": "2026-12-07T02:37:28.317Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSQUMzNjcxQTM2OEZBNjA1MzhCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver la tienda]",
+        "fecha": "2026-12-07T02:37:28.921Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSRUE5QTg3QzQ1Qjk0NUFGOTRCAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "confirmar_producto",
+    "pedido": {
+      "productoId": "reloj-curren-8475-original-para-hombre"
+    },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "reloj-curren-8475-original-para-hombre",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
