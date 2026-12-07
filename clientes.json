@@ -3,8 +3,8 @@
     "telefono": "573042437771",
     "nombre": "Jaider",
     "primerContacto": "2026-12-07T18:45:39.616Z",
-    "ultimoContacto": "2026-12-07T18:45:39.616Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T18:45:46.974Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-07T18:45:38.368Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSMkI3NDREMUI5RDMwM0IwQTE2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuánto  vale",
+        "fecha": "2026-12-07T18:45:42.284Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem WiFi portátil que mejor se adapta para la mayoría de zonas es el 4G/5G, que aprovecha que funciona con ambas señales y así tienes conexión aunque solo haya 4G o ya haya 5G disponible.\n\nCon éste tienes internet donde quieras, para conectar varios dispositivos a la vez (celular, compu, tablet), y es fácil de llevar para viajar o usar en finca o negocio.\n\nLa inversión sería de *$199.900 + $26.000 de envío*, y pagas al recibir con garantía de 30 días. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿En qué municipio o vereda lo usarías para ayudarte mejor?",
+        "fecha": "2026-12-07T18:45:45.810Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSOEE4NUM3MDNGQ0VDMDU2RTA3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-07T18:45:46.303Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSODAyRTE5RTQ2MjZCRTI0NjU4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/bW33CuwEq",
       "fecha": "2026-12-07T18:45:37.503Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573242926628",
