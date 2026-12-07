@@ -3985,16 +3985,9 @@
     "telefono": "573017831097",
     "nombre": "Claudia Esther Viloria",
     "primerContacto": "2026-12-04T13:52:50.231Z",
-    "ultimoContacto": "2026-12-04T18:25:08.784Z",
-    "mensajes": 134,
+    "ultimoContacto": "2026-12-07T15:39:41.202Z",
+    "mensajes": 135,
     "conversacion": [
-      {
-        "rol": "bot",
-        "texto": "Claudia, la cuota depende del cupo y plazo que te apruebe Sistecredito, no puedo darte un número exacto, porque lo decide tu banco.\n\nPero la inversión total es $199.900 con envío GRATIS, y si pagas a una cuota, sería ese valor completo; si más cuotas, se divide según lo que aprueben.\n\n¿Quieres que te deje el pedido listo para que aproveches el precio y lo uses ya? 😊",
-        "fecha": "2026-12-04T15:39:53.921Z",
-        "estado": "enviado",
-        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSM0REMEFGNDg2Njg1NTk5OUEwAA=="
-      },
       {
         "rol": "cliente",
         "texto": "2600",
@@ -5206,16 +5199,23 @@
         "fecha": "2026-12-04T18:25:07.779Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSNDJFRjU4RTVCRjZFQkQ1MUUzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola buen dia",
+        "fecha": "2026-12-07T15:39:40.336Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3ODMxMDk3FQIAERgSRjRFOTFERTI4NTVFQTkzOEUyAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
-    "pausado": false,
+    "pausado": true,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Dónde queda eso coordinadora\"",
+    "necesitaAtencion": false,
+    "motivoAtencion": null,
     "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": {
