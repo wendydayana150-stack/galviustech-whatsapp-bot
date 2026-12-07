@@ -3,8 +3,8 @@
     "telefono": "573246626131",
     "nombre": "auto motor",
     "primerContacto": "2026-12-07T23:50:13.183Z",
-    "ultimoContacto": "2026-12-07T23:55:58.540Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-07T23:59:46.597Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -87,6 +87,18 @@
         "fecha": "2026-12-07T23:55:57.811Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSMjg1RjFGNTg5MkRBNjdGNzQ4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y para recibirlo acá en Medellín cuánto se demora el envío",
+        "fecha": "2026-12-07T23:59:43.466Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Llega en 1 día hábil después de despachar el pedido a Medellín.\n\nEl envío para el módem 4G/5G es de $26.000 adicional al precio, que sería *$199.900 + $26.000 de envío*.\n\n¿Quieres que te deje el pedido listo con envío a Medellín?",
+        "fecha": "2026-12-07T23:59:45.491Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSM0ExNTA2MUZEOTg4NUE2NjQzAA=="
       }
     ],
     "paso": "conversando",
@@ -102,7 +114,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-07T23:59:43.466Z",
+      "texto": "Y para recibirlo acá en Medellín cuánto se demora el envío"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
