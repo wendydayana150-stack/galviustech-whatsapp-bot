@@ -3,8 +3,8 @@
     "telefono": "573176904832",
     "nombre": "Alexander Márquez 🥁🥁",
     "primerContacto": "2026-12-07T02:35:37.538Z",
-    "ultimoContacto": "2026-12-07T02:37:29.786Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-07T02:37:53.311Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -106,9 +106,21 @@
         "fecha": "2026-12-07T02:37:28.921Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSRUE5QTg3QzQ1Qjk0NUFGOTRCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] Ver la tienda",
+        "fecha": "2026-12-07T02:37:52.396Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio menu de la tienda]",
+        "fecha": "2026-12-07T02:37:52.396Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSOUNDMjM0M0ZFNEY5ODU1MjAyAA=="
       }
     ],
-    "paso": "confirmar_producto",
+    "paso": "conversando",
     "pedido": {
       "productoId": "reloj-curren-8475-original-para-hombre"
     },
