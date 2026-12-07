@@ -3,8 +3,8 @@
     "telefono": "573019999255",
     "nombre": "TM😘ZORAIDA😘",
     "primerContacto": "2026-12-07T05:56:53.380Z",
-    "ultimoContacto": "2026-12-07T06:06:43.886Z",
-    "mensajes": 13,
+    "ultimoContacto": "2026-12-07T06:07:42.622Z",
+    "mensajes": 14,
     "conversacion": [
       {
         "rol": "cliente",
@@ -209,9 +209,21 @@
         "fecha": "2026-12-07T06:06:42.784Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE5OTk5MjU1FQIAERgSRUYwNTdGMTBGMDE4RTY5RTFGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "A bueno lo recibo en contra entrga",
+        "fecha": "2026-12-07T06:07:41.652Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-07T06:07:41.655Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE5OTk5MjU1FQIAERgSRUFGRDQyNUEzODgwOUFGNDYxAA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -219,7 +231,8 @@
       "telefono": "573019999255",
       "departamento": "Vichada",
       "nombreCliente": "Entonces seguimos",
-      "celular": "3019999255"
+      "celular": "3019999255",
+      "ciudad": "A bueno lo recibo en contra entrga"
     },
     "pausado": false,
     "etapaManual": null,
