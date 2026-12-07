@@ -300,6 +300,13 @@
         "fecha": "2026-12-07T19:06:30.863Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSMkQ2ODRERDJEREFGNTQzOUJFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Lla! 😊 Tu *Modem 4G* ya está *casi listo para despachar* 🚚\n\n✅ lla digo la dirección\n\n💰 *$ 199.900* con *envío GRATIS* 🚚 · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu numero de celular?",
+        "fecha": "2026-12-07T19:43:06.850Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSQjRGNjJFOEZBQ0Q3NzA0NzEzAA=="
       }
     ],
     "paso": "pedido_celular",
@@ -331,7 +338,9 @@
       "texto": "Cuando llega"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-07T19:43:08.624Z"
     }
   },
   {
@@ -372,6 +381,13 @@
         "fecha": "2026-12-07T18:39:54.220Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQyOTI2NjI4FQIAERgSQzNENDc2MjhDQ0ZFMjUzRTcwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-07T19:43:07.788Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQyOTI2NjI4FQIAERgSMUQ4Q0FBRUEwOEJGMENCN0JCAA=="
       }
     ],
     "paso": "conversando",
@@ -394,7 +410,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-07T19:43:08.624Z"
     }
   },
   {
