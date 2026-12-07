@@ -3225,8 +3225,8 @@
     "telefono": "573005428994",
     "nombre": "Yoldris",
     "primerContacto": "2026-12-06T11:18:28.717Z",
-    "ultimoContacto": "2026-12-06T11:18:28.717Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T15:07:25.401Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3260,6 +3260,13 @@
         "fecha": "2026-12-06T13:28:34.933Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDA1NDI4OTk0FQIAERgSQjRDQzQwOERDQkRFQjk3QUM0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Yoldris, sobre nuestros productos",
+        "fecha": "2026-12-07T15:07:24.292Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDA1NDI4OTk0FQIAERgSQTJDMDkzRjg3MEZBM0M3MTMzAA=="
       }
     ],
     "paso": "conversando",
@@ -3277,10 +3284,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-06T13:28:36.416Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-7"
   },
