@@ -1946,8 +1946,8 @@
     "telefono": "573042684985",
     "nombre": "Edward tuberquia",
     "primerContacto": "2026-12-07T01:23:15.763Z",
-    "ultimoContacto": "2026-12-07T11:12:36.148Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-07T11:12:53.629Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1999,13 +1999,32 @@
         "fecha": "2026-12-07T11:12:35.310Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSQzg2RUI5MDA2MUNCQUM0NkYzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si la quiero pero tengo que conseguir el dinero",
+        "fecha": "2026-12-07T11:12:50.101Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, esa es una inversión que vale la pena para tener internet donde más lo necesitas sin depender de fibra ni instalaciones.\n\nCon ese módem puedes conectar varios dispositivos con una sola recarga, ideal si trabajas o estudias desde casa o viajas seguido. El más económico es el *Modem 4G* en $199.900 con envío gratis, así ahorras en el total.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nSi quieres, te puedo contar que también puedes pagar a cuotas con *Sistecredito*; ¿ya tienes cupo aprobado o necesitas que te explique ese proceso?",
+        "fecha": "2026-12-07T11:12:52.178Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSRkYxRTEzQTJGQkY2MTY4MDM3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-07T11:12:52.788Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSNjlDOEUxNDA5MTQyQzEyMTg1AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -2019,7 +2038,10 @@
       "url": "https://fb.me/8A5SctTcn",
       "fecha": "2026-12-07T01:23:13.769Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-07T11:12:50.101Z",
+      "texto": "Si la quiero pero tengo que conseguir el dinero"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
