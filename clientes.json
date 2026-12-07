@@ -897,8 +897,8 @@
     "telefono": "573176904832",
     "nombre": "Alexander Márquez 🥁🥁",
     "primerContacto": "2026-12-07T02:35:37.538Z",
-    "ultimoContacto": "2026-12-07T11:23:28.600Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-07T11:23:57.737Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1050,6 +1050,18 @@
         "fecha": "2026-12-07T11:23:27.883Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSNDAxOTQ2MDZEREI3QTY2N0JCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ya tengo muchas gracias",
+        "fecha": "2026-12-07T11:23:54.094Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, quedo atenta cuando necesites 😊 Si cambias de opinión o quieres algo más para tu hogar o negocio, aquí estoy para ayudarte. ¡Que tengas un gran día! 🌟",
+        "fecha": "2026-12-07T11:23:56.876Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTc2OTA0ODMyFQIAERgSOTg3RDk1RjA5NEQzOUU2MUUzAA=="
       }
     ],
     "paso": "conversando",
@@ -1062,7 +1074,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
