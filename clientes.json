@@ -3,8 +3,8 @@
     "telefono": "573124701005",
     "nombre": "H.F.j Y.K.s.j.l,,E.M.j.m",
     "primerContacto": "2026-12-07T13:17:25.320Z",
-    "ultimoContacto": "2026-12-07T13:17:25.320Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T13:17:31.938Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-07T13:17:24.417Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSMkUyRTZBOTAxNzNEQjlFMDgwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "De q manera se recarga",
+        "fecha": "2026-12-07T13:17:26.982Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "La batería del módem dura hasta 14 horas de uso continuo con una carga completa.\n\nSe recarga fácilmente con un cable USB-C, como el cargador de un celular moderno. Solo conectas el cable a la corriente o a una batería portátil y cuando esté cargado lo desconectas.\n\n¿Dónde piensas usar tu módem, en ciudad o en zona rural? Así te oriento mejor sobre la opción ideal.",
+        "fecha": "2026-12-07T13:17:30.966Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSQTc3N0NCNEI2QTJDN0M0RDE4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/4MsckEbVR",
       "fecha": "2026-12-07T13:17:23.041Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573112741226",
