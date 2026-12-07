@@ -199,6 +199,13 @@
         "fecha": "2026-12-07T15:17:45.063Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE2NzQ2ODA4OTM3NDU5NxUUABEYEjdFRDA4OTRDMkMxQ0I5MkI4OAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-07T16:23:06.888Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE2NzQ2ODA4OTM3NDU5NxUUABEYEjA3NUUzRDM1REYwNzM3RUY3OAA="
       }
     ],
     "paso": "conversando",
@@ -219,7 +226,12 @@
       "url": "https://fb.me/8wsKT7gEK",
       "fecha": "2026-12-07T15:17:43.342Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-07T16:23:07.801Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573124701005",
@@ -1373,9 +1385,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-07T15:23:08.120Z"
+      "ultimoEnvio": "2026-12-07T16:23:07.801Z",
+      "horas3": true
     }
   },
   {
@@ -3909,9 +3922,10 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-07T15:23:08.120Z"
+      "ultimoEnvio": "2026-12-07T16:23:07.801Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-7"
   },
