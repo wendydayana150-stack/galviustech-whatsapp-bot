@@ -3,8 +3,8 @@
     "telefono": "573124701005",
     "nombre": "H.F.j Y.K.s.j.l,,E.M.j.m",
     "primerContacto": "2026-12-07T13:17:25.320Z",
-    "ultimoContacto": "2026-12-07T13:18:41.996Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-07T13:19:45.782Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,6 +80,18 @@
         "fecha": "2026-12-07T13:18:41.029Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSRTc3MUZCNDk2QUQxMEYxRUU4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Yo te aviso el viernes está semana no estaré acá",
+        "fecha": "2026-12-07T13:19:44.855Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Lo siento 🙏 los pedidos no se apartan, ya que son unidades en *PROMOCIÓN* y quedan *pocas unidades* 🔥\n\nSi lo quieres asegurar, lo pedimos ahora mismo y pagas al recibir 🚚 ¿Seguimos?",
+        "fecha": "2026-12-07T13:19:44.857Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI0NzAxMDA1FQIAERgSMkM0ODI4RDMxNjVFNUNDOTVFAA=="
       }
     ],
     "paso": "conversando",
@@ -92,7 +104,12 @@
     "motivoAtencion": null,
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
-    "esperaCompra": null,
+    "esperaCompra": {
+      "fecha": "2026-12-11",
+      "texto": "Yo te aviso el viernes está semana no estaré acá",
+      "desde": "2026-12-07T13:19:44.857Z",
+      "avisado": false
+    },
     "interesColor": null,
     "anuncio": {
       "titulo": "Importech Colombia",
