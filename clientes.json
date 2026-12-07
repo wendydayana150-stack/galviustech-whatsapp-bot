@@ -176,8 +176,8 @@
     "telefono": "CO.2299158424001414",
     "nombre": "Jol Frey R’M",
     "primerContacto": "2026-12-07T12:31:12.737Z",
-    "ultimoContacto": "2026-12-07T12:31:12.737Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T12:36:04.293Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -210,13 +210,25 @@
         "fecha": "2026-12-07T12:31:11.865Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMjI5OTE1ODQyNDAwMTQxNBUUABEYEjdGMDcyN0IyMzE0NzIyQTg5RgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Estoy ubicado en el sur de bolívar y estoy en un lugar donde no hay ningún tipo de señal solo señal satelital osa por STARLINK",
+        "fecha": "2026-12-07T12:35:59.949Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Si en tu zona no hay señal de ningún operador (Claro, Movistar, Tigo, WOM), el módem no podrá funcionar porque requiere una SIM con señal móvil.\n\nLa antena del módem es más potente que la de un celular, así que a veces capta señal débil donde el celular no, ¿has probado si tu celular detecta señal aquí o confirmaste con alguien más allá? \n\n¿Quieres contarme qué dispositivos usas ahora para conectarte y qué dificultades tienes con ellos?",
+        "fecha": "2026-12-07T12:36:03.381Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjI5OTE1ODQyNDAwMTQxNBUUABEYEjU2MjkzREEyRjc3REM5M0Q5QwA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -230,7 +242,13 @@
       "url": "https://fb.me/bZhdlPxpq",
       "fecha": "2026-12-07T12:31:10.132Z"
     },
-    "caliente": null
+    "caliente": {
+      "fecha": "2026-12-07T12:35:59.949Z",
+      "texto": "Estoy ubicado en el sur de bolívar y estoy en un lugar donde no hay ningún tipo de señal solo señal satelital osa por ST"
+    },
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573019791013",
