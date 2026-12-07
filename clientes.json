@@ -1946,8 +1946,8 @@
     "telefono": "573042684985",
     "nombre": "Edward tuberquia",
     "primerContacto": "2026-12-07T01:23:15.763Z",
-    "ultimoContacto": "2026-12-07T01:23:15.763Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T11:12:36.148Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1987,6 +1987,18 @@
         "fecha": "2026-12-07T11:08:45.056Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSMjRBOTdEMDdDODAzOEU5MDQzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Como estas",
+        "fecha": "2026-12-07T11:12:33.678Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! Yo aquí lista para ayudarte con el módem o lo que necesites 😊.\n\n¿Cuál es el municipio o vereda donde quieres usar el módem y para qué lo necesitas? ¿Estudio, trabajo, hogar o viaje? Así te recomiendo el mejor modelo para ti.",
+        "fecha": "2026-12-07T11:12:35.310Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSQzg2RUI5MDA2MUNCQUM0NkYzAA=="
       }
     ],
     "paso": "conversando",
@@ -2009,9 +2021,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T11:08:47.565Z",
-      "seguimientosEnviados": 1
+      "seguimientosEnviados": 0
     }
   },
   {
