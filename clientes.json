@@ -3,8 +3,8 @@
     "telefono": "573226638420",
     "nombre": "Santiago",
     "primerContacto": "2026-12-07T01:46:04.667Z",
-    "ultimoContacto": "2026-12-07T01:51:35.849Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-07T01:52:01.239Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -118,6 +118,25 @@
         "fecha": "2026-12-07T01:51:34.817Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSMDI0NkFBMTQ5NERGMzVERDNCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ya le pasó todo los datos",
+        "fecha": "2026-12-07T01:51:58.381Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, entonces te dejo el pedido listo para despacho ahora mismo. Muchas gracias por confiar en GalviusTech, te va a encantar tener internet donde lo necesitas y sin complicaciones.",
+        "fecha": "2026-12-07T01:51:59.872Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSNTM4OEVBRkNFQjMxOUNFRkRDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-07T01:52:00.387Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSRUE3N0YzNTIwMzE3Qjg1OUZEAA=="
       }
     ],
     "paso": "pedido_nombre",
