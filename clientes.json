@@ -3,8 +3,8 @@
     "telefono": "573042437771",
     "nombre": "Jaider",
     "primerContacto": "2026-12-07T18:45:39.616Z",
-    "ultimoContacto": "2026-12-07T18:46:46.531Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-07T18:47:09.022Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,6 +80,25 @@
         "fecha": "2026-12-07T18:46:45.865Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSQTFEODhGNjJGODZFQkJBRDY3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuando llega",
+        "fecha": "2026-12-07T18:47:04.659Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Llega en 1 a 3 días hábiles después de que se despache el pedido.\n\nCon este módem WiFi 4G/5G tienes la tranquilidad de estar conectado en cualquier lugar, sin depender de instalaciones ni fibra óptica. Ideal para fincas, veredas, viajes o para estudiar y trabajar desde donde estés.",
+        "fecha": "2026-12-07T18:47:07.903Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSNThFRUQ4QjhCRTlCMzAyNTY3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-07T18:47:08.380Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNDM3NzcxFQIAERgSM0Q5OEY3M0NGN0NEMUY5NkE2AA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -105,7 +124,10 @@
       "url": "https://fb.me/bW33CuwEq",
       "fecha": "2026-12-07T18:45:37.503Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-07T18:47:04.659Z",
+      "texto": "Cuando llega"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
