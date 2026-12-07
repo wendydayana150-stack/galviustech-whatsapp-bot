@@ -3,8 +3,8 @@
     "telefono": "573234018117",
     "nombre": "alejo12345😃😃😃",
     "primerContacto": "2026-12-07T02:42:39.710Z",
-    "ultimoContacto": "2026-12-07T02:42:39.710Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T02:42:46.167Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-07T02:42:39.049Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSMzNDNzMwNkQ4QkEyQTNFRjE4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "😃😃😃",
+        "fecha": "2026-12-07T02:42:41.391Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Me alegra que te guste! 😄\n\nPara recomendarte bien, ¿me puedes contar dónde lo usarías, en qué ciudad o vereda? ¿Y para qué lo necesitas más, para estudiar, trabajar, tu negocio o casa? \n\nAsí te ayudo a elegir el que mejor se ajusta a lo que buscas. ¿Qué me dices?",
+        "fecha": "2026-12-07T02:42:45.531Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM0MDE4MTE3FQIAERgSRkMzODA4QzMyM0Y5Qzc1RUZEAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/gO1G7BzKL",
       "fecha": "2026-12-07T02:42:37.960Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573176904832",
