@@ -3,8 +3,8 @@
     "telefono": "573043428198",
     "nombre": "cenizo",
     "primerContacto": "2026-12-07T10:57:10.877Z",
-    "ultimoContacto": "2026-12-07T10:57:10.877Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T10:58:19.725Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-07T10:57:10.315Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQzNDI4MTk4FQIAERgSQjE2ODVCRTg4OTlENjUzMDM5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Combita boyaca",
+        "fecha": "2026-12-07T10:58:14.708Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, si estás en Combita, Boyacá, te va muy bien con nuestro módem portátil.\n\nTe recomiendo el *Modem WiFi Portatil 4G/5G* por $199.900 + $26.000 de envío, que funciona tanto en zonas con cobertura 4G como 5G y conecta hasta 10 dispositivos.\n\nTiene batería que dura hasta 14 horas y es súper fácil de usar y transportar, ideal para casa, fincas, viajes o trabajo.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe a tu dirección en Combita?",
+        "fecha": "2026-12-07T10:58:18.658Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQzNDI4MTk4FQIAERgSQUExNTRBRTQzRjc1MkU1NDc4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-07T10:58:19.122Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQzNDI4MTk4FQIAERgSMjNCNjgyRUUyQkJFNTBENjIxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/4MsckEbVR",
       "fecha": "2026-12-07T10:57:09.514Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.1158444476787306",
