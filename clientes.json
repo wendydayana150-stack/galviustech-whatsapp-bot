@@ -330,8 +330,8 @@
     "telefono": "CO.1158444476787306",
     "nombre": "Yeserith",
     "primerContacto": "2026-12-07T10:53:34.550Z",
-    "ultimoContacto": "2026-12-07T10:53:59.667Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-07T12:23:01.878Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -403,6 +403,18 @@
         "fecha": "2026-12-07T11:58:35.966Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE1ODQ0NDQ3Njc4NzMwNhUUABEYEjA3OUQzNDQzM0U4NDVDQzg5RQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Para dejarlos toda la noche",
+        "fecha": "2026-12-07T12:22:57.038Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, estos reflectores solares Jortan de 500W tienen batería de gran capacidad que dura toda la noche encendidos después de una carga completa con luz solar. \n\nAsí no tienes que preocuparte de encenderlos o consumir energía de la red. Es una solución muy práctica para seguridad y comodidad en exteriores. \n\n¿Quieres que te los envíe a tu casa o prefieres recogerlos en alguna oficina?",
+        "fecha": "2026-12-07T12:23:00.815Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE1ODQ0NDQ3Njc4NzMwNhUUABEYEjAzQzRFNkU3RDhCQzEzMzhEQQA="
       }
     ],
     "paso": "conversando",
@@ -425,9 +437,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T11:58:36.966Z"
+      "seguimientosEnviados": 0
     }
   },
   {
