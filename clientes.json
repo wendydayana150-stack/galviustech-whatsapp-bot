@@ -3,8 +3,8 @@
     "telefono": "573182778521",
     "nombre": "Norbey",
     "primerContacto": "2026-12-07T12:32:40.691Z",
-    "ultimoContacto": "2026-12-07T12:33:00.723Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-07T12:34:12.634Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -75,13 +75,25 @@
         "fecha": "2026-12-07T12:32:59.579Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTgyNzc4NTIxFQIAERgSNUMyQzFENUEwNEM3ODYzNjE3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "🤔🤔🤔",
+        "fecha": "2026-12-07T12:34:08.473Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo que puede ser confuso elegir entre las opciones, pero acá te ayudo: si tu zona tiene buena señal 5G, el *modem 5G* es lo máximo en velocidad; si no estás seguro o quieres más seguridad de cobertura, el *4G/5G* es perfecto porque funciona en ambas señales; y si buscas ahorrar, el *4G* es la opción más económica y con excelente cobertura.\n\n¿Me dices en qué municipio o vereda lo usarás? Así te confirmo cuál te conviene más y si hay buena señal.",
+        "fecha": "2026-12-07T12:34:11.755Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTgyNzc4NTIxFQIAERgSQzlCNjNDRjY3NDgwNjU0NTJFAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
