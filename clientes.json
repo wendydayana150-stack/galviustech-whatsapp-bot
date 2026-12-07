@@ -3,8 +3,8 @@
     "telefono": "573226638420",
     "nombre": "Santiago",
     "primerContacto": "2026-12-07T01:46:04.667Z",
-    "ultimoContacto": "2026-12-07T01:46:04.667Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-07T01:48:10.423Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-07T01:46:03.835Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSQUUzRjk5QTlFRkY3QzYwQTdBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Por los lados de puerto Berrío Antioquia",
+        "fecha": "2026-12-07T01:48:06.788Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Puerto Berrío, Antioquia. Ahora dime, ¿para qué lo necesitas más? ¿Para estudiar, trabajar, tu negocio o para la casa? Así te ayudo a elegir el mejor para ti.\n\nRecuerda que estos módems captan mejor señal que un celular normal, ideales para fincas, veredas y zonas sin fibra.\n\n¿Con qué operador tienes SIM normalmente? Claro, Movistar, Tigo, WOM, ETB?",
+        "fecha": "2026-12-07T01:48:09.675Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2NjM4NDIwFQIAERgSNjQ4Mzg3RTBGQkJGNDA5NjhCAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7GBfpi7vs",
       "fecha": "2026-12-07T01:46:02.602Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573187860736",
