@@ -3,8 +3,8 @@
     "telefono": "573245252902",
     "nombre": "B.G",
     "primerContacto": "2026-12-08T21:21:38.435Z",
-    "ultimoContacto": "2026-12-08T21:34:28.755Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-08T21:35:52.071Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -49,13 +49,32 @@
         "fecha": "2026-12-08T21:34:27.813Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ1MjUyOTAyFQIAERgSQjQ5ODlGMzg0QjJDNkM2MzFDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Me preguntó dónde vivo",
+        "fecha": "2026-12-08T21:35:45.194Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por contarme que es en la vereda más adelante de Cáceres, Antioquia, a 3 horas de Caucasia.\n\nPara esa zona, te recomiendo el *Modem WiFi Portátil 4G/5G* por $199.900 + $26.000 de envío.\n\n✔️ Ofrece conexión estable y rápida, ideal para veredas y zonas sin fibra.\n\n✔️ Compatible con varios dispositivos, se puede usar para estudiar, trabajar y viajar.\n\n✔️ Fácil de usar, portátil, y batería duradera hasta 14 horas de uso continuo.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe hasta la puerta o prefieres recogerlo en la oficina de la transportadora más cercana?",
+        "fecha": "2026-12-08T21:35:50.744Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ1MjUyOTAyFQIAERgSNzVCQ0NERDIyNUQ0QkQ3Njg1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-08T21:35:51.173Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ1MjUyOTAyFQIAERgSNDFDQzE5REYyNEIzMkQ3QTVCAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
