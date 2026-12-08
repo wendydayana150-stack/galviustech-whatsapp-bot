@@ -3,8 +3,8 @@
     "telefono": "573246626131",
     "nombre": "auto motor",
     "primerContacto": "2026-12-07T23:50:13.183Z",
-    "ultimoContacto": "2026-12-08T00:05:08.443Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-08T00:07:30.638Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -188,10 +188,34 @@
         "fecha": "2026-12-08T00:05:07.146Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSNDY2Rjk3MjBEOEQ4MjUyNjIwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "De este tamaño lo busco",
+        "fecha": "2026-12-08T00:07:26.986Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, ese módem portátil 4G/5G es justo lo que buscas para una conexión estable y práctica en fincas. La inversión sería de *$199.900 + $26.000 de envío*, con pago al recibir y garantía de 30 días.\n\n¿Quieres que te deje listo el pedido para Medellín?",
+        "fecha": "2026-12-08T00:07:29.127Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSMkQxOTM1QkUzQkE0OEY0RjlFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-08T00:07:29.874Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSRTE3QTQ0RTBBODEwRTA4MUMxAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "573246626131"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
