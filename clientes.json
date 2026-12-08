@@ -5686,8 +5686,8 @@
     "telefono": "573002967572",
     "nombre": "Valentina Carupia Bailari",
     "primerContacto": "2026-12-07T01:39:50.855Z",
-    "ultimoContacto": "2026-12-08T15:05:33.646Z",
-    "mensajes": 30,
+    "ultimoContacto": "2026-12-08T15:05:54.329Z",
+    "mensajes": 31,
     "conversacion": [
       {
         "rol": "cliente",
@@ -6106,9 +6106,21 @@
         "fecha": "2026-12-08T15:05:32.532Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSODFENzIzMTU1REE3OERFODU2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Yo no ce de eso",
+        "fecha": "2026-12-08T15:05:53.280Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-08T15:05:53.282Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSMTdBODM4OEQxN0RGRTlGMEU0AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -6116,7 +6128,8 @@
       "telefono": "573002967572",
       "nombreCliente": "Benerilda domico",
       "celular": "3002967572",
-      "departamento": "Antioquia"
+      "departamento": "Antioquia",
+      "ciudad": "Yo no ce de eso"
     },
     "pausado": false,
     "etapaManual": null,
