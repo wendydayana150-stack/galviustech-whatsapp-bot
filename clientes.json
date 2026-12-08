@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:32:23.835Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-08T15:32:27.739Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -245,6 +245,18 @@
         "fecha": "2026-12-08T15:32:22.928Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMjc2NDZGRkJERDRERjY5NjBDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "García",
+        "fecha": "2026-12-08T15:32:25.998Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Ese número no me quedó claro 🤔 Escríbeme tu celular completo (10 dígitos). Si es el mismo de este WhatsApp, escríbeme *este mismo* 😊",
+        "fecha": "2026-12-08T15:32:26.000Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSNzQwMjYxNTNCQ0Y2NzA3MEY1AA=="
       }
     ],
     "paso": "pedido_celular",
