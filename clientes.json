@@ -448,8 +448,8 @@
     "telefono": "CO.1678349130408096",
     "nombre": "🏍️Mc20!!🏎️",
     "primerContacto": "2026-12-08T19:18:11.285Z",
-    "ultimoContacto": "2026-12-08T21:21:17.599Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-08T21:35:35.873Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -563,13 +563,55 @@
         "fecha": "2026-12-08T21:21:16.563Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjYzMjI2NzkyOTMyQTE0NTM1MwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Se usaría con dos celulares, un tv, un proyector, un PC...",
+        "fecha": "2026-12-08T21:35:32.919Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Proyector Smart Cinema",
+        "fecha": "2026-12-08T21:35:32.921Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjU3MkMyOTA2Mzg4QkEyODRGRAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Proyector Smart Cinema",
+        "fecha": "2026-12-08T21:35:33.416Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjk5REVGMEUyODlFNDQxRkE5RgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Proyector Smart Cinema",
+        "fecha": "2026-12-08T21:35:33.876Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjNFRTQyQkUyRDIxRDA2NTRCMAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "*Proyector Portátil Minimalista Smart Cinema*\n💰 *$ 279.900* ya con *30% de descuento* 🔥\n✅ Ves películas en la pared, tamaño cine\n✅ Proyecta desde tu celular, sin cables\n✅ Portátil y con control remoto fácil de usar\n🚚 Envío $26.000 y *pagas al recibir*",
+        "fecha": "2026-12-08T21:35:34.284Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEkQzQjQzMjE1MDY5NTA5MURENAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver la tienda]",
+        "fecha": "2026-12-08T21:35:34.837Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjgzQ0NEQ0MwNjYyRDFEQTg4QwA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "confirmar_producto",
+    "pedido": {
+      "productoId": "proyector-portatil-minimalista-smart-cinema"
+    },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "proyector-portatil-minimalista-smart-cinema",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
