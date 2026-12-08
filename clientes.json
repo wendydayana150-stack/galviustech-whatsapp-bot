@@ -770,8 +770,8 @@
     "telefono": "573104404529",
     "nombre": "🥰",
     "primerContacto": "2026-12-07T21:28:25.719Z",
-    "ultimoContacto": "2026-12-08T00:47:18.607Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-08T00:47:34.308Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -928,15 +928,28 @@
         "fecha": "2026-12-08T00:47:17.645Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSQUQ4MTVCRERBNkIzRjRDMjg0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3017224557",
+        "fecha": "2026-12-08T00:47:33.451Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-08T00:47:33.452Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSOTQxRDhCMzk3MzdFQzREMUM3AA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573104404529",
-      "nombreCliente": "Jhon jairo Caicedo camilo"
+      "nombreCliente": "Jhon jairo Caicedo camilo",
+      "celular": "3017224557"
     },
     "pausado": false,
     "etapaManual": null,
