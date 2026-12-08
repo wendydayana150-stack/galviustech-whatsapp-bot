@@ -3,8 +3,8 @@
     "telefono": "573027341653",
     "nombre": "Omar Jiménez",
     "primerContacto": "2026-12-08T18:53:10.482Z",
-    "ultimoContacto": "2026-12-08T18:53:10.482Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-08T18:54:01.343Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-08T18:53:09.745Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDI3MzQxNjUzFQIAERgSNDJDN0Q3MUFBMEVFQkNDOUQ3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ok",
+        "fecha": "2026-12-08T18:53:56.939Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto 😊\n\nCuéntame, ¿para qué vas a usar el módem? ¿Estudio, trabajo, hogar o negocio? Así te recomiendo el modelo que más te conviene y te explico cómo te ayuda a tener internet donde lo necesites sin depender de fibra.\n\n¿Me cuentas?",
+        "fecha": "2026-12-08T18:54:00.351Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDI3MzQxNjUzFQIAERgSNjlGOEM4MzgwMEY2OUZFMERGAA=="
       }
     ],
     "paso": "conversando",
@@ -52,7 +64,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573113213541",
