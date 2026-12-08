@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T14:20:00.386Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-08T15:29:09.611Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -107,13 +107,45 @@
         "fecha": "2026-12-08T15:26:34.391Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSQTA3QzkwQ0E2MjhFMDZERjMyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Me interesa el combo del reloj",
+        "fecha": "2026-12-08T15:29:01.062Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] COMBO Modem WiFi + Reloj",
+        "fecha": "2026-12-08T15:29:07.691Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSOTE0RjBBRkE1NDI2ODcxNzc3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: COMBO Modem WiFi + Reloj]",
+        "fecha": "2026-12-08T15:29:08.208Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, el COMBO Modem Wifi + Reloj Inteligente cuesta $279.900 + $26.000 de envío, con el beneficio de tener internet propio donde lo necesites y un reloj moderno para mantenerte conectado y organizado.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nEs ideal si quieres estar activo y con buena conectividad, sin depender solo del celular. ¿En qué ciudad o municipio quieres que te lo envíe?",
+        "fecha": "2026-12-08T15:29:08.212Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSNjIxMDdCNzQ5NjM1NkQ2Njg0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-08T15:29:08.758Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSOTFGNzdFMDgwMzE5NTc3MEQ0AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "smartwatch-inteligente",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -129,9 +161,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-08T15:26:36.788Z",
-      "seguimientosEnviados": 1
+      "seguimientosEnviados": 0
     }
   },
   {
