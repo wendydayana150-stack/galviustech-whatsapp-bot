@@ -3,8 +3,8 @@
     "telefono": "573044454057",
     "nombre": "Juan José 💞",
     "primerContacto": "2026-12-08T19:21:05.812Z",
-    "ultimoContacto": "2026-12-08T19:21:05.812Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-08T19:21:17.985Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-08T19:21:04.937Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQ0NDU0MDU3FQIAERgSRTc3MUYzMTIwOEVFRDFEMzQ5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ajá",
+        "fecha": "2026-12-08T19:21:15.028Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, dime: ¿para qué lo necesitas principalmente? ¿Trabajo, estudio, tu negocio o el hogar? Así te ayudo a elegir el módem ideal para ti 😊",
+        "fecha": "2026-12-08T19:21:16.816Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQ0NDU0MDU3FQIAERgSMDI4RkU0QUE3NEUxQ0M2NzAxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7U1cch5B0",
       "fecha": "2026-12-08T19:21:03.544Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.1678349130408096",
