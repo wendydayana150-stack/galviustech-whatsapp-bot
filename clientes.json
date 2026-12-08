@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:31:10.403Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-08T15:31:31.155Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -175,6 +175,25 @@
         "fecha": "2026-12-08T15:31:09.492Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSQjdFRDJGMjY4RTYzOTZDNjhCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Me interesa el módem y el reloj inteligente",
+        "fecha": "2026-12-08T15:31:27.466Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, el combo de módem 4G/5G más reloj inteligente te queda en $279.900 + $26.000 de envío, con garantía y pago al recibir.",
+        "fecha": "2026-12-08T15:31:29.785Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMzgwMjI4OERGMDI3RTNFNzZGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-08T15:31:30.303Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSREMyNzYyOTkwNDU2MEY1RjFFAA=="
       }
     ],
     "paso": "pedido_nombre",
