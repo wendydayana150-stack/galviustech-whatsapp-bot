@@ -770,8 +770,8 @@
     "telefono": "573104404529",
     "nombre": "🥰",
     "primerContacto": "2026-12-07T21:28:25.719Z",
-    "ultimoContacto": "2026-12-08T00:47:34.308Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-08T00:47:51.658Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -940,6 +940,25 @@
         "fecha": "2026-12-08T00:47:33.452Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSOTQxRDhCMzk3MzdFQzREMUM3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Melo manda",
+        "fecha": "2026-12-08T00:47:48.009Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, ya te dejo el pedido listo para que lo recibas sin complicaciones 😊\n\nPor favor, dime la dirección completa donde quieres que te llegue y la ciudad o municipio, para coordinar el envío sin problema.",
+        "fecha": "2026-12-08T00:47:49.609Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSOEY5M0QzRTUwODZENzY4RjQ5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre y tu celular, no hace falta repetirlo.\n\nSolo me falta: En que departamento vives?",
+        "fecha": "2026-12-08T00:47:50.545Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSQ0RBMjZCQ0YwQzI0RUY0OUY5AA=="
       }
     ],
     "paso": "pedido_departamento",
