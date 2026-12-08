@@ -63,8 +63,8 @@
     "telefono": "CO.1662422682302066",
     "nombre": "J. M",
     "primerContacto": "2026-12-08T23:25:09.910Z",
-    "ultimoContacto": "2026-12-08T23:26:35.426Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-08T23:28:49.564Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -116,13 +116,25 @@
         "fecha": "2026-12-08T23:26:34.739Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTY2MjQyMjY4MjMwMjA2NhUUABEYEkJGQkY5RUMxM0RDRDg1QTA4MQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Mmm entiendo y conq potencia se señal funciona",
+        "fecha": "2026-12-08T23:28:44.066Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Los módems de GalviusTech captan señal con mejor potencia y alcance que un celular común, gracias a su antena más potente.\n\nTienen versión 4G, 4G/5G y 5G, para que elijas según la cobertura de tu zona.\n\n¿En qué municipio o vereda piensas usarlo? Así te recomiendo la versión ideal para esa señal y uso.",
+        "fecha": "2026-12-08T23:28:48.675Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY2MjQyMjY4MjMwMjA2NhUUABEYEjNDQjhGQkRFOTUwQ0Q5ODUyNwA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
