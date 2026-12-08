@@ -5610,8 +5610,8 @@
     "telefono": "573187860736",
     "nombre": "Gonzalo Reyes",
     "primerContacto": "2026-12-07T01:44:16.670Z",
-    "ultimoContacto": "2026-12-07T11:37:21.787Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-08T15:10:51.463Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -5689,13 +5689,20 @@
         "fecha": "2026-12-07T14:12:25.222Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg3ODYwNzM2FQIAERgSOEE4MUY3NDJDQTlFRjlCQkIzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Gonzalo Reyes, sobre Modem 4G/5G",
+        "fecha": "2026-12-08T15:10:50.344Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg3ODYwNzM2FQIAERgSMEFCNTRFNjk4OTQ1N0JFRkZEAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -5711,10 +5718,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T15:13:08.980Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-8"
   },
