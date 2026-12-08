@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:31:31.155Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-08T15:31:37.215Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -194,14 +194,47 @@
         "fecha": "2026-12-08T15:31:30.303Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSREMyNzYyOTkwNDU2MEY1RjFFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "El combo",
+        "fecha": "2026-12-08T15:31:32.996Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-08T15:31:34.969Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSOUUzMTBEMkIxQzY4NEMzOEMyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G/5G]",
+        "fecha": "2026-12-08T15:31:35.324Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "El combo modem 4G/5G + reloj inteligente está en $279.900 + $26.000 de envío, ideal para tener internet en tu lugar y un reloj moderno para ti.\n\n¿Quieres que te deje listo el pedido para envío? Solo dime la ciudad o municipio.",
+        "fecha": "2026-12-08T15:31:35.325Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMEVCRUIzQkMwRDE0NDMyNjU5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Smartwatch Z01 Mini AMOLED* ($ 159.900) 🙌 Ya tengo tu nombre, no hace falta repetirlo.\n\nSolo me falta: Cual es tu numero de celular?",
+        "fecha": "2026-12-08T15:31:36.182Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSNEM4MzU4MTJDMTVBMjFDOUIxAA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "smartwatch-inteligente",
       "nombreProducto": "Smartwatch Z01 Mini AMOLED",
       "precio": 159900,
-      "telefono": "573053037386"
+      "telefono": "573053037386",
+      "nombreCliente": "El combo"
     },
     "pausado": false,
     "etapaManual": null,
