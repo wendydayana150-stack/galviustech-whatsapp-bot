@@ -37,6 +37,13 @@
         "fecha": "2026-12-08T14:38:45.331Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSRTM3OTNGMzVDNkY2REU1NEEyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-08T15:46:34.141Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSMDcxODE2MzVBQ0EyMEFCMjEzAA=="
       }
     ],
     "paso": "conversando",
@@ -59,7 +66,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-08T15:46:35.993Z"
     }
   },
   {
@@ -533,9 +542,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-08T14:43:52.268Z"
+      "ultimoEnvio": "2026-12-08T15:46:35.993Z",
+      "horas3": true
     }
   },
   {
@@ -6930,9 +6940,10 @@
       "texto": "Si la quiero pero tengo que conseguir el dinero"
     },
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-08T14:43:52.268Z"
+      "ultimoEnvio": "2026-12-08T15:46:35.993Z",
+      "horas3": true
     }
   },
   {
