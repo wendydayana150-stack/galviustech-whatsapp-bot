@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-08T23:08:10.915Z",
-    "ultimoContacto": "2026-12-08T23:14:36.961Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-08T23:14:49.351Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -116,10 +116,34 @@
         "fecha": "2026-12-08T23:14:36.245Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjUzNzIwQTM1RUY2MEVFNDM3MQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Yo necesito una como ago",
+        "fecha": "2026-12-08T23:14:45.633Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Listo, te ayudo a dejar el pedido listo para el módem 4G/5G y que pronto tengas internet donde lo necesitas.\n\nSolo dime si prefieres que te lo enviemos a tu dirección o si prefieres recogerlo en la oficina de la transportadora más cercana.",
+        "fecha": "2026-12-08T23:14:47.594Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjIxRjdFNUQwOEI1QkMzNTgxNwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-08T23:14:48.494Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjUxODNCQUFGRTNCOUEyRjkyQQA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "CO.1183175844096926"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
