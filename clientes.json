@@ -63,8 +63,8 @@
     "telefono": "CO.1150019344076691",
     "nombre": "Lili",
     "primerContacto": "2026-12-08T22:21:06.726Z",
-    "ultimoContacto": "2026-12-08T22:21:06.726Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-08T22:25:24.970Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,6 +97,18 @@
         "fecha": "2026-12-08T22:21:05.845Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE1MDAxOTM0NDA3NjY5MRUUABEYEjM2QkY5RTFBRTlBOTZCRkI3RgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenas tardes",
+        "fecha": "2026-12-08T22:25:21.114Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Buenas tardes, soy Michell. ¿En qué lugar necesitas usar el módem? Y dime para qué lo necesitas, ¿trabajo, estudio, casa o viaje? Así te cuento cuál es el ideal para ti.",
+        "fecha": "2026-12-08T22:25:24.055Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE1MDAxOTM0NDA3NjY5MRUUABEYEjg3M0MyQ0I4MTFGQkI1NTQ5QwA="
       }
     ],
     "paso": "conversando",
@@ -117,7 +129,10 @@
       "url": "https://fb.me/6NyAk54Ey",
       "fecha": "2026-12-08T22:21:04.772Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573153160837",
