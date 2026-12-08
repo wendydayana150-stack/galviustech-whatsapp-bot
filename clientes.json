@@ -3,8 +3,8 @@
     "telefono": "573170826092",
     "nombre": "😘😘😗",
     "primerContacto": "2026-12-08T22:41:19.320Z",
-    "ultimoContacto": "2026-12-08T22:43:20.998Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-08T22:43:29.064Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -80,10 +80,27 @@
         "fecha": "2026-12-08T22:43:15.259Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTcwODI2MDkyFQIAERgSNkI3RDkzMzY2RUE4QTY3MkFGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-08T22:43:27.885Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-08T22:43:28.263Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTcwODI2MDkyFQIAERgSQzNCODJEQjA4QUQ3OTZFODU4AA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g",
+      "nombreProducto": "Modem WiFi Portatil 4G",
+      "precio": 199900,
+      "telefono": "573170826092"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g",
