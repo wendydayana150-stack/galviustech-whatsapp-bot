@@ -5766,8 +5766,8 @@
     "telefono": "573042684985",
     "nombre": "Edward tuberquia",
     "primerContacto": "2026-12-07T01:23:15.763Z",
-    "ultimoContacto": "2026-12-07T11:12:53.629Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-08T13:36:09.259Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -5845,6 +5845,25 @@
         "fecha": "2026-12-07T14:12:26.048Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSNUMxQTBCRkJGOTFFNDkwNTgyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Edward tuberquia, sobre modem WiFi portátil",
+        "fecha": "2026-12-08T11:08:08.041Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSMTcxQzFDNDdCRDA1RTFEODY5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuanto vale el plan?",
+        "fecha": "2026-12-08T13:35:59.489Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem funciona con la SIM de cualquier operador (Claro, Movistar, Tigo, WOM) y no incluye plan ni recarga. La SIM de Claro la enviamos de regalo, pero debe activarla y elegir el plan o la recarga que le convenga.\n\nEl equipo cuesta $199.900 con envío GRATIS para el modelo 4G, que es el más económico y funciona en casi toda Colombia. Es una inversión para tener internet propio donde no llega la fibra ni el WiFi ajeno.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Me dices dónde lo quieres usar para recomendarte el mejor modelo?",
+        "fecha": "2026-12-08T13:36:07.978Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyNjg0OTg1FQIAERgSM0E4NTMzQ0UzQ0RGNEI4OEQ4AA=="
       }
     ],
     "paso": "conversando",
@@ -5870,11 +5889,7 @@
       "texto": "Si la quiero pero tengo que conseguir el dinero"
     },
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-07T15:13:08.980Z",
-      "horas3": true,
-      "rescatePedido": true
+      "seguimientosEnviados": 0
     }
   },
   {
