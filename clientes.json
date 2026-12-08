@@ -6671,6 +6671,13 @@
         "fecha": "2026-12-08T15:18:07.185Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSMUZEMUVENzRGODFDRTJDMDFBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Benerilda! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Benerilda domico\n✅ Cel: 3002967572\n✅ Yo no ce de eso, Antioquia\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-08T15:56:33.772Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSMjBCQTRFOERENDUzNkQ5OUNFAA=="
       }
     ],
     "paso": "pedido_direccion",
@@ -6702,7 +6709,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-08T15:56:34.767Z"
     },
     "escasezFecha": "2026-12-8"
   },
