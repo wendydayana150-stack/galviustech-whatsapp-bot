@@ -157,8 +157,8 @@
     "telefono": "573044454057",
     "nombre": "Juan José 💞",
     "primerContacto": "2026-12-08T19:21:05.812Z",
-    "ultimoContacto": "2026-12-08T19:21:17.985Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-08T20:27:13.125Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -210,6 +210,18 @@
         "fecha": "2026-12-08T20:26:34.422Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQ0NDU0MDU3FQIAERgSOTgxQjhBM0YzNTBENkQwQjIwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No",
+        "fecha": "2026-12-08T20:27:07.265Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, sin problema. Si en algún momento necesitas internet confiable para conectar varios dispositivos sin depender de fibra o WiFi público, nuestro módem 4G/5G te puede servir mucho, sobre todo para zonas rurales o viajes.\n\n¿En dónde estás ubicado para saber si te serviría la señal?",
+        "fecha": "2026-12-08T20:27:12.200Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQ0NDU0MDU3FQIAERgSRTAzMzIwQkExOEQ2MUE2QjA3AA=="
       }
     ],
     "paso": "conversando",
@@ -232,9 +244,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-08T20:26:36.719Z"
+      "seguimientosEnviados": 0
     }
   },
   {
