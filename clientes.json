@@ -5686,8 +5686,8 @@
     "telefono": "573002967572",
     "nombre": "Valentina Carupia Bailari",
     "primerContacto": "2026-12-07T01:39:50.855Z",
-    "ultimoContacto": "2026-12-08T15:05:18.412Z",
-    "mensajes": 29,
+    "ultimoContacto": "2026-12-08T15:05:33.646Z",
+    "mensajes": 30,
     "conversacion": [
       {
         "rol": "cliente",
@@ -6094,16 +6094,29 @@
         "fecha": "2026-12-08T15:05:17.125Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSNTUzMDUwNkZGNUZGMEJDRTk3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Dabeiba antioquia",
+        "fecha": "2026-12-08T15:05:32.531Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-08T15:05:32.532Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSODFENzIzMTU1REE3OERFODU2AA=="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573002967572",
       "nombreCliente": "Benerilda domico",
-      "celular": "3002967572"
+      "celular": "3002967572",
+      "departamento": "Antioquia"
     },
     "pausado": false,
     "etapaManual": null,
