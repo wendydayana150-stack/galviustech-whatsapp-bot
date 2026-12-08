@@ -770,8 +770,8 @@
     "telefono": "573104404529",
     "nombre": "🥰",
     "primerContacto": "2026-12-07T21:28:25.719Z",
-    "ultimoContacto": "2026-12-08T00:47:51.658Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-08T00:48:00.799Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -959,16 +959,29 @@
         "fecha": "2026-12-08T00:47:50.545Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSQ0RBMjZCQ0YwQzI0RUY0OUY5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "A la oficina super interrapidisimo el bordo cauca",
+        "fecha": "2026-12-08T00:47:59.970Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-08T00:47:59.971Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0NDA0NTI5FQIAERgSMDczM0I5NzgxMDQyQkU3MzI5AA=="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573104404529",
       "nombreCliente": "Jhon jairo Caicedo camilo",
-      "celular": "3017224557"
+      "celular": "3017224557",
+      "departamento": "Cauca"
     },
     "pausado": false,
     "etapaManual": null,
