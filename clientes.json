@@ -436,6 +436,13 @@
         "fecha": "2026-12-08T00:07:29.874Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSRTE3QTQ0RTBBODEwRTA4MUMxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-08T00:43:07.014Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ2NjI2MTMxFQIAERgSMTcxMjIxRTBERkQxMzVDQTAxAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -461,7 +468,9 @@
       "texto": "Y para recibirlo acá en Medellín cuánto se demora el envío"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-08T00:43:08.705Z"
     }
   },
   {
@@ -502,6 +511,13 @@
         "fecha": "2026-12-07T23:37:17.890Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA3MjY2OTU3FQIAERgSNzA0QTVDMDQ5ODExMjg3QTY3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-08T00:43:07.906Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA3MjY2OTU3FQIAERgSQzU1MUQ2Qzk0RUY1NTk1NkM4AA=="
       }
     ],
     "paso": "conversando",
@@ -522,7 +538,12 @@
       "url": "https://fb.me/bW33CuwEq",
       "fecha": "2026-12-07T23:37:16.982Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-08T00:43:08.705Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573107038435",
