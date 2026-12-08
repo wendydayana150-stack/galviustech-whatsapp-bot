@@ -3,8 +3,8 @@
     "telefono": "573245252902",
     "nombre": "B.G",
     "primerContacto": "2026-12-08T21:21:38.435Z",
-    "ultimoContacto": "2026-12-08T21:21:38.435Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-08T21:34:28.755Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-08T21:21:37.542Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjQ1MjUyOTAyFQIAERgSRkE3NDA3N0NGRjcyRTYxQ0Y2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Viví en una vereda más adelante de Cacerí Antioquía a 3 horas de Caucasia Antioquía.",
+        "fecha": "2026-12-08T21:34:27.812Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Lo siento 🙏 los pedidos no se apartan, ya que son unidades en *PROMOCIÓN* y quedan *pocas unidades* 🔥\n\nSi lo quieres asegurar, lo pedimos ahora mismo y pagas al recibir 🚚 ¿Seguimos?",
+        "fecha": "2026-12-08T21:34:27.813Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjQ1MjUyOTAyFQIAERgSQjQ5ODlGMzg0QjJDNkM2MzFDAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/gLBeiia5Z",
       "fecha": "2026-12-08T21:21:36.637Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573246428084",
