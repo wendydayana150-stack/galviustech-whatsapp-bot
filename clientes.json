@@ -5735,8 +5735,8 @@
     "telefono": "573002967572",
     "nombre": "Valentina Carupia Bailari",
     "primerContacto": "2026-12-07T01:39:50.855Z",
-    "ultimoContacto": "2026-12-08T15:15:15.466Z",
-    "mensajes": 35,
+    "ultimoContacto": "2026-12-08T15:16:31.007Z",
+    "mensajes": 36,
     "conversacion": [
       {
         "rol": "cliente",
@@ -6258,6 +6258,25 @@
         "fecha": "2026-12-08T15:15:14.677Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSRTkzMTU4MUEzMjI5QjQ1NzlBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Yo pago cuando yo recibo",
+        "fecha": "2026-12-08T15:16:28.019Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, pagas al recibir sin problema 😊\n\nEntonces te dejo el pedido listo para despacho al municipio de Dabeiba, Antioquia. Solo necesito que me confirmes la dirección exacta o la referencia donde quieres que llegue,",
+        "fecha": "2026-12-08T15:16:29.740Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSNDRBODMzRERGODA5RDM0MDI2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu direccion completa?",
+        "fecha": "2026-12-08T15:16:30.203Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSQUY4NDVERDhFQThGRDREMTZCAA=="
       }
     ],
     "paso": "pedido_direccion",
