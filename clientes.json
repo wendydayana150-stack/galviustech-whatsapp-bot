@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:30:17.553Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-08T15:30:48.738Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -151,10 +151,27 @@
         "fecha": "2026-12-08T15:30:16.538Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSM0M3OEZDODlGRURDMjU5OTRBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si",
+        "fecha": "2026-12-08T15:30:47.485Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Smartwatch Z01 Mini AMOLED* ($ 159.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-08T15:30:47.879Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSREE5M0VCODM0MzJBMjcyRDdGAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "smartwatch-inteligente",
+      "nombreProducto": "Smartwatch Z01 Mini AMOLED",
+      "precio": 159900,
+      "telefono": "573053037386"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "smartwatch-inteligente",
