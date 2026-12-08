@@ -5726,8 +5726,8 @@
     "telefono": "573002967572",
     "nombre": "Valentina Carupia Bailari",
     "primerContacto": "2026-12-07T01:39:50.855Z",
-    "ultimoContacto": "2026-12-08T15:05:54.329Z",
-    "mensajes": 31,
+    "ultimoContacto": "2026-12-08T15:12:58.316Z",
+    "mensajes": 32,
     "conversacion": [
       {
         "rol": "cliente",
@@ -6158,6 +6158,25 @@
         "fecha": "2026-12-08T15:05:53.282Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSMTdBODM4OEQxN0RGRTlGMEU0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Como asi",
+        "fecha": "2026-12-08T15:12:53.969Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Disculpa si sonó confuso 😅 Solo necesito la dirección donde quieres que te llegue el módem (ejemplo: barrio, calle, número, referencia).",
+        "fecha": "2026-12-08T15:12:56.939Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSOTBCQTZFNkY5NjhENzYyQTExAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu direccion completa?",
+        "fecha": "2026-12-08T15:12:57.556Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyOTY3NTcyFQIAERgSQzU1QjY4RDM1MTNFNzAxQzc5AA=="
       }
     ],
     "paso": "pedido_direccion",
