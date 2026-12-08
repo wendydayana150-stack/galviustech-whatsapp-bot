@@ -66,8 +66,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:33:41.867Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-08T15:34:39.729Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -281,9 +281,21 @@
         "fecha": "2026-12-08T15:33:39.981Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSQTlEODQ1MzgwMUVGMTkzNTEyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Turbo Antioquia",
+        "fecha": "2026-12-08T15:34:38.630Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-08T15:34:38.633Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMzVGRjAxOEQ3MEEzQkY4Njc0AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "smartwatch-inteligente",
       "nombreProducto": "Smartwatch Z01 Mini AMOLED",
@@ -291,7 +303,8 @@
       "telefono": "573053037386",
       "nombreCliente": "El combo",
       "celular": "3053037386",
-      "departamento": "Antioquia"
+      "departamento": "Antioquia",
+      "ciudad": "Turbo Antioquia"
     },
     "pausado": false,
     "etapaManual": null,
