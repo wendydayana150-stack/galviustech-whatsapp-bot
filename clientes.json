@@ -73,8 +73,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:51:49.824Z",
-    "mensajes": 17,
+    "ultimoContacto": "2026-12-08T15:51:53.834Z",
+    "mensajes": 18,
     "conversacion": [
       {
         "rol": "cliente",
@@ -369,6 +369,18 @@
         "fecha": "2026-12-08T15:51:48.996Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMUM4NTk2MDMzQ0VDODNGMkM3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Luz estela García",
+        "fecha": "2026-12-08T15:51:51.302Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Luz Estela, quedo atenta a cualquier otra cosa que necesites. Recuerda que tu pedido del Smartwatch Z01 Mini AMOLED está en proceso y llegará pronto.\n\n¿Hay algo más en lo que te pueda ayudar hoy?",
+        "fecha": "2026-12-08T15:51:53.003Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSQzNENEI2NzRCRkJFM0U4Q0NGAA=="
       }
     ],
     "paso": "conversando",
@@ -379,7 +391,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
