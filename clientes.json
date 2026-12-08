@@ -73,8 +73,8 @@
     "telefono": "573053037386",
     "nombre": "Salomé",
     "primerContacto": "2026-12-08T14:20:00.386Z",
-    "ultimoContacto": "2026-12-08T15:35:33.287Z",
-    "mensajes": 14,
+    "ultimoContacto": "2026-12-08T15:50:24.715Z",
+    "mensajes": 15,
     "conversacion": [
       {
         "rol": "cliente",
@@ -312,9 +312,21 @@
         "fecha": "2026-12-08T15:35:32.349Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMDlCRjY3MDNFREJEMEZDNUU0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Centro frente al Milano de turbo",
+        "fecha": "2026-12-08T15:50:23.562Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Por ultimo, que medio de pago prefieres? (contraentrega, transferencia, Nequi, llave Bre-B, Sistecrédito a cuotas u otro)",
+        "fecha": "2026-12-08T15:50:23.564Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDUzMDM3Mzg2FQIAERgSMUNBN0QzODczRkJBMkY3REIxAA=="
       }
     ],
-    "paso": "pedido_barrio",
+    "paso": "pedido_pago",
     "pedido": {
       "productoId": "smartwatch-inteligente",
       "nombreProducto": "Smartwatch Z01 Mini AMOLED",
@@ -324,7 +336,8 @@
       "celular": "3053037386",
       "departamento": "Antioquia",
       "ciudad": "Turbo Antioquia",
-      "direccion": "A esta misma dirección dela factura"
+      "direccion": "A esta misma dirección dela factura",
+      "barrio": "Centro frente al Milano de turbo"
     },
     "pausado": false,
     "etapaManual": null,
