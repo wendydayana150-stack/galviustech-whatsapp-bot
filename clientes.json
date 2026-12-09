@@ -3,8 +3,8 @@
     "telefono": "573022570315",
     "nombre": "jessid",
     "primerContacto": "2026-12-09T16:20:26.216Z",
-    "ultimoContacto": "2026-12-09T16:27:14.392Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-09T16:30:16.219Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -85,6 +85,18 @@
         "fecha": "2026-12-09T16:27:13.410Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMUIwQzQzREI4OTRFMUI0NDc3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Reclamo en oficina de interrapidicimo  mi nombre mini Jhoana Sanabria a san José del guaviare 3022570315",
+        "fecha": "2026-12-09T16:30:12.121Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Muchas gracias por avisar, Jhoana. Tu caso ya lo verá el equipo para darte una solución pronto, y te contactarán personalmente para resolver ese reclamo con Interrapidisimo en San José del Guaviare.\n\nMientras tanto, si quieres que te apoye con algún pedido o información, aquí estoy. ¿Quieres que te ayude con algún otro producto o consulta?",
+        "fecha": "2026-12-09T16:30:15.173Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMTE1N0NFNkU1RjBCQkRBRTU5AA=="
       }
     ],
     "paso": "conversando",
@@ -93,8 +105,8 @@
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": false,
-    "motivoAtencion": null,
+    "necesitaAtencion": true,
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Reclamo en oficina de interrapidicimo  mi nombre mini Jhoana Sanabria a san José del guaviare 302257\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
