@@ -946,8 +946,8 @@
     "telefono": "573007291159",
     "nombre": "cristianbustos1280",
     "primerContacto": "2026-12-09T15:22:20.396Z",
-    "ultimoContacto": "2026-12-09T21:13:06.003Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-09T21:25:25.928Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1018,13 +1018,25 @@
         "fecha": "2026-12-09T21:13:05.069Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDA3MjkxMTU5FQIAERgSOTI1OTk0OEE5RTVERjZDQjQzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenos",
+        "fecha": "2026-12-09T21:25:20.803Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Veo que sigues por aquí. ¿Me cuentas en qué municipio o vereda quieres usar el módem y para qué? Así te recomiendo el modem 4G, 4G/5G o 5G que más te sirve.",
+        "fecha": "2026-12-09T21:25:25.122Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDA3MjkxMTU5FQIAERgSQjBFMzY3RjE4ODhCNjU4ODA2AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
