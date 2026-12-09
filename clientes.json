@@ -335,6 +335,13 @@
         "fecha": "2026-12-09T16:16:43.882Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSRTNEN0YyODZCNkRCNDRFMDE3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-09T17:26:11.272Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSNTZFMDFGNjNCRjRBNkQwMThDAA=="
       }
     ],
     "paso": "conversando",
@@ -350,7 +357,12 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-09T17:26:12.276Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573018872950",
