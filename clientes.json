@@ -3,8 +3,8 @@
     "telefono": "573007291159",
     "nombre": "cristianbustos1280",
     "primerContacto": "2026-12-09T15:22:20.396Z",
-    "ultimoContacto": "2026-12-09T15:22:20.396Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T15:44:11.761Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-09T15:22:19.609Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDA3MjkxMTU5FQIAERgSMDI0RjhCRUFDNUE3RDdBMjAzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenos",
+        "fecha": "2026-12-09T15:44:06.582Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! ¿En qué municipio o vereda necesitas usar el módem y para qué lo quieres, estudio, trabajo o casa? Así te ayudo a elegir el mejor para ti.",
+        "fecha": "2026-12-09T15:44:10.897Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDA3MjkxMTU5FQIAERgSMjlFQzhBMzAxRUNBNUQ0NTA1AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/aaH8xe8V2",
       "fecha": "2026-12-09T15:22:18.634Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573226955090",
