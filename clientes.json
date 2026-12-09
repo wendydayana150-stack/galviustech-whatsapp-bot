@@ -3,8 +3,8 @@
     "telefono": "573022570315",
     "nombre": "jessid",
     "primerContacto": "2026-12-09T16:20:26.216Z",
-    "ultimoContacto": "2026-12-09T16:20:26.216Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T16:23:48.430Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-09T16:20:25.377Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMTkyMEE5MzhBNDBGRkI3MUMzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Esque yo vivo en una vereda aquí en el departamento de San José del guaviare esta vereda no coge señal de ninguna clase hay no hay antena nada",
+        "fecha": "2026-12-09T16:23:41.118Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por contármelo con honestidad. Si en tu vereda no hay señal de ningún operador, incluso para celular, lamentablemente el módem no te va a funcionar porque necesita una SIM con señal móvil.\n\n¿Has podido confirmar si en algún punto cercano hay señal débil? La antena del módem es bastante más sensible que la del celular, a veces capta señal donde el celular no. ¿O definitivamente no hay señal ni siquiera intermitente? \n\n¿Quieres que te ayude a ver alguna otra opción para tu conexión? ¿O quieres que te muestre otras categorías de productos como impresoras, lámparas o cámaras?",
+        "fecha": "2026-12-09T16:23:47.478Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMTI5QkUxMzg1OTU0NEU4NzY4AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/aaH8xe8V2",
       "fecha": "2026-12-09T16:20:24.207Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573117811462",
