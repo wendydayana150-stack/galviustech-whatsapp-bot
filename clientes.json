@@ -3,8 +3,8 @@
     "telefono": "573013807277",
     "nombre": "Lauta",
     "primerContacto": "2026-12-09T13:40:27.141Z",
-    "ultimoContacto": "2026-12-09T13:40:27.141Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T13:50:27.216Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -50,6 +50,13 @@
         "fecha": "2026-12-09T13:40:26.172Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDEzODA3Mjc3FQIAERgSNUY4ODE1RUI2Q0FFNTRCMEFBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te gustó alguna de las opciones del catálogo? 😊 Cuéntame cuál te llamó la atención y te ayudo con tu pedido. Pagas cuando lo recibes en tu casa 🚚",
+        "fecha": "2026-12-09T13:50:26.172Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDEzODA3Mjc3FQIAERgSNkE0Qzk5NDBGQ0YxNEU4NjUxAA=="
       }
     ],
     "paso": "conversando",
@@ -70,7 +77,10 @@
       "url": "https://fb.me/8FHIwBCco",
       "fecha": "2026-12-09T13:40:24.528Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573132792668",
