@@ -3,8 +3,8 @@
     "telefono": "573223678852",
     "nombre": "🥷🍀🥷",
     "primerContacto": "2026-12-09T04:47:51.590Z",
-    "ultimoContacto": "2026-12-09T04:49:42.306Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-09T04:49:59.607Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -53,16 +53,30 @@
         "fecha": "2026-12-09T04:49:41.330Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjIzNjc4ODUyFQIAERgSMTMwQjU4NjEyMDQyRjZFODQ2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Dorada",
+        "fecha": "2026-12-09T04:49:58.673Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-09T04:49:58.678Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjIzNjc4ODUyFQIAERgSRTIyRTAyNzc5RTk4QzJFRTdBAA=="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573223678852",
       "nombreCliente": "Carlos arbey estrada diaz",
-      "celular": "3223678852"
+      "celular": "3223678852",
+      "departamento": "Caldas",
+      "ciudad": "la Dorada"
     },
     "pausado": false,
     "etapaManual": null,
