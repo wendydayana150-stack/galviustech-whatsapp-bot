@@ -3,8 +3,8 @@
     "telefono": "573117583606",
     "nombre": "😁",
     "primerContacto": "2026-12-09T14:23:31.725Z",
-    "ultimoContacto": "2026-12-09T14:23:31.725Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T14:26:01.403Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-09T14:23:30.883Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3NTgzNjA2FQIAERgSODU4NjI1MDBEMzJBRjJCOUM3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Dónde me encuentro no hay señal de celular",
+        "fecha": "2026-12-09T14:25:55.224Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, eso puede ser complicado. El módem tiene una antena potente que capta mejor la señal que un celular común, especialmente en zonas rurales o veredas.\n\nPara ayudarte mejor, ¿en qué municipio o vereda exactamente lo necesitas? Así verifico si podría captar alguna señal ahí. ¿Para qué lo usarías, estudio, trabajo o tu hogar?",
+        "fecha": "2026-12-09T14:26:00.273Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3NTgzNjA2FQIAERgSMUM1MDQzOUZGQTc2Mzc5MEU5AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/9rXIPBYtm",
       "fecha": "2026-12-09T14:23:29.436Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573013807277",
