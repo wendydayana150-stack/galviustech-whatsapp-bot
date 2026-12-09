@@ -3814,8 +3814,8 @@
     "telefono": "CO.1678349130408096",
     "nombre": "🏍️Mc20!!🏎️",
     "primerContacto": "2026-12-08T19:18:11.285Z",
-    "ultimoContacto": "2026-12-09T14:20:07.703Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-09T14:52:37.860Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4020,6 +4020,18 @@
         "fecha": "2026-12-09T14:20:06.575Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEkU4QTMwOUY0M0JGN0JCOUUwNAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Formas de pago",
+        "fecha": "2026-12-09T14:52:25.265Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Puedes pagar al recibir en efectivo (contraentrega), o por transferencia a Bancolombia (cuenta 41100042485), Nequi o llave Bre-B al 3023890578.\n\nSi quieres pagar a cuotas, también aceptamos Sistecredito. ¿Ya tienes cupo aprobado? Si no, solo descarga la app de Sistecredito y cuando te aprueben, me escribes y te dejo el pedido listo para comprar con crédito.\n\n¿Cómo prefieres hacer el pago para que te deje el pedido listo? ¿Contraentrega o transferencia?",
+        "fecha": "2026-12-09T14:52:36.976Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEjg1QThDRjBCOUQ0M0RCQTk0MgA="
       }
     ],
     "paso": "confirmar_producto",
@@ -4042,7 +4054,10 @@
       "url": "https://fb.me/gLBeiia5Z",
       "fecha": "2026-12-08T19:18:08.807Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-09T14:52:25.266Z",
+      "texto": "Formas de pago"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
