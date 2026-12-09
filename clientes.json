@@ -3,8 +3,8 @@
     "telefono": "573223678852",
     "nombre": "🥷🍀🥷",
     "primerContacto": "2026-12-09T04:47:51.590Z",
-    "ultimoContacto": "2026-12-09T04:47:51.590Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T04:48:20.954Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -17,14 +17,27 @@
         "fecha": "2026-12-09T04:47:50.600Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjIzNjc4ODUyFQIAERgSNkI1OUJDOUExQTdDNzJDMEVBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Carlos arbey estrada diaz",
+        "fecha": "2026-12-09T04:48:20.000Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-09T04:48:20.002Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjIzNjc4ODUyFQIAERgSRDI3RTk5MTFGRkE2NzZDRUE1AA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
-      "telefono": "573223678852"
+      "telefono": "573223678852",
+      "nombreCliente": "Carlos arbey estrada diaz"
     },
     "pausado": false,
     "etapaManual": null,
@@ -37,7 +50,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573146648093",
