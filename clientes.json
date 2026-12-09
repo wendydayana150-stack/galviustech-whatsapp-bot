@@ -5304,8 +5304,8 @@
     "telefono": "573112772064",
     "nombre": "Diego Leon",
     "primerContacto": "2026-12-08T14:16:51.236Z",
-    "ultimoContacto": "2026-12-08T14:16:51.236Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T15:09:39.587Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -5345,6 +5345,13 @@
         "fecha": "2026-12-08T15:26:35.298Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEyNzcyMDY0FQIAERgSMjJBMDhFMTczMDAyRTc0NTRCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Diego Leon, sobre nuestros productos",
+        "fecha": "2026-12-09T15:09:37.947Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEyNzcyMDY0FQIAERgSRkJFQjUwMjI1QjU3N0Y0MTgyAA=="
       }
     ],
     "paso": "conversando",
@@ -5367,10 +5374,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-08T16:26:34.131Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-9"
   },
