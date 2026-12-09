@@ -500,8 +500,8 @@
     "telefono": "573022570315",
     "nombre": "jessid",
     "primerContacto": "2026-12-09T16:20:26.216Z",
-    "ultimoContacto": "2026-12-09T16:30:56.613Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-09T20:53:43.509Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -606,16 +606,23 @@
         "fecha": "2026-12-09T16:30:55.663Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSQzVFMEY4NkVGRjgyN0EwNEEyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola buenas tardes Jhoana, para donde su hermana, si coge señal de oigo, te funcionará",
+        "fecha": "2026-12-09T20:53:42.082Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMkRBQzUwNUM2NENDQjM2QTBEAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
-    "pausado": false,
+    "pausado": true,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
-    "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No solo eso\"",
+    "necesitaAtencion": false,
+    "motivoAtencion": null,
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
