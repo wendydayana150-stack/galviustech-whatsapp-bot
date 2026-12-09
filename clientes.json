@@ -433,9 +433,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-09T14:54:38.207Z"
+      "ultimoEnvio": "2026-12-09T15:56:13.740Z",
+      "horas3": true
     }
   },
   {
@@ -4166,6 +4167,13 @@
         "fecha": "2026-12-09T14:54:26.563Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEkJEOTVBNkUyNkVBNjNBRTdDQgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Proyector Portátil Minimalista Smart Cinema y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-09T15:56:12.667Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY3ODM0OTEzMDQwODA5NhUUABEYEkYwMEY3MDY5M0MwNzlENkVERAA="
       }
     ],
     "paso": "confirmar_producto",
@@ -4193,7 +4201,9 @@
       "texto": "Formas de pago"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-09T15:56:13.740Z"
     }
   },
   {
