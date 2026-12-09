@@ -3,8 +3,8 @@
     "telefono": "CO.1199761963010517",
     "nombre": "castañeda",
     "primerContacto": "2026-12-09T02:19:16.918Z",
-    "ultimoContacto": "2026-12-09T02:19:16.918Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T02:20:15.320Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-09T02:19:16.166Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE5OTc2MTk2MzAxMDUxNxUUABEYEkZBMkEzQkQ3NkQ3QjhFQTlBOQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "MS",
+        "fecha": "2026-12-09T02:20:06.570Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Perfecto! Ya veo que quieres saber más del módem.\n\nLas versiones que tenemos son:\n📶 Modem WiFi Portátil 4G - $199.900, envío GRATIS\n📶 Modem WiFi Portátil 4G/5G - $199.900 + $26.000 envío\n📶 Modem WiFi Portátil 5G - $199.900 + $26.000 envío\n\nUsan SIM de Claro, Movistar, Tigo o WOM y conectan hasta 10 dispositivos a la vez.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Para qué lo necesitas, trabajo, estudio, hogar o viajes? Así te recomiendo el ideal para ti.",
+        "fecha": "2026-12-09T02:20:14.041Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE5OTc2MTk2MzAxMDUxNxUUABEYEjZGRjFBQ0ZGNDk1QzA1ODJCRQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-09T02:20:14.507Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE5OTc2MTk2MzAxMDUxNxUUABEYEjkwRjI4NzQ5MDY5MDBGMzgyOAA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/gLBeiia5Z",
       "fecha": "2026-12-09T02:19:14.854Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573233532403",
