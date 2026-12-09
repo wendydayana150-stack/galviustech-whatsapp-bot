@@ -3,8 +3,8 @@
     "telefono": "573504616841",
     "nombre": "perezperside",
     "primerContacto": "2026-12-09T21:26:06.764Z",
-    "ultimoContacto": "2026-12-09T21:26:06.764Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-09T21:28:08.179Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-09T21:26:05.776Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczNTA0NjE2ODQxFQIAERgSQjRGMTIzODhEQTE4MTRBRDM1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Funciona con luz propia",
+        "fecha": "2026-12-09T21:28:03.013Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Los módems portátiles de GalviusTech no funcionan con luz propia, se alimentan con batería recargable USB-C que dura hasta 14 horas encendidos.\n\nAsí puedes llevar internet donde no hay electricidad o cortes de luz, usando la batería para conectarte todo el día sin preocupaciones.\n\n¿En qué municipio o vereda lo necesitas para recomendarte la mejor versión según cobertura?",
+        "fecha": "2026-12-09T21:28:07.403Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczNTA0NjE2ODQxFQIAERgSMjI3M0ZDNDQ5MkEyRDE5RTExAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/9rXIPBYtm",
       "fecha": "2026-12-09T21:26:04.710Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573218812179",
