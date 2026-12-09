@@ -157,6 +157,13 @@
         "fecha": "2026-12-09T14:27:23.706Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA5OTU4NDcyFQIAERgSNDcwRDFBQkIxOUVBRTA1MjFFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-09T15:36:12.213Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA5OTU4NDcyFQIAERgSNjc3OTA5MTg3REIyQ0QyRUY2AA=="
       }
     ],
     "paso": "conversando",
@@ -177,7 +184,12 @@
       "url": "https://fb.me/5r4EZIiEV",
       "fecha": "2026-12-09T14:27:22.819Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-09T15:36:14.407Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573117583606",
@@ -280,6 +292,13 @@
         "texto": "[Envio fotos: Modem 4G, Modem 5G]",
         "fecha": "2026-12-09T14:27:24.349Z",
         "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G/5G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-09T15:36:13.421Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3NTgzNjA2FQIAERgSMjlGMkU0MUZEMThBQkUwNzVBAA=="
       }
     ],
     "paso": "conversando",
@@ -302,7 +321,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-09T15:36:14.407Z"
     }
   },
   {
