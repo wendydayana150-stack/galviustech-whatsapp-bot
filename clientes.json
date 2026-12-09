@@ -3,8 +3,8 @@
     "telefono": "573022570315",
     "nombre": "jessid",
     "primerContacto": "2026-12-09T16:20:26.216Z",
-    "ultimoContacto": "2026-12-09T16:30:16.219Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-09T16:30:56.613Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,6 +97,18 @@
         "fecha": "2026-12-09T16:30:15.173Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSMTE1N0NFNkU1RjBCQkRBRTU5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No solo eso",
+        "fecha": "2026-12-09T16:30:52.106Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, Jhoana, me parece importante que resuelvan lo que pasó con tu pedido en la oficina de Interrapidisimo. Ya dejé la nota para que nuestro equipo de atención te dé seguimiento personalizado y te ayuden a aclarar cualquier problema.\n\n¿Quieres que mientras tanto te ayude a hacer un nuevo pedido o que te informe sobre algo más?",
+        "fecha": "2026-12-09T16:30:55.663Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDIyNTcwMzE1FQIAERgSQzVFMEY4NkVGRjgyN0EwNEEyAA=="
       }
     ],
     "paso": "conversando",
@@ -106,7 +118,7 @@
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
-    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Reclamo en oficina de interrapidicimo  mi nombre mini Jhoana Sanabria a san José del guaviare 302257\"",
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"No solo eso\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
