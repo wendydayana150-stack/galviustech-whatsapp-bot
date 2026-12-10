@@ -619,8 +619,8 @@
     "telefono": "573233100461",
     "nombre": "Paola 🥰😍",
     "primerContacto": "2026-12-10T00:59:40.272Z",
-    "ultimoContacto": "2026-12-10T00:59:40.272Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T01:51:14.056Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -640,6 +640,18 @@
         "fecha": "2026-12-10T00:59:39.097Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjMzMTAwNDYxFQIAERgSMjE1NDg2OTQ0NjFBRTc4NkFFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Para a ser un pedido",
+        "fecha": "2026-12-10T01:51:10.024Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro! 😊 Para ayudarte a dejar tu pedido listo, dime qué producto quieres comprar y en qué ciudad o municipio estás para confirmar el envío. ¿Cuál equipo te interesa?",
+        "fecha": "2026-12-10T01:51:13.051Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjMzMTAwNDYxFQIAERgSMEY4Q0IwMTgyNEY1RTM5NTUzAA=="
       }
     ],
     "paso": "conversando",
@@ -655,7 +667,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573213996845",
