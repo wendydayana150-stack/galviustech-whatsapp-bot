@@ -105,8 +105,8 @@
     "telefono": "573213996845",
     "nombre": "ALEX",
     "primerContacto": "2026-12-10T00:59:37.655Z",
-    "ultimoContacto": "2026-12-10T01:06:56.948Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-10T01:07:18.385Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -256,9 +256,21 @@
         "fecha": "2026-12-10T01:06:56.077Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSMDJDQUI5RTA0ODA4NTAyM0YzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "CUMARIBO VICHADA",
+        "fecha": "2026-12-10T01:07:17.303Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-10T01:07:17.306Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSNzg5QUI3RDE0QzlBMDc0RjQzAA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-portatil-5g",
       "nombreProducto": "Modem WiFi Portatil 5G",
@@ -266,7 +278,8 @@
       "telefono": "573213996845",
       "departamento": "Vichada",
       "nombreCliente": "CUMARIBO",
-      "celular": "3213996845"
+      "celular": "3213996845",
+      "ciudad": "CUMARIBO VICHADA"
     },
     "pausado": false,
     "etapaManual": null,
