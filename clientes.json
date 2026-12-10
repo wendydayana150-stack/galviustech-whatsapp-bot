@@ -3,8 +3,8 @@
     "telefono": "573026969464",
     "nombre": "SAMSUNG A57 JUANCHO POLO",
     "primerContacto": "2026-12-10T01:14:46.221Z",
-    "ultimoContacto": "2026-12-10T01:14:46.221Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T01:15:05.584Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-10T01:14:45.510Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDI2OTY5NDY0FQIAERgSMjk2MTQyMDYzNjI1RDNDOUM4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Funciona con sim ?",
+        "fecha": "2026-12-10T01:15:02.694Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, el módem funciona con SIM de cualquier operador en Colombia: Claro, Movistar, Tigo, WOM, ETB, lo que tengas. Solo insertas la SIM, enciendes el módem y listo, conecta hasta 10 dispositivos.\n\n¿Me cuentas para qué lo necesitas o dónde lo usarías, así te recomiendo el mejor modelo para ti?",
+        "fecha": "2026-12-10T01:15:04.566Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDI2OTY5NDY0FQIAERgSRkI5QjVCMjRCMTg1MzdDQjZGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/5r4EZIiEV",
       "fecha": "2026-12-10T01:14:44.562Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573042289854",
