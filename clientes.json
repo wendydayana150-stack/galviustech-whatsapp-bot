@@ -3,8 +3,8 @@
     "telefono": "573212662645",
     "nombre": "de mi sedice",
     "primerContacto": "2026-12-10T22:18:21.859Z",
-    "ultimoContacto": "2026-12-10T22:18:21.859Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T22:20:39.067Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-10T22:18:21.136Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEyNjYyNjQ1FQIAERgSM0YwMkFCMDJFOUM4N0I0QzE4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenas tardes una pregunta cogue internet en lugares q no ay ningún tipo de señal",
+        "fecha": "2026-12-10T22:20:30.548Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Buenas tardes 😊 Mira, el módem capta señal mucho mejor que un celular común porque tiene antena de mayor potencia, así que puede funcionar incluso donde el celular no tiene señal.\n\nPero si en tu zona realmente no llega señal de ningún operador (Claro, Movistar, Tigo, etc.), el módem no va a funcionar porque necesita esa señal para conectarse.\n\n¿En qué municipio o vereda quieres usarlo? Así confirmo al detalle si te sirve el modem.",
+        "fecha": "2026-12-10T22:20:37.985Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEyNjYyNjQ1FQIAERgSODREQ0FEMkQxNjU2NEE4NTM4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/2b84LKRWh3",
       "fecha": "2026-12-10T22:18:20.020Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573128578543",
