@@ -63,8 +63,8 @@
     "telefono": "573209208863",
     "nombre": "Rodriguez",
     "primerContacto": "2026-12-10T20:34:07.709Z",
-    "ultimoContacto": "2026-12-10T20:34:07.709Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T21:16:00.318Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,13 +97,25 @@
         "fecha": "2026-12-10T20:34:06.908Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA5MjA4ODYzFQIAERgSMDhFRTc3N0UyRDA5QkMzREUxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No hay más pequeños",
+        "fecha": "2026-12-10T21:15:55.127Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, no tenemos modems más pequeños, pero los nuestros están diseñados para ser portátiles y fáciles de llevar donde necesites internet, con mejor cobertura que un celular normal en zonas rurales o aisladas.\n\nSegún tu zona y uso, ¿quieres que te recomiende uno de los tres modelos que tenemos: 4G, 4G/5G o 5G? Así te ayudo a escoger perfecto para lo que necesitas.",
+        "fecha": "2026-12-10T21:15:59.222Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA5MjA4ODYzFQIAERgSNjlEREVEOEFDRDJFRDFDM0E4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -117,7 +129,10 @@
       "url": "https://fb.me/2b84LKRWh3",
       "fecha": "2026-12-10T20:34:05.630Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573024524331",
