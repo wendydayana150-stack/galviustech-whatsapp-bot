@@ -105,8 +105,8 @@
     "telefono": "573213996845",
     "nombre": "ALEX",
     "primerContacto": "2026-12-10T00:59:37.655Z",
-    "ultimoContacto": "2026-12-10T01:04:02.665Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-10T01:04:47.766Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -158,13 +158,25 @@
         "fecha": "2026-12-10T01:04:01.727Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSNDQ1RTgxRThFM0VFREU5NzkxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "OK",
+        "fecha": "2026-12-10T01:04:44.221Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, dime para qué necesitas el módem: ¿trabajo, estudio, tu negocio o para uso en casa? Así te recomiendo la versión ideal para ti. ¿Qué uso le vas a dar?",
+        "fecha": "2026-12-10T01:04:46.922Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSMzU1RTJCQkM3NzZCQjJBREIxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
