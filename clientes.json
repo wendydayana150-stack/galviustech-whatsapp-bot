@@ -3,8 +3,8 @@
     "telefono": "573104367599",
     "nombre": "Jaime antonio Cortez",
     "primerContacto": "2026-12-10T11:43:17.568Z",
-    "ultimoContacto": "2026-12-10T11:43:17.568Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T11:55:25.884Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-10T11:43:16.575Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA0MzY3NTk5FQIAERgSMzc4RDI4NzQ1MEJBNjVDMTU2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Es para una vereda Serca de nechí Antioquia",
+        "fecha": "2026-12-10T11:55:20.582Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, para una vereda cerca de Nechí en Antioquia, te recomiendo el *Modem WiFi Portátil 4G/5G*. \n\n🔹 Funciona muy bien en zonas rurales, conecta hasta 10 dispositivos y te lleva internet para trabajar, estudiar o tu hogar.\n🔹 Fácil de usar y transportar, combina cobertura 4G y 5G para una mejor conexión.\nLa inversión sería de $199.900 más $26.000 de envío.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe a tu dirección o prefieres recogerlo en la oficina de la transportadora?",
+        "fecha": "2026-12-10T11:55:24.422Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0MzY3NTk5FQIAERgSNDJEOUZCQzg1Qzg0OEZBNzlCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-10T11:55:24.989Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0MzY3NTk5FQIAERgSQTRBQkFBNEE1OEFDNDg4NEQ4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/2b84LKRWh3",
       "fecha": "2026-12-10T11:43:15.512Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573185279020",
