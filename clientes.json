@@ -3,8 +3,8 @@
     "telefono": "573212662645",
     "nombre": "de mi sedice",
     "primerContacto": "2026-12-10T22:18:21.859Z",
-    "ultimoContacto": "2026-12-10T22:22:24.185Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-10T22:23:26.747Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -61,6 +61,18 @@
         "fecha": "2026-12-10T22:22:23.345Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEyNjYyNjQ1FQIAERgSRjcxRkRFOTcxNjI2QkFDMDNBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No x el momento muchas gracias",
+        "fecha": "2026-12-10T22:23:22.868Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, cuando necesites aquí estaré para ayudarte 😊 Recuerda que la promoción con 30% de descuento en nuestros productos sigue vigente, por si después te animas.\n\n¿Quieres que te quede guardada esta info para cuando decidas volver?",
+        "fecha": "2026-12-10T22:23:25.850Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEyNjYyNjQ1FQIAERgSNjlDMUQyRjdDRDVENTBGRDNCAA=="
       }
     ],
     "paso": "conversando",
@@ -71,7 +83,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
