@@ -9033,8 +9033,8 @@
     "telefono": "573219866816",
     "nombre": "José",
     "primerContacto": "2026-12-08T14:38:46.349Z",
-    "ultimoContacto": "2026-12-08T15:48:00.194Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-10T15:30:44.779Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -9095,13 +9095,25 @@
         "fecha": "2026-12-10T14:14:23.747Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSNDc1NzJBRjZGMkE3N0MzNTc1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "H",
+        "fecha": "2026-12-10T15:30:41.692Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, ¿cómo te puedo ayudar con el módem y el reloj? 😊\n\nDime, ¿en qué municipio o vereda piensas usar el modem? ¿Y para qué lo necesitas? Trabajo, estudio, hogar o viajar.\n\nAsí te recomiendo la mejor opción para ti.",
+        "fecha": "2026-12-10T15:30:43.663Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSMzZGQ0Q2NTc3N0VFQjAyREZEAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -9117,10 +9129,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-10T14:14:24.771Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-9"
   },
