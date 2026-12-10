@@ -4132,8 +4132,8 @@
     "telefono": "573117583606",
     "nombre": "😁",
     "primerContacto": "2026-12-09T14:23:31.725Z",
-    "ultimoContacto": "2026-12-09T14:27:27.604Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-10T15:09:29.423Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4236,13 +4236,20 @@
         "fecha": "2026-12-09T15:36:13.421Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3NTgzNjA2FQIAERgSMjlGMkU0MUZEMThBQkUwNzVBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola 😁, sobre Modem 4G/5G",
+        "fecha": "2026-12-10T15:09:28.423Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3NTgzNjA2FQIAERgSQTFENTMwNTE5NEE2NTUxRUZBAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -4258,10 +4265,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-09T16:36:11.814Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-10"
   },
