@@ -4534,8 +4534,8 @@
     "telefono": "573106637656",
     "nombre": "Juan Pablo Vega",
     "primerContacto": "2026-12-09T10:23:05.948Z",
-    "ultimoContacto": "2026-12-09T10:23:05.948Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-10T15:10:25.451Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -4582,6 +4582,13 @@
         "fecha": "2026-12-09T12:26:34.162Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2NjM3NjU2FQIAERgSMkY5NDA2NzM2ODM3RjdERDMzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Juan Pablo Vega, sobre nuestros productos",
+        "fecha": "2026-12-10T15:10:24.227Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NjM3NjU2FQIAERgSMTcyRjE1RjEyN0E4MzVDOUExAA=="
       }
     ],
     "paso": "conversando",
@@ -4604,10 +4611,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-09T12:26:35.333Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-10"
   },
