@@ -105,8 +105,8 @@
     "telefono": "573213996845",
     "nombre": "ALEX",
     "primerContacto": "2026-12-10T00:59:37.655Z",
-    "ultimoContacto": "2026-12-10T01:04:47.766Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-10T01:05:26.097Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -170,13 +170,32 @@
         "fecha": "2026-12-10T01:04:46.922Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSMzU1RTJCQkM3NzZCQjJBREIxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "5G",
+        "fecha": "2026-12-10T01:05:18.712Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, si tienes buena cobertura 5G en tu zona, el *Módem WiFi Portátil 5G* es una gran inversión porque te da velocidad y conexión rápida donde lo uses.\n\nTe conecta varios dispositivos, es fácil de llevar, con batería que dura hasta 14 horas y es perfecto para casa, finca, trabajo o estudiar. La inversión es de $199.900 + $26.000 de envío.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te lo envíe a tu casa o prefieres otra dirección?",
+        "fecha": "2026-12-10T01:05:24.594Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSM0E1RjQwM0NFRTg1MTE1RkVCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-10T01:05:25.061Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTk2ODQ1FQIAERgSRTYzRTk3RkNCOUFGMDFERUJDAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
