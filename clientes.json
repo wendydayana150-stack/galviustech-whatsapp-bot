@@ -3788,9 +3788,10 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-10T15:36:09.148Z"
+      "ultimoEnvio": "2026-12-10T16:36:08.428Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-10"
   },
@@ -9277,6 +9278,13 @@
         "fecha": "2026-12-10T15:30:43.663Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSMzZGQ0Q2NTc3N0VFQjAyREZEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G/5G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-10T16:36:07.423Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE5ODY2ODE2FQIAERgSQzg5RkQ2NjRBNDVGRENBNTI3AA=="
       }
     ],
     "paso": "conversando",
@@ -9299,7 +9307,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-10T16:36:08.428Z"
     },
     "escasezFecha": "2026-12-9"
   },
