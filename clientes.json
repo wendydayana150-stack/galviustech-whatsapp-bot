@@ -3,8 +3,8 @@
     "telefono": "573219019274",
     "nombre": "tovarramirez0879@gmil.Com",
     "primerContacto": "2026-12-10T01:19:16.108Z",
-    "ultimoContacto": "2026-12-10T01:25:40.883Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-10T01:27:08.166Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -191,10 +191,34 @@
         "fecha": "2026-12-10T01:25:40.050Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE5MDE5Mjc0FQIAERgSMzhGNENFMTI2N0E2MkUwMzZFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Quiero este",
+        "fecha": "2026-12-10T01:27:03.381Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Excelente elección! 🙌 Te ayudo a dejar tu pedido listo para el *Modem WiFi Portátil 4G*. \n\nSolo dime a qué dirección te lo envío y listo para que disfrutes de internet donde más lo necesitas.",
+        "fecha": "2026-12-10T01:27:06.280Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE5MDE5Mjc0FQIAERgSMURERENCQ0Y2MTMxMUY4OUNEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-10T01:27:07.065Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE5MDE5Mjc0FQIAERgSRjZCOUIyNTJEMDczNTAzNTZBAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g",
+      "nombreProducto": "Modem WiFi Portatil 4G",
+      "precio": 199900,
+      "telefono": "573219019274"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g",
