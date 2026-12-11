@@ -3,8 +3,8 @@
     "telefono": "CO.986182830976256",
     "nombre": "アレハンドロ・ホセ・グイド DJ",
     "primerContacto": "2026-12-11T04:21:29.064Z",
-    "ultimoContacto": "2026-12-11T04:27:27.805Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-11T04:28:15.925Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -175,14 +175,27 @@
         "fecha": "2026-12-11T04:27:26.895Z",
         "estado": "enviado",
         "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSMjY4QjMxMEVBRjkwOEIzQTY3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Alejandro",
+        "fecha": "2026-12-11T04:28:14.901Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-11T04:28:14.904Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSQzA2RjQ0Njk1OTJGQTdGOEIxAA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
-      "telefono": "CO.986182830976256"
+      "telefono": "CO.986182830976256",
+      "nombreCliente": "Alejandro"
     },
     "pausado": false,
     "etapaManual": null,
