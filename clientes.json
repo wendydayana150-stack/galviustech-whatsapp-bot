@@ -3,8 +3,8 @@
     "telefono": "573143137537",
     "nombre": "Coco",
     "primerContacto": "2026-12-11T02:34:25.736Z",
-    "ultimoContacto": "2026-12-11T02:34:25.736Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T02:39:45.195Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-11T02:34:25.146Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQzMTM3NTM3FQIAERgSMTFCRjIwNEJFNkEwNDY2NkMzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Elías Huila",
+        "fecha": "2026-12-11T02:39:39.303Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, en Elías, Huila.\n\nLos modems GALVIUSTECH fueron diseñados para mejorar la señal donde el celular no llega bien, especialmente en zonas rurales como esa.\n\nEstas son las opciones:\n• 📶 *Modem WiFi Portatil 4G*: conexión estable en zonas sin fibra, envío GRATIS, inversión $199.900.\n• 📶 *Modem WiFi Portatil 4G/5G*: conexión 4G y 5G para mayor velocidad y compatibilidad, inversión $199.900 + $26.000 envío.\n• 📶 *Modem WiFi Portatil 5G*: para zonas con buena cobertura 5G, inversión $199.900 + $26.000 envío.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Cuál necesitas para estudio, trabajo, negocio o hogar? Así te ayudo a elegir el mejor.",
+        "fecha": "2026-12-11T02:39:43.989Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQzMTM3NTM3FQIAERgSRTE2RjZDQUE0NzJBMEU3QkJGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-11T02:39:44.423Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQzMTM3NTM3FQIAERgSQTQ5NThBREIxREUxNUJGN0JBAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/2b84LKRWh3",
       "fecha": "2026-12-11T02:34:24.201Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573105211046",
