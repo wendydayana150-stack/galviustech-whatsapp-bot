@@ -174,8 +174,8 @@
     "telefono": "573138433818",
     "nombre": "huertas",
     "primerContacto": "2026-12-11T00:03:20.450Z",
-    "ultimoContacto": "2026-12-11T00:53:16.535Z",
-    "mensajes": 18,
+    "ultimoContacto": "2026-12-11T00:54:42.931Z",
+    "mensajes": 19,
     "conversacion": [
       {
         "rol": "cliente",
@@ -354,9 +354,21 @@
         "fecha": "2026-12-11T00:53:15.360Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSRjg3OTYwREU2QzhDMDA1QUU1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Puerto Berrío Antioquía",
+        "fecha": "2026-12-11T00:54:42.030Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-11T00:54:42.033Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSMkEzQUUwQzczREUzNUU0QjY3AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -364,7 +376,8 @@
       "telefono": "573138433818",
       "nombreCliente": "Iván Yesid Murcia huertas",
       "celular": "3180037199",
-      "departamento": "Antioquia"
+      "departamento": "Antioquia",
+      "ciudad": "Puerto Berrío Antioquía"
     },
     "pausado": false,
     "etapaManual": null,
