@@ -3,8 +3,8 @@
     "telefono": "573042346123",
     "nombre": "velasco4566cc",
     "primerContacto": "2026-12-11T17:13:36.222Z",
-    "ultimoContacto": "2026-12-11T17:32:49.353Z",
-    "mensajes": 13,
+    "ultimoContacto": "2026-12-11T17:33:39.460Z",
+    "mensajes": 14,
     "conversacion": [
       {
         "rol": "cliente",
@@ -195,9 +195,21 @@
         "fecha": "2026-12-11T17:32:48.172Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSNkUzNTRGRDdBMTIwQjhCMzkzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En gaitania",
+        "fecha": "2026-12-11T17:33:38.357Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Por ultimo, que medio de pago prefieres? (contraentrega, transferencia, Nequi, llave Bre-B, Sistecrédito a cuotas u otro)",
+        "fecha": "2026-12-11T17:33:38.361Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSMDEwRjE0RUY2Qzg1OEI4QzY4AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_pago",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -206,7 +218,8 @@
       "nombreCliente": "Daniel Velasco",
       "celular": "3042346123",
       "departamento": "Tolima",
-      "direccion": "Recoge en oficina de Interrapidísimo"
+      "direccion": "Recoge en oficina de Interrapidísimo",
+      "ciudad": "En gaitania"
     },
     "pausado": false,
     "etapaManual": null,
