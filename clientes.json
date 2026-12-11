@@ -3,8 +3,8 @@
     "telefono": "573042346123",
     "nombre": "velasco4566cc",
     "primerContacto": "2026-12-11T17:13:36.222Z",
-    "ultimoContacto": "2026-12-11T17:32:16.062Z",
-    "mensajes": 12,
+    "ultimoContacto": "2026-12-11T17:32:49.353Z",
+    "mensajes": 13,
     "conversacion": [
       {
         "rol": "cliente",
@@ -176,6 +176,25 @@
         "fecha": "2026-12-11T17:32:14.901Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSQjE0NzI1QTk4RjRBQjkyMjAyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En gaitania Tolima mándeme en la oficina de interrapidicimo",
+        "fecha": "2026-12-11T17:32:44.208Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, te lo envío a la oficina de Interrapidisimo en Gaitania, Tolima.\n\nLa inversión es $199.900 + $26.000 de envío, pagando al recibir y con garantía de 30 días.\n\nTe ayudo a dejar tu pedido listo para despacho, ¿me puedes enviar tus datos cuando quieras?",
+        "fecha": "2026-12-11T17:32:47.144Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSQzYzNjQzOUQ4Mjg2RkNGNTZDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu nombre, tu celular, tu departamento y dónde lo recibes, no hace falta repetirlo.\n\nSolo me falta: ¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-11T17:32:48.172Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSNkUzNTRGRDdBMTIwQjhCMzkzAA=="
       }
     ],
     "paso": "pedido_ciudad",
@@ -184,9 +203,10 @@
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573042346123",
-      "departamento": "Tolima",
       "nombreCliente": "Daniel Velasco",
-      "celular": "3042346123"
+      "celular": "3042346123",
+      "departamento": "Tolima",
+      "direccion": "Recoge en oficina de Interrapidísimo"
     },
     "pausado": false,
     "etapaManual": null,
