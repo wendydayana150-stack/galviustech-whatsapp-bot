@@ -366,6 +366,13 @@
         "fecha": "2026-12-11T00:54:42.033Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSMkEzQUUwQzczREUzNUU0QjY3AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Iván! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Iván Yesid Murcia huertas\n✅ Cel: 3180037199\n✅ Puerto Berrío Antioquía, Antioquia\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-11T01:31:22.774Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSRDc1QzRCOTNCNzg1OTc0MTJDAA=="
       }
     ],
     "paso": "pedido_direccion",
@@ -397,7 +404,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-11T01:31:23.877Z"
     }
   },
   {
