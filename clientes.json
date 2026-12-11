@@ -686,8 +686,8 @@
     "telefono": "573206654277",
     "nombre": "Duban",
     "primerContacto": "2026-12-11T06:06:06.483Z",
-    "ultimoContacto": "2026-12-11T06:07:10.699Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-11T18:00:14.403Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -746,6 +746,18 @@
         "fecha": "2026-12-11T12:01:23.013Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA2NjU0Mjc3FQIAERgSRUM5NzY0RDZFRUExN0JBMkREAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola",
+        "fecha": "2026-12-11T18:00:10.229Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! Soy Michell de GalviusTech, ¿en qué ciudad o vereda necesitas el módem y para qué lo vas a usar: estudio, trabajo, negocio o casa? Así te recomiendo el que mejor se adapta.",
+        "fecha": "2026-12-11T18:00:13.326Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA2NjU0Mjc3FQIAERgSNDU0NUZCNzE0RDg1MzQ5RkYwAA=="
       }
     ],
     "paso": "conversando",
@@ -768,10 +780,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-11T12:01:30.090Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
