@@ -3,8 +3,8 @@
     "telefono": "573105211046",
     "nombre": "anyelis302560",
     "primerContacto": "2026-12-11T02:22:03.925Z",
-    "ultimoContacto": "2026-12-11T02:33:58.047Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-11T02:34:15.795Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -178,14 +178,27 @@
         "fecha": "2026-12-11T02:33:57.119Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSMzQ5REVFRDEwNjM5MkVGQzQyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Freiluis",
+        "fecha": "2026-12-11T02:34:14.585Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-11T02:34:14.588Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSRUY1QkMwQ0Q5RDM1NzRGQjlCAA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
-      "telefono": "573105211046"
+      "telefono": "573105211046",
+      "nombreCliente": "Freiluis"
     },
     "pausado": false,
     "etapaManual": null,
