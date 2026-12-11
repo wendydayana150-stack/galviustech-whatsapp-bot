@@ -3213,8 +3213,8 @@
     "telefono": "573144096269",
     "nombre": "....",
     "primerContacto": "2026-12-10T14:17:21.654Z",
-    "ultimoContacto": "2026-12-10T14:17:21.654Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T15:06:51.985Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3254,6 +3254,13 @@
         "fecha": "2026-12-10T15:26:07.859Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ0MDk2MjY5FQIAERgSOTA3OTA3N0MxRDA2MzY2RUIwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola ...., sobre nuestros productos",
+        "fecha": "2026-12-11T15:06:50.377Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ0MDk2MjY5FQIAERgSRjkwODJEQjBBRjFEOTlEMEFGAA=="
       }
     ],
     "paso": "conversando",
@@ -3271,10 +3278,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-10T16:26:08.679Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-11"
   },
