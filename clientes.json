@@ -3,8 +3,8 @@
     "telefono": "573105211046",
     "nombre": "anyelis302560",
     "primerContacto": "2026-12-11T02:22:03.925Z",
-    "ultimoContacto": "2026-12-11T02:22:03.925Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T02:23:29.322Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-11T02:22:02.976Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSQTcyREY5Q0ZCNDAwODhBMTc0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Me muestre",
+        "fecha": "2026-12-11T02:23:18.584Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí. Aquí tienes las 3 versiones disponibles con sus beneficios:\n\n1️⃣ *Modem WiFi Portátil 4G* ($199.900, envío GRATIS): Ideal para fincas, veredas y lugares sin fibra óptica. Conecta varios dispositivos y dura hasta 14 horas.\n\n2️⃣ *Modem WiFi Portátil 4G/5G* ($199.900 + $26.000 envío): Más versátil, funciona en 4G y 5G, perfecto para zonas donde aún está llegando el 5G o para tener mejor velocidad.\n\n3️⃣ *Modem WiFi Portátil 5G* ($199.900 + $26.000 envío): Usa solo 5G, para quienes tienen cobertura estable y quieren máxima rapidez.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nLa inversión sería desde $199.900. ¿En qué municipio o vereda lo usarías para ayudarte a elegir el mejor?",
+        "fecha": "2026-12-11T02:23:27.592Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSQTY3OEE0Mzk4MDgxN0Y0NTBGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-11T02:23:28.195Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSQjVBMUQ5RUFDRjNBMUM3NUQxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/8vDZu5P1o",
       "fecha": "2026-12-11T02:22:01.441Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573124371647",
