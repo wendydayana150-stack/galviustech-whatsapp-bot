@@ -3824,8 +3824,8 @@
     "telefono": "573185279020",
     "nombre": "Eduardo",
     "primerContacto": "2026-12-10T06:57:46.835Z",
-    "ultimoContacto": "2026-12-10T06:57:46.835Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T15:08:24.968Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3872,6 +3872,13 @@
         "fecha": "2026-12-10T12:06:11.565Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTg1Mjc5MDIwFQIAERgSRDgwOEMzREU5NzRGN0QzQTZDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Eduardo, sobre nuestros productos",
+        "fecha": "2026-12-11T15:08:23.759Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTg1Mjc5MDIwFQIAERgSNDU3MDVENDM5Rjk2NzY1Qzg3AA=="
       }
     ],
     "paso": "conversando",
@@ -3894,10 +3901,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-10T12:06:20.628Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-11"
   },
