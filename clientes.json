@@ -229,8 +229,8 @@
     "telefono": "573213979886",
     "nombre": "nixerjesus",
     "primerContacto": "2026-12-11T19:20:23.443Z",
-    "ultimoContacto": "2026-12-11T21:32:17.795Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-11T21:32:33.367Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -380,9 +380,21 @@
         "fecha": "2026-12-11T21:32:16.632Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSMTkyMzhCRjUzQzc0RTlGQkY4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "La hormiga",
+        "fecha": "2026-12-11T21:32:32.107Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-11T21:32:32.110Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSN0Q4QUMyMkRFNzU4M0I2MEU3AA=="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g",
       "nombreProducto": "Modem WiFi Portatil 4G",
@@ -390,7 +402,8 @@
       "telefono": "573213979886",
       "nombreCliente": "Nixer jesus",
       "celular": "3213979880",
-      "departamento": "Putumayo"
+      "departamento": "Putumayo",
+      "ciudad": "La hormiga"
     },
     "pausado": false,
     "etapaManual": null,
