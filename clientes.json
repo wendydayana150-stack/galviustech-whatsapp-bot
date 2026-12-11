@@ -3,8 +3,8 @@
     "telefono": "CO.986182830976256",
     "nombre": "アレハンドロ・ホセ・グイド DJ",
     "primerContacto": "2026-12-11T04:21:29.064Z",
-    "ultimoContacto": "2026-12-11T04:26:40.725Z",
-    "mensajes": 7,
+    "ultimoContacto": "2026-12-11T04:26:59.030Z",
+    "mensajes": 8,
     "conversacion": [
       {
         "rol": "cliente",
@@ -144,15 +144,30 @@
         "fecha": "2026-12-11T04:26:39.698Z",
         "estado": "enviado",
         "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSREQxQzU1MkFBQjY2NTQxOTFBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-11T04:26:57.828Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-11T04:26:58.168Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSMkUwOUYxQTFGN0Q4ODAyRUM3AA=="
       }
     ],
-    "paso": "confirmar_producto",
+    "paso": "pedido_nombre",
     "pedido": {
-      "productoId": "reflector-solar-jortan-2000w"
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "CO.986182830976256"
     },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "reflector-solar-jortan-2000w",
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
