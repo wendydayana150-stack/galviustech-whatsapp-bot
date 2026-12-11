@@ -3,8 +3,8 @@
     "telefono": "573148198764",
     "nombre": "Karen González Acevedo",
     "primerContacto": "2026-12-11T00:16:52.284Z",
-    "ultimoContacto": "2026-12-11T00:19:33.335Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-11T00:20:38.404Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -68,6 +68,18 @@
         "fecha": "2026-12-11T00:19:32.497Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ4MTk4NzY0FQIAERgSRUUzNzQxMEQ0NzQyQkIwRjg0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "La verdad me gustaría pedirlo para el jueves que me paguen",
+        "fecha": "2026-12-11T00:20:37.450Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Lo siento 🙏 los pedidos no se apartan, ya que son unidades en *PROMOCIÓN* y quedan *pocas unidades* 🔥\n\nSi lo quieres asegurar, lo pedimos ahora mismo y pagas al recibir 🚚 ¿Seguimos?",
+        "fecha": "2026-12-11T00:20:37.451Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4MTk4NzY0FQIAERgSQ0MxOUJFNUQ2REM3QTA0MDMwAA=="
       }
     ],
     "paso": "conversando",
@@ -80,7 +92,12 @@
     "motivoAtencion": null,
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
-    "esperaCompra": null,
+    "esperaCompra": {
+      "fecha": "2026-12-17",
+      "texto": "La verdad me gustaría pedirlo para el jueves que me paguen",
+      "desde": "2026-12-11T00:20:37.451Z",
+      "avisado": false
+    },
     "interesColor": null,
     "anuncio": {
       "titulo": "Importech Colombia",
