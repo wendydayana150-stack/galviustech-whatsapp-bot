@@ -3,8 +3,8 @@
     "telefono": "573117303988",
     "nombre": "Daniel lopez",
     "primerContacto": "2026-12-11T18:16:24.179Z",
-    "ultimoContacto": "2026-12-11T18:16:24.179Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T18:16:30.854Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-11T18:16:23.352Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3MzAzOTg4FQIAERgSRENGOUQ4NjlERDg1QzM0OTcyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenas",
+        "fecha": "2026-12-11T18:16:27.574Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, ¿en qué municipio o vereda necesitas usar el módem? Así te puedo recomendar el que mejor funciona para tu zona y uso. ¿Para qué lo necesitas? (trabajo, estudio, hogar, viaje)",
+        "fecha": "2026-12-11T18:16:29.826Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3MzAzOTg4FQIAERgSRTQ3NTE2QkM0RjFGRkYxM0YyAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/hrDJT8GKT",
       "fecha": "2026-12-11T18:16:22.036Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.1728935548945873",
