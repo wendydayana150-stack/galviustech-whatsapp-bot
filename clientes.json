@@ -3,8 +3,8 @@
     "telefono": "573042346123",
     "nombre": "velasco4566cc",
     "primerContacto": "2026-12-11T17:13:36.222Z",
-    "ultimoContacto": "2026-12-11T17:29:40.363Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-11T17:30:20.091Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -152,15 +152,28 @@
         "fecha": "2026-12-11T17:29:39.236Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSMjgyMTE4RjQxRkMzOTExMjlBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Daniel Velasco",
+        "fecha": "2026-12-11T17:30:18.802Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-11T17:30:18.812Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSMEYxNEJENzE2RjA2NDE2RDAxAA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573042346123",
-      "departamento": "Tolima"
+      "departamento": "Tolima",
+      "nombreCliente": "Daniel Velasco"
     },
     "pausado": false,
     "etapaManual": null,
