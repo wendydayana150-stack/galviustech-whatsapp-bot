@@ -3720,8 +3720,8 @@
     "telefono": "573104367599",
     "nombre": "Jaime antonio Cortez",
     "primerContacto": "2026-12-10T11:43:17.568Z",
-    "ultimoContacto": "2026-12-10T11:55:25.884Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-11T15:08:11.672Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3787,13 +3787,20 @@
         "fecha": "2026-12-10T13:56:11.686Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA0MzY3NTk5FQIAERgSMDMwREU4MzQ3MDkzQzI0NURFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Jaime antonio Cortez, sobre Modem 4G/5G",
+        "fecha": "2026-12-11T15:08:10.729Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA0MzY3NTk5FQIAERgSQjk5NEJEQjcyRTE5OUQ4MkIwAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -3809,10 +3816,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-10T13:56:12.684Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-11"
   },
