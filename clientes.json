@@ -3,8 +3,8 @@
     "telefono": "573042346123",
     "nombre": "velasco4566cc",
     "primerContacto": "2026-12-11T17:13:36.222Z",
-    "ultimoContacto": "2026-12-11T17:13:36.222Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T17:16:47.482Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-11T17:13:35.302Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSRUI1MEYxNTI1RTRFRkM3NzYzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Se puede revisar antes de sacar el producto",
+        "fecha": "2026-12-11T17:16:42.803Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, puedes abrir y revisar el módem antes de pagarlo. Además, llega sellado en una bolsa transparente para que veas que está nuevo y completo.\n\n¿Este modem lo usarías para estudiar, trabajar, tu casa o viaje? Así te recomiendo la mejor versión para ti.",
+        "fecha": "2026-12-11T17:16:46.459Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDQyMzQ2MTIzFQIAERgSRUQ5QkVDQkYzNkE4RTg2MzlFAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/hrDJT8GKT",
       "fecha": "2026-12-11T17:13:33.605Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573116501276",
