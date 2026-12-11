@@ -229,8 +229,8 @@
     "telefono": "573213979886",
     "nombre": "nixerjesus",
     "primerContacto": "2026-12-11T19:20:23.443Z",
-    "ultimoContacto": "2026-12-11T21:31:03.013Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-11T21:31:42.855Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -344,6 +344,18 @@
         "fecha": "2026-12-11T21:31:01.638Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSQTNFQTUyM0IyQzQ0NTg3MDdFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "La hormiga",
+        "fecha": "2026-12-11T21:31:41.850Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "No reconocí ese departamento 🤔 ¿En qué departamento vives? Por ejemplo: Antioquia, Tolima o Valle del Cauca.",
+        "fecha": "2026-12-11T21:31:41.856Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSRTI4N0IyREMzNjgxODdGRUMwAA=="
       }
     ],
     "paso": "pedido_departamento",
