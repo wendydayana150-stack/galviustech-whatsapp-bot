@@ -3,8 +3,8 @@
     "telefono": "573105211046",
     "nombre": "anyelis302560",
     "primerContacto": "2026-12-11T02:22:03.925Z",
-    "ultimoContacto": "2026-12-11T02:33:14.182Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-11T02:33:58.047Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -166,9 +166,21 @@
         "fecha": "2026-12-11T02:33:13.100Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSMTRFQTczRTAwNzBDQUZEMDREAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-11T02:33:56.652Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-11T02:33:57.119Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjExMDQ2FQIAERgSMzQ5REVFRDEwNjM5MkVGQzQyAA=="
       }
     ],
-    "paso": "conversando",
+    "paso": "pedido_nombre",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
