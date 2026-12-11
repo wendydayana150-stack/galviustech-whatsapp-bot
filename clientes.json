@@ -229,8 +229,8 @@
     "telefono": "573213979886",
     "nombre": "nixerjesus",
     "primerContacto": "2026-12-11T19:20:23.443Z",
-    "ultimoContacto": "2026-12-11T21:32:05.880Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-11T21:32:17.795Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -368,16 +368,29 @@
         "fecha": "2026-12-11T21:32:04.883Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSNTg3NEUwMEY1N0VDRDI4NkNEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Putumayo",
+        "fecha": "2026-12-11T21:32:16.631Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-11T21:32:16.632Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjEzOTc5ODg2FQIAERgSMTkyMzhCRjUzQzc0RTlGQkY4AA=="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g",
       "nombreProducto": "Modem WiFi Portatil 4G",
       "precio": 199900,
       "telefono": "573213979886",
       "nombreCliente": "Nixer jesus",
-      "celular": "3213979880"
+      "celular": "3213979880",
+      "departamento": "Putumayo"
     },
     "pausado": false,
     "etapaManual": null,
