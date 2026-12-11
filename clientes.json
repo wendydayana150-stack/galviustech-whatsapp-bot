@@ -3,8 +3,8 @@
     "telefono": "573206654277",
     "nombre": "Duban",
     "primerContacto": "2026-12-11T06:06:06.483Z",
-    "ultimoContacto": "2026-12-11T06:06:06.483Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T06:07:10.699Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-11T06:06:05.686Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA2NjU0Mjc3FQIAERgSNjdDOUE4ODNEMTYxMUEzRUQyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Sirve en lugares que no Aya señal",
+        "fecha": "2026-12-11T06:07:04.360Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem funciona con la señal de los operadores celulares (Claro, Movistar, Tigo, WOM), así que si en tu zona no hay señal de ningún operador, lamentablemente no podrá funcionar.\n\nAhora, la antena del módem es mucho más potente que la de un celular normal, así que a veces capta señal donde el celular no la detecta. ¿Tu celular muestra \"sin servicio\" justo en el lugar donde quieres usar el módem o confirmaste con alguien más que no hay ninguna señal? ¿En qué municipio o vereda es?",
+        "fecha": "2026-12-11T06:07:09.952Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA2NjU0Mjc3FQIAERgSM0YzNjBGNDA3QUFGQ0VCMTRDAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/9wlUJzDGY",
       "fecha": "2026-12-11T06:06:04.510Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.986182830976256",
