@@ -3,8 +3,8 @@
     "telefono": "573138433818",
     "nombre": "huertas",
     "primerContacto": "2026-12-11T00:03:20.450Z",
-    "ultimoContacto": "2026-12-11T00:03:20.450Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T00:03:36.304Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-11T00:03:19.737Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSNUU0NDk3OTI3MjE5QUIwODk0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenas noches mucho gusto mi nombre es SLP Murcia huertas Ivan Yesid quiero saber si me sirven para lugares montañosas gracias",
+        "fecha": "2026-12-11T00:03:28.355Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Buenas noches, Ivan! El módem WiFi portátil está diseñado justo para zonas como las montañosas y rurales, donde la fibra no llega. Tiene una antena potente que capta señal 4G o 5G mucho mejor que un celular.\n\nTenemos estas opciones con inversión desde $199.900:\n- Módem 4G con envío gratis\n- Módem 4G/5G con envío de $26.000\n- Módem 5G con envío de $26.000\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nCuéntame, ¿para qué lo usarías principalmente? ¿trabajo, estudio, hogar o viajes? Así te recomiendo el mejor para ti.",
+        "fecha": "2026-12-11T00:03:34.914Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSNUY2MDhDQTMzQjUzNjdGNzRFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-11T00:03:35.423Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSMzU4NjM1M0UwNzMxOEE2NzZEAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/2b84LKRWh3",
       "fecha": "2026-12-11T00:03:18.744Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.2975786866117292",
