@@ -3642,8 +3642,8 @@
     "telefono": "573113161710",
     "nombre": "Qrgm",
     "primerContacto": "2026-12-10T13:17:29.749Z",
-    "ultimoContacto": "2026-12-10T13:17:29.749Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-11T15:07:58.634Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3683,6 +3683,13 @@
         "fecha": "2026-12-10T14:24:16.197Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEzMTYxNzEwFQIAERgSQTA0Q0QyQ0E5MTY0MzFBRDYyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Qrgm, sobre nuestros productos",
+        "fecha": "2026-12-11T15:07:57.558Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEzMTYxNzEwFQIAERgSMTczMzY3ODc3RTM5RjVBQTFCAA=="
       }
     ],
     "paso": "conversando",
@@ -3705,10 +3712,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-10T15:26:09.728Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-11"
   },
