@@ -3,8 +3,8 @@
     "telefono": "CO.986182830976256",
     "nombre": "アレハンドロ・ホセ・グイド DJ",
     "primerContacto": "2026-12-11T04:21:29.064Z",
-    "ultimoContacto": "2026-12-11T04:26:12.916Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-11T04:26:40.725Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -118,13 +118,41 @@
         "fecha": "2026-12-11T04:26:11.891Z",
         "estado": "enviado",
         "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSODBENjIwMEQ3RDk0NTdFMjAxAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] Reflector Solar 2000W",
+        "fecha": "2026-12-11T04:26:37.234Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Reflector Solar 2000W",
+        "fecha": "2026-12-11T04:26:37.234Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSMDMwNzIwNjgwMTk1QTU4RTEwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "*Reflector Solar LED 2000W Jortan de Alta Potencia*\n💰 *$ 229.900* ya con *30% de descuento* 🔥\n✅ Ahorro garantizado\n✅ Instalación sencilla\n✅ Seguridad nocturna\n🚚 Envío *GRATIS* y *pagas al recibir*",
+        "fecha": "2026-12-11T04:26:39.160Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSMTE3MTZGMjc2RUY5QTM1QjRCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-11T04:26:39.698Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgSQ08uOTg2MTgyODMwOTc2MjU2FRQAERgSREQxQzU1MkFBQjY2NTQxOTFBAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "confirmar_producto",
+    "pedido": {
+      "productoId": "reflector-solar-jortan-2000w"
+    },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "reflector-solar-jortan-2000w",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
