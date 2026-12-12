@@ -1307,8 +1307,8 @@
     "telefono": "573144696197",
     "nombre": "Yeison Martínez",
     "primerContacto": "2026-12-11T11:18:44.426Z",
-    "ultimoContacto": "2026-12-11T11:18:44.426Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-12T15:07:43.432Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1355,6 +1355,13 @@
         "fecha": "2026-12-11T13:21:23.005Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ0Njk2MTk3FQIAERgSMENBNDk5RTZDMUYzQzg1NjFDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Yeison Martínez, sobre nuestros productos",
+        "fecha": "2026-12-12T15:07:42.324Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ0Njk2MTk3FQIAERgSNTc1OUZGMkUxREMwMjBDMTg2AA=="
       }
     ],
     "paso": "conversando",
@@ -1377,10 +1384,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-11T13:21:24.134Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-12"
   },
