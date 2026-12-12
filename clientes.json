@@ -6172,8 +6172,8 @@
     "telefono": "573117811462",
     "nombre": "3107403304",
     "primerContacto": "2026-12-09T16:16:44.690Z",
-    "ultimoContacto": "2026-12-11T17:18:29.643Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-12T14:39:56.442Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -6292,10 +6292,47 @@
         "fecha": "2026-12-12T14:12:31.161Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSRkNBMjQxRjY3Q0Q1N0U0MjYwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "🤝",
+        "fecha": "2026-12-12T14:39:50.052Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Smartwatch Z01 AMOLED",
+        "fecha": "2026-12-12T14:39:54.093Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSMTg2N0UyRUI5RTM2MjlCNTY4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Smartwatch Z01 AMOLED]",
+        "fecha": "2026-12-12T14:39:54.923Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "El Smartwatch Z01 Mini AMOLED cuesta $159.900 + $26.000 de envío, con 30% de descuento y pagas al recibir. Tiene pantalla AMOLED HD, sensor táctil, monitoreo de salud, GPS y correas intercambiables; ideal para estar conectado siempre con estilo.\n\n¿Quieres que te deje el pedido listo para despachar a dónde me digas? 😊",
+        "fecha": "2026-12-12T14:39:54.926Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSOUIyQTVDNjMyNzIxMTk2MzVEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Smartwatch Z01 Mini AMOLED* ($ 159.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-12T14:39:55.714Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSOUQxQ0IwRkJFNTM3QjhGRTc0AA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "smartwatch-inteligente",
+      "nombreProducto": "Smartwatch Z01 Mini AMOLED",
+      "precio": 159900,
+      "telefono": "573117811462"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "smartwatch-inteligente",
@@ -6309,9 +6346,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-12"
   },
