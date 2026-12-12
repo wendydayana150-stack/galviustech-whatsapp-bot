@@ -1282,6 +1282,13 @@
         "fecha": "2026-12-12T15:07:29.298Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTUxNDU5NzQxNDEwNTcxMxUUABEYEkI3Rjk3QjI4RkM0NURFMjFERQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-12T16:13:24.348Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTUxNDU5NzQxNDEwNTcxMxUUABEYEkE1RTRCNUJGODNGRUNGQzgwQgA="
       }
     ],
     "paso": "conversando",
@@ -1299,7 +1306,9 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-12T16:13:26.540Z"
     },
     "escasezFecha": "2026-12-12"
   },
@@ -1362,6 +1371,13 @@
         "fecha": "2026-12-12T15:07:42.324Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ0Njk2MTk3FQIAERgSNTc1OUZGMkUxREMwMjBDMTg2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-12T16:13:25.514Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ0Njk2MTk3FQIAERgSMjMwNjBFMzlFRUNDNDIwQjI3AA=="
       }
     ],
     "paso": "conversando",
@@ -1384,7 +1400,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-12T16:13:26.540Z"
     },
     "escasezFecha": "2026-12-12"
   },
@@ -2879,10 +2897,11 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-12T15:13:26.742Z",
-      "horas1": true
+      "ultimoEnvio": "2026-12-12T16:13:26.540Z",
+      "horas1": true,
+      "horas3": true
     }
   },
   {
@@ -5854,9 +5873,10 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-12T15:13:26.742Z"
+      "ultimoEnvio": "2026-12-12T16:13:26.540Z",
+      "horas1": true
     },
     "escasezFecha": "2026-12-12"
   },
