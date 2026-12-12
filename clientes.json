@@ -2841,6 +2841,13 @@
         "fecha": "2026-12-12T14:12:29.120Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSQzU2M0UyNDkxNzEzMDAzRDAyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "🚨 ¡Hola! 😊 Tenemos pendiente tu pedido de *GALVIUSTECH*.\n\n¡No queremos que te quedes sin tu *MODEM WIFI PORTATIL 4G/5G* 📶🔥\n\nEstamos organizando los pedidos y quedan las *últimas unidades* disponibles.\n\n🎁 Recuerda que tienes:\n🚚 *ENVÍO A TODA COLOMBIA.*\n💵 *PAGO CONTRAENTREGA.*\n📦 Recibes y pagas al momento de la entrega.\n\n¡Aprovecha la disponibilidad actual!\n\nSolo necesitamos tus datos para dejar tu pedido listo. ❤️\n\n¿Te enviamos tu *Módem*?\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-12T15:13:24.173Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSQzJBNDYwQTREREUxNDc4Qzg3AA=="
       }
     ],
     "paso": "pedido_direccion",
@@ -2872,9 +2879,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
+      "ultimoEnvio": "2026-12-12T15:13:26.742Z",
+      "horas1": true
     }
   },
   {
@@ -5654,9 +5662,10 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "horas1": true,
-      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
+      "ultimoEnvio": "2026-12-12T15:13:26.742Z",
+      "horas3": true
     },
     "escasezFecha": "2026-12-12"
   },
@@ -5816,6 +5825,13 @@
         "fecha": "2026-12-12T14:39:55.714Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSOUQxQ0IwRkJFNTM3QjhGRTc0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Smartwatch Z01 AMOLED* ya está *casi listo para despachar* 🚚\n\n💰 *$ 159.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-12T15:13:25.780Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSNjJCNDdDMjZCQzcwOEIwQURGAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -5838,7 +5854,9 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-12T15:13:26.742Z"
     },
     "escasezFecha": "2026-12-12"
   },
