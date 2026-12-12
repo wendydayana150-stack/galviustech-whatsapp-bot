@@ -2826,6 +2826,13 @@
         "fecha": "2026-12-11T12:01:28.984Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSOUY3OTdENTZGMkREREY2MzVEAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Iván! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n✅ Iván Yesid Murcia huertas\n✅ Cel: 3180037199\n✅ Puerto Berrío Antioquía, Antioquia\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Cual es tu direccion completa?",
+        "fecha": "2026-12-12T14:12:29.120Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM4NDMzODE4FQIAERgSQzU2M0UyNDkxNzEzMDAzRDAyAA=="
       }
     ],
     "paso": "pedido_direccion",
@@ -2857,7 +2864,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
     }
   },
   {
@@ -5956,6 +5965,13 @@
         "fecha": "2026-12-12T14:06:24.953Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEkJDRjBGODZDOEI2RDQ3QTJBMgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-12T14:12:30.241Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEkRCMEQzN0U2QkYyQUVDRjVGMAA="
       }
     ],
     "paso": "conversando",
@@ -5978,7 +5994,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
     },
     "escasezFecha": "2026-12-12"
   },
@@ -6267,6 +6285,13 @@
         "fecha": "2026-12-12T14:06:41.053Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSNEE4REU1NTQ0MDRDQzM0QjIxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Smartwatch Z01 Mini AMOLED y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-12T14:12:31.161Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSRkNBMjQxRjY3Q0Q1N0U0MjYwAA=="
       }
     ],
     "paso": "conversando",
@@ -6284,7 +6309,9 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-12T14:12:32.091Z"
     },
     "escasezFecha": "2026-12-12"
   },
