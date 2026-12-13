@@ -3771,8 +3771,8 @@
     "telefono": "573117811462",
     "nombre": "3107403304",
     "primerContacto": "2026-12-09T16:16:44.690Z",
-    "ultimoContacto": "2026-12-12T14:39:56.442Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-13T14:45:41.896Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -3930,6 +3930,25 @@
         "fecha": "2026-12-12T15:13:25.780Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSNjJCNDdDMjZCQzcwOEIwQURGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola 3107403304, sobre Smartwatch Z01 AMOLED",
+        "fecha": "2026-12-13T14:08:24.053Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSRjczQjgzNDc5NTkwQkU1QjQ5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "🤝",
+        "fecha": "2026-12-13T14:45:40.500Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Disculpa, no logre leer bien tu nombre. Me lo puedes escribir de nuevo?",
+        "fecha": "2026-12-13T14:45:40.506Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE3ODExNDYyFQIAERgSQTAyOUUzM0ZGNjA5Q0Q5MDc5AA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -3952,12 +3971,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-12-12T17:13:24.250Z",
-      "horas1": true,
-      "horas3": true,
-      "rescatePedido": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-12"
   },
