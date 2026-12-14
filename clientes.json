@@ -5,7 +5,15 @@
     "primerContacto": "2026-12-14T18:46:53.741Z",
     "ultimoContacto": "2026-12-14T18:46:53.741Z",
     "mensajes": 1,
-    "conversacion": [],
+    "conversacion": [
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-14T19:53:24.997Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ0MDk2MjY5FQIAERgSRjNGQjY5QzZFNjhCMDYxM0EyAA=="
+      }
+    ],
     "paso": "inicio",
     "pedido": {},
     "pausado": false,
@@ -19,7 +27,12 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-14T19:53:26.188Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573213979886",
