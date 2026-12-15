@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-15T10:56:00.682Z",
-    "ultimoContacto": "2026-12-15T11:37:02.248Z",
-    "mensajes": 27,
+    "ultimoContacto": "2026-12-15T11:37:46.263Z",
+    "mensajes": 28,
     "conversacion": [
       {
         "rol": "cliente",
@@ -425,16 +425,29 @@
         "fecha": "2026-12-15T11:37:01.446Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjNCNUI3NzE3NDBDQ0JGMTdFQwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Natividad Jusayu Epieyu",
+        "fecha": "2026-12-15T11:37:45.646Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-15T11:37:45.650Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjg0M0EwNTY5MkY4QTlGNUQ0QgA="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "CO.1183175844096926",
       "medioPago": "nequi",
-      "celular": "3176793566"
+      "celular": "3176793566",
+      "nombreCliente": "Natividad Jusayu Epieyu"
     },
     "pausado": false,
     "etapaManual": null,
