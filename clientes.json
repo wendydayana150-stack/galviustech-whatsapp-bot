@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-15T10:56:00.682Z",
-    "ultimoContacto": "2026-12-15T11:37:46.263Z",
-    "mensajes": 28,
+    "ultimoContacto": "2026-12-15T11:38:13.836Z",
+    "mensajes": 29,
     "conversacion": [
       {
         "rol": "cliente",
@@ -437,9 +437,21 @@
         "fecha": "2026-12-15T11:37:45.650Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjg0M0EwNTY5MkY4QTlGNUQ0QgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Departamento de la Guajira",
+        "fecha": "2026-12-15T11:38:13.042Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-15T11:38:13.043Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjdERjM3RERCMkFGODJBOTE5QQA="
       }
     ],
-    "paso": "pedido_departamento",
+    "paso": "pedido_ciudad",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -447,7 +459,8 @@
       "telefono": "CO.1183175844096926",
       "medioPago": "nequi",
       "celular": "3176793566",
-      "nombreCliente": "Natividad Jusayu Epieyu"
+      "nombreCliente": "Natividad Jusayu Epieyu",
+      "departamento": "La Guajira"
     },
     "pausado": false,
     "etapaManual": null,
