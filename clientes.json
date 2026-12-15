@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-15T10:56:00.682Z",
-    "ultimoContacto": "2026-12-15T11:32:18.538Z",
-    "mensajes": 24,
+    "ultimoContacto": "2026-12-15T11:33:29.619Z",
+    "mensajes": 25,
     "conversacion": [
       {
         "rol": "cliente",
@@ -368,10 +368,36 @@
         "fecha": "2026-12-15T11:32:17.732Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEkI4NTk2NDZBNjVGQTVBMUQzRgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Bueno me lo envía por este medio",
+        "fecha": "2026-12-15T11:33:26.023Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, te envío el módem a la dirección que me diste en Uribia, y el seguimiento te llega aquí por este chat.\n\n¿Quieres que te deje el pedido listo para enviar hoy mismo? 😊",
+        "fecha": "2026-12-15T11:33:28.258Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjEzOEI5OEQzMEUwM0RCRDBBNwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu celular y cómo pagas, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-15T11:33:29.047Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjkzRUI4QTg2NzczMzdBNjE4MQA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "CO.1183175844096926",
+      "medioPago": "nequi",
+      "celular": "3176793566"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
@@ -379,7 +405,7 @@
     "necesitaAtencion": false,
     "motivoAtencion": null,
     "pausarSeguimiento": false,
-    "esperandoDatosPedidoLibre": "2026-12-15T11:25:59.557Z",
+    "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
