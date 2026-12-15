@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-15T10:56:00.682Z",
-    "ultimoContacto": "2026-12-15T11:39:04.427Z",
-    "mensajes": 31,
+    "ultimoContacto": "2026-12-15T14:57:04.846Z",
+    "mensajes": 32,
     "conversacion": [
       {
         "rol": "cliente",
@@ -473,21 +473,42 @@
         "fecha": "2026-12-15T11:39:03.806Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjI4NEM2MDdCMjI1MEFDNzQ3MAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Yo se tengo irme a retirar allá",
+        "fecha": "2026-12-15T11:40:00.919Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que barrio queda esa direccion?",
+        "fecha": "2026-12-15T11:40:00.921Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEkY2MkU1RjU5NjE0OUMzRjFDRAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Eso queda en alta Guajira",
+        "fecha": "2026-12-15T11:40:34.517Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Ya tengo todos tus datos, pero tuve un problema tecnico dejando tu pedido registrado en el sistema. Dame un momento para confirmarte que quedo todo listo, no te preocupes que tus datos no se pierden.",
+        "fecha": "2026-12-15T11:40:36.473Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjVCRjFGOTBGOTE5REQ2QzhEQwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "Me confirmas? para realizarte el envio",
+        "fecha": "2026-12-15T14:57:03.813Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEkM0MDhEQUUwRTYyNDYzMzVFNAA="
       }
     ],
-    "paso": "pedido_direccion",
-    "pedido": {
-      "productoId": "modem-4g5g",
-      "nombreProducto": "Modem WiFi Portatil 4G/5G",
-      "precio": 199900,
-      "telefono": "CO.1183175844096926",
-      "medioPago": "nequi",
-      "celular": "3176793566",
-      "nombreCliente": "Natividad Jusayu Epieyu",
-      "departamento": "La Guajira",
-      "ciudad": "Municipio de uribia"
-    },
-    "pausado": false,
+    "paso": "conversando",
+    "pedido": {},
+    "pausado": true,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
