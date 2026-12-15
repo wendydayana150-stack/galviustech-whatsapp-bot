@@ -3,8 +3,8 @@
     "telefono": "CO.1183175844096926",
     "nombre": "Natividad Epieyu 🥰😍",
     "primerContacto": "2026-12-15T10:56:00.682Z",
-    "ultimoContacto": "2026-12-15T11:38:13.836Z",
-    "mensajes": 29,
+    "ultimoContacto": "2026-12-15T11:38:25.569Z",
+    "mensajes": 30,
     "conversacion": [
       {
         "rol": "cliente",
@@ -449,9 +449,21 @@
         "fecha": "2026-12-15T11:38:13.043Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEjdERjM3RERCMkFGODJBOTE5QQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Municipio de uribia",
+        "fecha": "2026-12-15T11:38:24.833Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-15T11:38:24.835Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTE4MzE3NTg0NDA5NjkyNhUUABEYEkM1QUQwRTQwRjMzMTc4MEMzQQA="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -460,7 +472,8 @@
       "medioPago": "nequi",
       "celular": "3176793566",
       "nombreCliente": "Natividad Jusayu Epieyu",
-      "departamento": "La Guajira"
+      "departamento": "La Guajira",
+      "ciudad": "Municipio de uribia"
     },
     "pausado": false,
     "etapaManual": null,
