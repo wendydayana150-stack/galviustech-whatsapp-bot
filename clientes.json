@@ -219,8 +219,8 @@
     "telefono": "573202259637",
     "nombre": "😘",
     "primerContacto": "2026-12-18T15:31:26.929Z",
-    "ultimoContacto": "2026-12-18T15:42:07.715Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-18T17:43:23.088Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -351,6 +351,18 @@
         "fecha": "2026-12-18T16:50:20.879Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjAyMjU5NjM3FQIAERgSMDg4OTJDQTRGNDg5OUUwRUI2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Te pedí fotos y no me mandastes",
+        "fecha": "2026-12-18T17:43:22.221Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que si! Cuentame de cual producto quieres ver fotos: modem, impresora, lampara o camara?",
+        "fecha": "2026-12-18T17:43:22.225Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjAyMjU5NjM3FQIAERgSNjNGQjgwMjZGRDUzMTlCODFDAA=="
       }
     ],
     "paso": "conversando",
@@ -373,9 +385,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-18T16:50:21.887Z"
+      "seguimientosEnviados": 0
     }
   },
   {
