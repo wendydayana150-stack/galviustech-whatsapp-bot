@@ -3,8 +3,8 @@
     "telefono": "573202259637",
     "nombre": "😘",
     "primerContacto": "2026-12-18T15:31:26.929Z",
-    "ultimoContacto": "2026-12-18T15:31:26.929Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-18T15:33:33.616Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-18T15:31:26.020Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjAyMjU5NjM3FQIAERgSRUY1NTFBQjQzM0FENjRGMUUzAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Es para el campo no hay ni  señal",
+        "fecha": "2026-12-18T15:33:25.910Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, y te hago la aclaración para que tengas toda la info: el módem funciona con SIM de operadores (Claro, Movistar, Tigo, WOM), y si realmente en tu zona no llega señal de ninguno, no podrá conectarse.\n\nAhora, la antena del módem es más potente que la del celular y puede captar señal donde el celular no, así que dime: ¿tú mismo comprobaste si el celular no tiene señal ahí o lo confirmaste con alguien más en esa vereda?",
+        "fecha": "2026-12-18T15:33:32.438Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjAyMjU5NjM3FQIAERgSODFBODQxMjM1NDdFOEU4M0UyAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/avTKyNWbu",
       "fecha": "2026-12-18T15:31:24.309Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573148628327",
