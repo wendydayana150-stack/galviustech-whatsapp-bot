@@ -3,8 +3,8 @@
     "telefono": "573148628327",
     "nombre": "🫶🏻",
     "primerContacto": "2026-12-17T20:31:01.371Z",
-    "ultimoContacto": "2026-12-17T20:31:01.371Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-18T00:09:18.566Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,18 @@
         "fecha": "2026-12-17T20:30:58.544Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ4NjI4MzI3FQIAERgSMzgyOUM3N0I5Nzk1NkU0RDFEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola laura rojas, te confirmamos tu cita en GALVIUS: 2026-12-18 a las 11:00 (tinte). ¡Te esperamos!",
+        "fecha": "2026-12-18T00:09:13.934Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola! Te escribiste por GalviusTech, ¿en qué producto o servicio estás interesad@? 😊 ¿Quieres conectarte con nuestro módem, una impresora, una lámpara, una cámara o algo más? Cuéntame para ayudarte mejor. ¿En qué ciudad estás?",
+        "fecha": "2026-12-18T00:09:17.740Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ4NjI4MzI3FQIAERgSODVBMEFDMTVGNEJBMjFEMkRFAA=="
       }
     ],
     "paso": "conversando",
@@ -39,7 +51,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573052879954",
