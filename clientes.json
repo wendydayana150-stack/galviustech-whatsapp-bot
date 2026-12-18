@@ -199,8 +199,8 @@
     "telefono": "573132073474",
     "nombre": "Garcia",
     "primerContacto": "2026-12-17T14:08:30.137Z",
-    "ultimoContacto": "2026-12-17T14:08:30.137Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-18T15:04:31.148Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -234,6 +234,13 @@
         "fecha": "2026-12-17T16:18:26.236Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTMyMDczNDc0FQIAERgSOEZCRDk0ODcyMEUwODM4NEJFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Garcia, sobre nuestros productos",
+        "fecha": "2026-12-18T15:04:29.541Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTMyMDczNDc0FQIAERgSQzI5RDYxNTUxMjJBNDA2NzAyAA=="
       }
     ],
     "paso": "conversando",
@@ -251,10 +258,7 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-17T16:18:27.464Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-18"
   },
