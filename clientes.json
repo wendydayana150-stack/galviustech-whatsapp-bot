@@ -3,8 +3,8 @@
     "telefono": "573002264110",
     "nombre": "Jesus López 😉",
     "primerContacto": "2026-12-18T18:40:22.955Z",
-    "ultimoContacto": "2026-12-18T18:40:22.955Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-18T18:41:03.099Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-18T18:40:21.610Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAyMjY0MTEwFQIAERgSNDZEMzM2Q0ZCNjM4MTY3NTYyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Para cuántos dispositivos biene",
+        "fecha": "2026-12-18T18:40:55.718Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Los módems de GalviusTech conectan hasta 10 dispositivos simultáneamente, perfecto para compartir internet con tu familia o en el negocio.\n\n¿Dónde los piensas usar, en casa o en una finca? Así te recomiendo la mejor opción para ti.",
+        "fecha": "2026-12-18T18:41:02.169Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAyMjY0MTEwFQIAERgSMkU4QTBEMjc2RUUwNzMyNDczAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/dZxTlQDfG",
       "fecha": "2026-12-18T18:40:20.195Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573155063766",
