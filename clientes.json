@@ -63,8 +63,8 @@
     "telefono": "573147126503",
     "nombre": "David",
     "primerContacto": "2026-12-19T11:01:17.295Z",
-    "ultimoContacto": "2026-12-19T11:05:11.873Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-19T12:10:45.405Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -173,6 +173,18 @@
         "fecha": "2026-12-19T12:10:19.855Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSMTQ0OUNEODc4MEQ1QzkyRDg3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "no",
+        "fecha": "2026-12-19T12:10:41.895Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, si más adelante quieres solucionar tu conexión en la vereda o necesitas algo para mejorar tu internet aquí estaré para ayudarte.\n\n¿Quieres que te guarde la información para cuando decidas o prefieres que te muestre alguna otra categoría?",
+        "fecha": "2026-12-19T12:10:44.678Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSNEQ0QTQ0QkNCMjE1MTc4Rjg4AA=="
       }
     ],
     "paso": "conversando",
@@ -183,7 +195,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
@@ -195,9 +207,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-19T12:10:20.798Z"
+      "seguimientosEnviados": 0
     }
   },
   {
