@@ -3,8 +3,8 @@
     "telefono": "573147126503",
     "nombre": "David",
     "primerContacto": "2026-12-19T11:01:17.295Z",
-    "ultimoContacto": "2026-12-19T11:04:26.283Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-19T11:04:54.065Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -68,6 +68,25 @@
         "fecha": "2026-12-19T11:04:25.410Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSODk4NUFCRDlGM0E3QjVGNUE4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuánto vale?",
+        "fecha": "2026-12-19T11:04:50.734Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El módem WiFi Portátil 4G/5G tiene tecnología que te conecta en zonas sin fibra, es fácil de transportar y conecta hasta 10 dispositivos al mismo tiempo. La inversión es de $199.900 + $26.000 de envío, pagas al recibir con garantía de 30 días.\n\n¿Quieres que te lo envíe a tu dirección en Bajo San Miguel?",
+        "fecha": "2026-12-19T11:04:52.919Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSQkNBNDcyOENCNTEzQzMwNjhBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-19T11:04:53.415Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSQzc4MTM2NTgyODA1QzU1M0Q0AA=="
       }
     ],
     "paso": "conversando",
