@@ -3,8 +3,8 @@
     "telefono": "573147126503",
     "nombre": "David",
     "primerContacto": "2026-12-19T11:01:17.295Z",
-    "ultimoContacto": "2026-12-19T11:01:17.295Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T11:03:31.015Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-19T11:01:16.633Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSQTM2REU4MTE2Qzg1OTAzMjQ3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En lo quedaría instalar en municipio de buesaco nariño,rosal del monte ala vereda bajo San Miguel",
+        "fecha": "2026-12-19T11:03:25.399Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Buesaco en Nariño es zona rural donde la buena cobertura 4G es clave. \n\nTe recomiendo estas 3 opciones para que elijas la que más te conviene:\n\n📶 Modem WiFi Portátil 4G: $199.900 con envío GRATIS  \n🚀 Modem WiFi Portátil 4G/5G: $199.900 + $26.000 envío  \n⚡ Modem WiFi Portátil 5G: $199.900 + $26.000 envío  \n\nEl 4G/5G es la opción más segura, funciona donde hay 4G o 5G, ideal para zonas con cobertura variable. El 4G es más económico y genial si no hay 5G. El 5G es para máxima velocidad donde ya hay señal 5G estable.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Quieres que te envíe fotos de los tres para que lo tengas claro?",
+        "fecha": "2026-12-19T11:03:29.713Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSMTQ1MDRENDVBMTcwNERDOUFGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-19T11:03:30.282Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MTI2NTAzFQIAERgSREIxOEU5NjZGQUJBOTg2OTY4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/dQoHv7PtU",
       "fecha": "2026-12-19T11:01:15.056Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573114221326",
