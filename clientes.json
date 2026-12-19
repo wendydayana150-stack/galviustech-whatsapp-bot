@@ -3,8 +3,8 @@
     "telefono": "573105219470",
     "nombre": "Var Gattanai",
     "primerContacto": "2026-12-19T14:34:38.965Z",
-    "ultimoContacto": "2026-12-19T14:44:29.444Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-19T14:44:41.596Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -68,6 +68,18 @@
         "fecha": "2026-12-19T14:44:28.530Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA1MjE5NDcwFQIAERgSMzE0NzZCMzRCRTI4N0ZBODIyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Puedo hablar con un asesor",
+        "fecha": "2026-12-19T14:44:39.092Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, ya se le dará seguimiento personalizado a tu caso y pronto tendrás respuesta con todo lo que necesitas.\n\nGracias por la paciencia 😊",
+        "fecha": "2026-12-19T14:44:40.762Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjE5NDcwFQIAERgSRTlEMkVFOUJCMjRDQzdDODhEAA=="
       }
     ],
     "paso": "conversando",
@@ -76,8 +88,8 @@
     "etapaManual": null,
     "ultimoProducto": null,
     "ultimaCategoria": "modem",
-    "necesitaAtencion": false,
-    "motivoAtencion": null,
+    "necesitaAtencion": true,
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Puedo hablar con un asesor\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
