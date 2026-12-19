@@ -63,8 +63,8 @@
     "telefono": "573105219470",
     "nombre": "Var Gattanai",
     "primerContacto": "2026-12-19T14:34:38.965Z",
-    "ultimoContacto": "2026-12-19T14:46:27.123Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-19T14:48:25.119Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -176,13 +176,25 @@
         "fecha": "2026-12-19T14:46:26.276Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA1MjE5NDcwFQIAERgSOUY0MTc1QThGNDk1QjNEQUM2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Que tanto le demora la carga al módem de 5G",
+        "fecha": "2026-12-19T14:48:21.154Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "La carga del módem 5G dura hasta 14 horas en uso continuo con una sola carga completa.\n\nAsí que podés usarlo todo el día sin preocuparte por cargarlo muy seguido.\n\n¿En qué lugar planeas usarlo para confirmarte si te llega rápido y con buena señal?",
+        "fecha": "2026-12-19T14:48:24.349Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA1MjE5NDcwFQIAERgSQUE5M0E4MENBODRFRTVENUQ5AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": true,
     "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Puedo hablar con un asesor\"",
