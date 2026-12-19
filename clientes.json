@@ -3,8 +3,8 @@
     "telefono": "573017902985",
     "nombre": "señor",
     "primerContacto": "2026-12-19T21:51:51.061Z",
-    "ultimoContacto": "2026-12-19T21:51:51.061Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T21:52:02.937Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,18 @@
         "fecha": "2026-12-19T21:51:50.415Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDE3OTAyOTg1FQIAERgSRkJEMEY2ODRFODJDNDNDRTQ3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "szch",
+        "fecha": "2026-12-19T21:51:58.836Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, no entendí muy bien tu mensaje. ¿Me puedes decir qué producto te interesa o para qué lo necesitas? Así te ayudo mejor con la info. ¿Buscas internet, impresora, lámparas, cámaras u otra cosa?",
+        "fecha": "2026-12-19T21:52:02.012Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDE3OTAyOTg1FQIAERgSMjFGMjlGQjg0REZDMzNGM0RBAA=="
       }
     ],
     "paso": "conversando",
@@ -39,7 +51,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573208317527",
