@@ -3,8 +3,8 @@
     "telefono": "573145515148",
     "nombre": "empresa",
     "primerContacto": "2026-12-19T02:53:19.787Z",
-    "ultimoContacto": "2026-12-19T02:53:19.787Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T02:54:54.609Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-19T02:53:18.962Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ1NTE1MTQ4FQIAERgSQThGNzg4MzM4NTAyMTQ1NERBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "?",
+        "fecha": "2026-12-19T02:54:49.920Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, dime en qué municipio o vereda lo necesitas y para qué vas a usar el modem (trabajo, estudio, hogar, viajes, negocio). Así te recomiendo cuál es el mejor para ti para que tengas internet estable donde lo necesites. ¿Me cuentas?",
+        "fecha": "2026-12-19T02:54:53.672Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ1NTE1MTQ4FQIAERgSNEM2MjJBQjA0RkQ0RURDRUVEAA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +69,10 @@
       "url": "https://fb.me/dZxTlQDfG",
       "fecha": "2026-12-19T02:53:17.408Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573332579847",
