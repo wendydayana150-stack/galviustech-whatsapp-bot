@@ -1537,8 +1537,8 @@
     "telefono": "573209208863",
     "nombre": "Rodriguez",
     "primerContacto": "2026-12-18T22:21:30.482Z",
-    "ultimoContacto": "2026-12-18T22:21:30.482Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T11:14:46.175Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1585,6 +1585,18 @@
         "fecha": "2026-12-19T00:30:20.740Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA5MjA4ODYzFQIAERgSRkJBQ0JERkE3N0U1RUYzODVBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si quedamos a mitad y no sé si desea seguir chat",
+        "fecha": "2026-12-19T11:14:42.925Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Hola, ¿en qué municipio o vereda necesitas el módem y para qué lo usarías principalmente? Así te puedo recomendar el que mejor se adapte a tu necesidad para que tengas internet sin complicaciones donde lo necesites. ¿Quieres operar con Claro, Movistar o algún otro operador?",
+        "fecha": "2026-12-19T11:14:45.205Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA5MjA4ODYzFQIAERgSNTNENjVCQjQ2NzEyMkU0NDI3AA=="
       }
     ],
     "paso": "conversando",
@@ -1607,10 +1619,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-19T00:30:21.457Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
