@@ -1412,8 +1412,8 @@
     "telefono": "573238360857",
     "nombre": "LEONARDO",
     "primerContacto": "2026-12-18T23:54:26.358Z",
-    "ultimoContacto": "2026-12-18T23:54:26.358Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T12:08:25.015Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1460,6 +1460,18 @@
         "fecha": "2026-12-19T12:00:29.735Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM4MzYwODU3FQIAERgSREYyRTE2NkY3RkRDQTREOTY3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola Buen día",
+        "fecha": "2026-12-19T12:08:21.769Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Buen día! Soy Michell, ¿en qué municipio o vereda necesitas el módem y para qué lo quieres usar? ¿Para estudiar, trabajar, tu negocio o tu hogar? Así te recomiendo el mejor modelo para ti.",
+        "fecha": "2026-12-19T12:08:24.233Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM4MzYwODU3FQIAERgSQUNFNTJCM0VGNTQ4N0U1MkQ3AA=="
       }
     ],
     "paso": "conversando",
@@ -1482,10 +1494,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-19T12:00:31.282Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
