@@ -63,8 +63,8 @@
     "telefono": "584127506595",
     "nombre": "Neil",
     "primerContacto": "2026-12-19T00:05:31.331Z",
-    "ultimoContacto": "2026-12-19T00:05:31.331Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-19T00:07:26.420Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,13 +97,25 @@
         "fecha": "2026-12-19T00:05:30.808Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTg0MTI3NTA2NTk1FQIAERgSMzM0RUU3RDgzQzUzQUY0QjUwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Eso es con SIM",
+        "fecha": "2026-12-19T00:07:22.938Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, el módem funciona con SIM de cualquier operador en Colombia: Claro, Movistar, Tigo, WOM... Al comprar, te enviamos una SIMCARD física de Claro como obsequio (sin plan ni megas activados; tú decides qué plan recargar).\n\n¿Para qué lo necesitas principalmente? ¿Trabajo, estudio, hogar o viajes? Así te recomiendo el mejor modelo para ti.",
+        "fecha": "2026-12-19T00:07:25.684Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTg0MTI3NTA2NTk1FQIAERgSMEJERUE1MUZCQzY5RDQ0OUQwAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -117,7 +129,10 @@
       "url": "https://fb.me/dZxTlQDfG",
       "fecha": "2026-12-19T00:05:29.702Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573175131783",
