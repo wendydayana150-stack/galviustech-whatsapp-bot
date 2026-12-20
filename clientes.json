@@ -1429,8 +1429,8 @@
     "telefono": "573218003515",
     "nombre": "moto carro",
     "primerContacto": "2026-12-19T06:47:40.331Z",
-    "ultimoContacto": "2026-12-19T06:47:40.331Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-20T15:03:20.112Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1477,6 +1477,13 @@
         "fecha": "2026-12-19T12:00:19.903Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE4MDAzNTE1FQIAERgSQTVGQzhDRjk4RTI5QzhDOEJFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola moto carro, sobre nuestros productos",
+        "fecha": "2026-12-20T15:03:18.808Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE4MDAzNTE1FQIAERgSQjBEMTAxQjEyQUVEMkVDODNEAA=="
       }
     ],
     "paso": "conversando",
@@ -1499,10 +1506,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-19T12:00:31.282Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-20"
   },
