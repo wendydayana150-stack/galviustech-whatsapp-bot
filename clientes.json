@@ -1154,8 +1154,8 @@
     "telefono": "573124078480",
     "nombre": "Rosario",
     "primerContacto": "2026-12-19T12:03:36.969Z",
-    "ultimoContacto": "2026-12-20T15:02:53.983Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-20T18:52:18.305Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -1235,6 +1235,18 @@
         "fecha": "2026-12-20T16:09:16.453Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTI0MDc4NDgwFQIAERgSQTYyRUY4RjkxODcwRDU1Mjk5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero estoy mirando que el precio es muchísimo lo caro y los presupuestos míos no llegan hasta allá y para pagar creo mensualmente menos",
+        "fecha": "2026-12-20T18:52:17.209Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Te entiendo 😊 Mira, también tenemos estas opciones:\n\n• *Modem 4G/5G*: *$ 199.900*. Funciona con red 4G y 5G\n• *Modem 5G*: *$ 199.900*. Velocidad 5G convertida en WiFi\n\n🚚 Pagas al recibir + $26.000 de envío.\n\n¿Cuál te gusta más? Te lo dejo listo hoy 🙌",
+        "fecha": "2026-12-20T18:52:17.218Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTI0MDc4NDgwFQIAERgSMTBCNDIxRjhCNjk0Njc5M0FCAA=="
       }
     ],
     "paso": "conversando",
@@ -1257,10 +1269,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-20T17:09:15.728Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-20"
   },
