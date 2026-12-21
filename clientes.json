@@ -3,8 +3,8 @@
     "telefono": "573001211946",
     "nombre": "Estefaní",
     "primerContacto": "2026-12-21T14:08:38.611Z",
-    "ultimoContacto": "2026-12-21T14:08:38.611Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-21T14:10:09.681Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-21T14:08:37.856Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAxMjExOTQ2FQIAERgSMTBCQzc4ODQwMTI0RURDQkM1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Y el precio?",
+        "fecha": "2026-12-21T14:09:59.754Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, te cuento: el Modem WiFi Portatil 4G cuesta $199.900 con envío GRATIS, conecta hasta 10 dispositivos y tiene batería que dura hasta 14 horas continuas. La inversión es de $199.900 listo para tener internet estable donde más lo necesitas.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Me cuentas dónde lo vas a usar o para qué lo necesitas? Así te ayudo a elegir el mejor para ti.",
+        "fecha": "2026-12-21T14:10:07.467Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAxMjExOTQ2FQIAERgSNTk2QTgxODlBNTgxRDMxQUI0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-21T14:10:08.143Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAxMjExOTQ2FQIAERgSMDNBQTU2OEU2RDUwMjU0MzAxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/7RAwQfwTb",
       "fecha": "2026-12-21T14:08:36.965Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573158734399",
