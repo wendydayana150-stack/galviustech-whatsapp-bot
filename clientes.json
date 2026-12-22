@@ -203,8 +203,8 @@
     "telefono": "573001211946",
     "nombre": "Estefaní",
     "primerContacto": "2026-12-21T14:08:38.611Z",
-    "ultimoContacto": "2026-12-21T14:10:42.156Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-22T15:01:33.329Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -275,6 +275,13 @@
         "fecha": "2026-12-21T15:20:12.030Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAxMjExOTQ2FQIAERgSNTYyQ0M0ODgyQzlDQkY1MURDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Estefaní, sobre Modem 4G",
+        "fecha": "2026-12-22T15:01:32.113Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAxMjExOTQ2FQIAERgSMzc0OEVBNkUzNjU4QjgwMzM2AA=="
       }
     ],
     "paso": "conversando",
@@ -297,10 +304,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-21T16:20:12.236Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-22"
   },
