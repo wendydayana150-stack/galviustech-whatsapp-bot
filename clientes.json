@@ -48,8 +48,8 @@
     "telefono": "573147349599",
     "nombre": "MIA❤️",
     "primerContacto": "2026-12-26T16:41:29.550Z",
-    "ultimoContacto": "2026-12-26T16:41:29.550Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-26T16:46:40.041Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -82,13 +82,25 @@
         "fecha": "2026-12-26T16:41:28.886Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSQzkwMzU5OTFEM0FBOUE3NjY2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En una Verea que no agarra señal",
+        "fecha": "2026-12-26T16:46:33.948Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Si en tu vereda no hay señal de ningún operador, el módem no podrá funcionar porque necesita una SIM con cobertura. \n\nPero la antena del módem es mucho más potente que la de un celular, así que a veces capta señal donde el celular no. ¿Tu celular tampoco tiene señal ahí mismo o ya confirmaste que no hay nada con alguien más?\n\n¿Quieres que te explique las opciones mientras verificas eso? 📶",
+        "fecha": "2026-12-26T16:46:39.098Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSQTY0MEJGREEwRUZBRUIwNzg4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -102,7 +114,10 @@
       "url": "https://fb.me/5qA4wXEmR",
       "fecha": "2026-12-26T16:41:27.407Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.2087281338536668",
