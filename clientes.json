@@ -48,8 +48,8 @@
     "telefono": "573147349599",
     "nombre": "MIA❤️",
     "primerContacto": "2026-12-26T16:41:29.550Z",
-    "ultimoContacto": "2026-12-26T16:49:03.870Z",
-    "mensajes": 3,
+    "ultimoContacto": "2026-12-26T16:53:35.517Z",
+    "mensajes": 4,
     "conversacion": [
       {
         "rol": "cliente",
@@ -113,13 +113,37 @@
         "fecha": "2026-12-26T16:49:02.488Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSOTAyODk5Qjc4M0UxNTcyRTlGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Con el 4G con el envío gratis",
+        "fecha": "2026-12-26T16:53:30.721Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, la inversión sería de $199.900 con envío GRATIS, pagas al recibir y tienes 30 días de garantía. Este módem 4G es ideal para darte internet estable en tu vereda y conectar hasta 10 dispositivos.\n\nImagínate tener internet confiable en tu casa o finca sin depender de redes fijas ni instalaciones, y poder trabajar o estudiar sin interrupciones.\n\n¿A qué dirección te lo enviamos para dejar tu pedido listo? 😊",
+        "fecha": "2026-12-26T16:53:33.946Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSNkI5NTZBMDU4MDkxOUU5N0QzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 🙌 Elegiste *Modem WiFi Portatil 4G* ($ 199.900) y pagas al recibir 🚚\n\nPara empezar, ¿cuál es tu nombre completo? 😊",
+        "fecha": "2026-12-26T16:53:34.874Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSMjc0NEM3RTM4NjFERjBDRkM2AA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g",
+      "nombreProducto": "Modem WiFi Portatil 4G",
+      "precio": 199900,
+      "telefono": "573147349599"
+    },
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": "modem-4g5g",
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
