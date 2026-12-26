@@ -172,6 +172,13 @@
         "fecha": "2026-12-26T16:53:34.874Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSMjc0NEM3RTM4NjFERjBDRkM2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Modem 4G* ya está *casi listo para despachar* 🚚\n\n💰 *$ 199.900* con *envío GRATIS* 🚚 · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-26T17:28:27.735Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ3MzQ5NTk5FQIAERgSNEYzRUZERDMwNzk3NUFCMEM2AA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -199,7 +206,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-26T17:28:28.602Z"
     }
   },
   {
