@@ -17,6 +17,13 @@
         "fecha": "2026-12-26T17:22:05.591Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTY2MjQyMjY4MjMwMjA2NhUUABEYEkI0QjkzNDg5NDczRkMzMUI2NgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *COMBO Modem WiFi + Camara* ya está *casi listo para despachar* 🚚\n\n💰 *$ 289.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-26T17:53:27.727Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTY2MjQyMjY4MjMwMjA2NhUUABEYEjgyM0Y1QzYyMTQzQjBGN0E4MgA="
       }
     ],
     "paso": "pedido_nombre",
@@ -37,7 +44,11 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-26T17:53:29.446Z"
+    }
   },
   {
     "telefono": "573217735674",
@@ -64,6 +75,13 @@
         "fecha": "2026-12-26T16:44:31.830Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjE3NzM1Njc0FQIAERgSNjIyQUYxOEZFQ0EwQjAyNTQyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-26T17:53:28.428Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjE3NzM1Njc0FQIAERgSNUU5MzhGODJCNDI3M0U5NEZEAA=="
       }
     ],
     "paso": "conversando",
@@ -81,7 +99,9 @@
     "anuncio": null,
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-26T17:53:29.446Z"
     }
   },
   {
