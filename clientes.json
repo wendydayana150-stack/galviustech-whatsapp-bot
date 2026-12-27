@@ -3,8 +3,8 @@
     "telefono": "CA.1871906363838223",
     "nombre": "Juan Pernalete",
     "primerContacto": "2026-12-27T19:34:07.671Z",
-    "ultimoContacto": "2026-12-27T19:36:00.195Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-27T19:36:06.621Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -49,6 +49,25 @@
         "fecha": "2026-12-27T19:35:59.453Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjIwNjJDNTI4RjA1RkI5NDA2MwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si lo compro cuando llega ?",
+        "fecha": "2026-12-27T19:36:03.148Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Llega en 1 a 3 días hábiles después de que se despache el pedido.\n\nTe cuento que tenemos tres opciones de módem con 30% de descuento y garantía de 30 días:\n\n📶 Módem 4G - $199.900 con envío GRATIS  \n📶 Módem 4G/5G - $199.900 + $26.000 de envío  \n📶 Módem 5G - $199.900 + $26.000 de envío  \n\n¿En qué ciudad o vereda estarías usándolo para recomendarte la mejor opción?",
+        "fecha": "2026-12-27T19:36:05.524Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjIxOEE5RkVFOTBCOEYxQjI4NwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-27T19:36:06.055Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjEwNzQ4MzYxM0YyMThBMEFGRgA="
       }
     ],
     "paso": "conversando",
@@ -64,7 +83,10 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-27T19:36:03.148Z",
+      "texto": "Si lo compro cuando llega ?"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
