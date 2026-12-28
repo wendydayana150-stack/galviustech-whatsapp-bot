@@ -113,8 +113,8 @@
     "telefono": "CA.1871906363838223",
     "nombre": "Juan Pernalete",
     "primerContacto": "2026-12-27T19:34:07.671Z",
-    "ultimoContacto": "2026-12-27T19:37:54.932Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-28T14:28:49.233Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -230,6 +230,18 @@
         "fecha": "2026-12-28T14:03:27.680Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjQzNEZCMjFCQjM2MTdGQTg1NgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Están en Cúcuta ?",
+        "fecha": "2026-12-28T14:28:44.096Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "📍 Somos de *Espinal, Tolima* y hacemos envíos a toda Colombia 🚚 Te llega hasta la puerta de tu casa o a la oficina de la transportadora en Cúcuta si vives en zona rural.\n\n¿Quieres que te recomiende cuál módem te sirve mejor para Cúcuta y para qué lo usarías? ¿Trabajo, estudio, viajes o para la casa?",
+        "fecha": "2026-12-28T14:28:48.239Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjBDRUZDQUJCNkRGRUY5MDk1RQA="
       }
     ],
     "paso": "conversando",
@@ -250,10 +262,7 @@
       "texto": "Si lo compro cuando llega ?"
     },
     "recordatorios": {
-      "seguimientosEnviados": 2,
-      "horas1": true,
-      "ultimoEnvio": "2026-12-27T21:43:28.756Z",
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-28"
   },
