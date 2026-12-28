@@ -3,8 +3,8 @@
     "telefono": "CO.1513863117304033",
     "nombre": "Steven",
     "primerContacto": "2026-12-28T12:38:35.743Z",
-    "ultimoContacto": "2026-12-28T12:38:35.743Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-28T12:40:37.186Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-28T12:38:34.923Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEjU4NkQxQTBGNjBGOTkxRTBCNQA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "San vicente del caguan caqueta",
+        "fecha": "2026-12-28T12:40:26.648Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, gracias por contarme tu zona. Te recuerdo que los modems de GalviusTech tienen mejor cobertura que un celular en veredas y zonas rurales como San Vicente del Caguán, Caquetá, para que puedas estudiar, trabajar o conectarte donde no hay fibra óptica.\n\nEstas son tus opciones con su inversión:\n\n📶 Modem WiFi Portátil 4G: $199.900 con envío GRATIS, ideal si quieres ahorrar y tener señal estable 4G.\n\n📶 Modem WiFi Portátil 4G/5G: $199.900 + $26.000 envío, la opción más segura para usar 4G y 5G según cobertura, perfecto para trabajo, estudio y viajes.\n\n📶 Modem WiFi Portátil 5G: $199.900 + $26.000 envío, para zonas con buena cobertura 5G y máxima velocidad.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Para qué usarías el módem principalmente, para trabajo, estudiar, o casa? Así te ayudo a elegir la mejor opción.",
+        "fecha": "2026-12-28T12:40:33.468Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEjEyQkM4NDVFQkYwMUVEMUZEOAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-28T12:40:34.230Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEkYxQjAxRTBGNkQ1RDZBMTQ4RQA="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/5eQWlwKRk",
       "fecha": "2026-12-28T12:38:33.523Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CA.1871906363838223",
