@@ -113,8 +113,8 @@
     "telefono": "CA.1871906363838223",
     "nombre": "Juan Pernalete",
     "primerContacto": "2026-12-27T19:34:07.671Z",
-    "ultimoContacto": "2026-12-28T14:29:31.601Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-28T14:29:44.075Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -266,6 +266,25 @@
         "fecha": "2026-12-28T14:29:30.969Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjRCNDEzNEFFM0M0MjY2OURGRAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Igual muchas gracias",
+        "fecha": "2026-12-28T14:29:40.520Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "De nada, para lo que necesites aquí estaré. Recuerda que el módem te puede dar internet confiable en cualquier momento sin estar pendiente de WiFi ajeno.\n\nSi en otro momento quieres te dejo el pedido listo súper rápido, con garantía y pago al recibir.",
+        "fecha": "2026-12-28T14:29:42.795Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjdGN0JCQzc5QTBDMTBBQzM4QwA="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-28T14:29:43.314Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjBERTYyQTA3QTVFOTg1Qjk5QgA="
       }
     ],
     "paso": "pedido_nombre",
