@@ -145,8 +145,8 @@
     "telefono": "573225781345",
     "nombre": "nestormartinz79",
     "primerContacto": "2026-12-29T23:34:22.274Z",
-    "ultimoContacto": "2026-12-29T23:34:22.274Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-29T23:39:29.537Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -179,13 +179,32 @@
         "fecha": "2026-12-29T23:34:21.572Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1NzgxMzQ1FQIAERgSRTQ0MTdDRTA5QTczMDVDQTJFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ede 5G CON EL ENVÍO SALE EN CUANTO",
+        "fecha": "2026-12-29T23:39:25.554Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El Módem WiFi Portátil 5G tiene una inversión de $199.900 más $26.000 de envío, total $225.900. \n\nTe conecta con velocidad 5G, tiene WiFi para varios dispositivos y es ideal para zonas con cobertura 5G fuera de fibra óptica. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿En qué ciudad o vereda lo usarías para confirmarte la cobertura y ayudarte mejor?",
+        "fecha": "2026-12-29T23:39:28.379Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NzgxMzQ1FQIAERgSQkVEQjlGNkZBRjA5MUU2QUZBAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-29T23:39:28.849Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1NzgxMzQ1FQIAERgSMDI4NjI4OTkwMEM4QkQwNkI1AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -199,7 +218,10 @@
       "url": "https://fb.me/bn66p3mlG",
       "fecha": "2026-12-29T23:34:20.507Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573147546428",
