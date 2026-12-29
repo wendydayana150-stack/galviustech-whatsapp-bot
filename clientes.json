@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T19:56:59.774Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-29T19:58:46.682Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -260,6 +260,25 @@
         "fecha": "2026-12-29T19:56:59.154Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSMTkwODJDNzY4RDRGM0RFOUE2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Una pregunta ❓ té pronto no sé puedes buscar Sín Señal 🚧",
+        "fecha": "2026-12-29T19:58:42.083Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, el modem funciona con señal celular de operadores como Claro, Movistar, Tigo o WOM. Si en tu zona no hay señal de ningún operador, el modem no podrá conectarse porque no es internet satelital.\n\nPero normalmente capta señal más fuerte que un celular común, así que a veces sí agarra donde parece que no hay.",
+        "fecha": "2026-12-29T19:58:45.452Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQjZGMEYzODUyMkFGRjA0RjRCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-29T19:58:46.050Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSNTAyQjhCMEFBNTE4MTkyOTU1AA=="
       }
     ],
     "paso": "pedido_nombre",
