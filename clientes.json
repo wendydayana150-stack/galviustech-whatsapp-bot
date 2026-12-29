@@ -123,8 +123,8 @@
     "telefono": "573114818174",
     "nombre": "Jhon Galvisz",
     "primerContacto": "2026-12-29T23:36:59.055Z",
-    "ultimoContacto": "2026-12-29T23:49:56.397Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-29T23:50:23.351Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -212,6 +212,18 @@
         "fecha": "2026-12-29T23:49:55.798Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE0ODE4MTc0FQIAERgSNjA1QzA3RTgyNzJDMjVFNkMyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero bueno para otra ocasión dios mediante",
+        "fecha": "2026-12-29T23:50:20.876Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, sin problema, queda para cuando estés list@. Recuerda que la promoción con descuento no dura para siempre, así que cuando estés list@ me avisas y te ayudo a dejar tu pedido listo para que no pierdas la oferta.\n\n¿Quieres que te guarde los datos para contactarte después o prefieres que te escriba yo cuando haya novedades?",
+        "fecha": "2026-12-29T23:50:22.703Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE0ODE4MTc0FQIAERgSQjgwNzJBRjhDRkJCOThBNzMzAA=="
       }
     ],
     "paso": "conversando",
@@ -222,7 +234,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
