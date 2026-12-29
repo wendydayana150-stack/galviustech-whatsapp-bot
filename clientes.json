@@ -446,8 +446,8 @@
     "telefono": "573003419346",
     "nombre": "Moises De Las Aguas",
     "primerContacto": "2026-12-29T20:09:59.813Z",
-    "ultimoContacto": "2026-12-29T20:09:59.813Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-29T23:22:30.136Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -494,6 +494,25 @@
         "fecha": "2026-12-29T22:19:39.464Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSNkJBQTJEQzY0NTk5OTlGNTZEAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola, quiero el Modem WiFi Portatil 4G/5G de $199.900 que vi en el catálogo",
+        "fecha": "2026-12-29T23:22:28.505Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "🛍️ Mira todo el catálogo con fotos y precios aquí: https://claude.ai/artifact/92hei6649bhtiRhrzYwrdt",
+        "fecha": "2026-12-29T23:22:28.506Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSMURGQUE3ODMxOEFDMzFBMDg4AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro! 😊 Estos son nuestros productos 👇\n\n📶 *Módem WiFi portátil* 4G y 4G/5G\n🖨️ *Impresoras térmicas* (sin tinta, para negocio y estudio)\n🔥☀️ *Combo x2 Lámparas Solares Jortan 500W* con control remoto: $249.900 con *envío GRATIS*\n🆕☀️ *Reflectores solares* 100W, 500W, 1000W y 2000W (desde $138.900) con *envío GRATIS*\n💡 *Lámparas solares* con sensor de movimiento\n📹 *Cámaras de seguridad*\n⌚ *Relojes inteligentes*\n🕰️ *Relojes*\n📽️ *Proyectores*\n🎁 *Combos con descuento*\n\n🚚 Pagas al recibir ✅ ¿Cuál te interesa? Te muestro fotos y precio 😊",
+        "fecha": "2026-12-29T23:22:29.301Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSMDY5RjlBOUI5MjhCMTI0N0ZFAA=="
       }
     ],
     "paso": "conversando",
@@ -516,10 +535,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-29T22:19:40.775Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     }
   },
   {
