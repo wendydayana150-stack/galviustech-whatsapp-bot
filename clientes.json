@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T19:40:13.281Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-29T19:45:44.280Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,13 +97,32 @@
         "fecha": "2026-12-29T19:40:12.663Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSRkNGOTA1N0U1MTc4RTk2RDQ0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ése 5G Cómo es o más bueno",
+        "fecha": "2026-12-29T19:45:35.422Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El *Modem WiFi Portátil 5G* te da velocidad y conexión rápida usando la señal 5G, ideal si tienes cobertura 5G en tu zona. Lo mejor:\n\n⚡ Velocidad 5G  \n📶 Conecta varios dispositivos por WiFi  \n🏡 Perfecto para hogar, finca o veredas con señal 5G  \n🚗 Útil para trabajar o estudiar mientras te mueves  \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nLa inversión es de *$199.900 + $26.000 de envío*. \n¿En qué municipio o vereda necesitas internet para confirmar que la señal 5G te llega bien?",
+        "fecha": "2026-12-29T19:45:42.919Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQ0QzQjJCNjJGN0REQUU5N0RDAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-29T19:45:43.641Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSOUY5NENDNTU3OEY5MjlCQTlGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-portatil-5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -117,7 +136,10 @@
       "url": "https://fb.me/84qxet5bP",
       "fecha": "2026-12-29T19:40:11.456Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573134497526",
