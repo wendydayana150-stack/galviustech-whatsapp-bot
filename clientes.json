@@ -278,6 +278,13 @@
         "fecha": "2026-12-29T15:03:58.964Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEjY0RjdBMDlDMDY0QTJENkNBRAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-29T16:09:38.938Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMTUxMzg2MzExNzMwNDAzMxUUABEYEkI2NERDQjg4NzdFRjYwNjFGNwA="
       }
     ],
     "paso": "conversando",
@@ -300,7 +307,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-29T16:09:39.862Z"
     },
     "escasezFecha": "2026-12-29"
   },
@@ -545,9 +554,10 @@
       "texto": "Si lo compro cuando llega ?"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0,
+      "seguimientosEnviados": 1,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-29T15:09:39.983Z"
+      "ultimoEnvio": "2026-12-29T16:09:39.862Z",
+      "horas1": true
     },
     "escasezFecha": "2026-12-28"
   }
