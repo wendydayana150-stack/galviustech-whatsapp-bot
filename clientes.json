@@ -820,8 +820,8 @@
     "telefono": "573106399359",
     "nombre": "Tayron",
     "primerContacto": "2026-12-29T19:27:54.516Z",
-    "ultimoContacto": "2026-12-29T21:24:39.539Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-29T21:25:36.170Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -935,6 +935,18 @@
         "fecha": "2026-12-29T21:24:38.853Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSQzUzRDA3ODcwMjYzREEwMzQ2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Muchas gracias",
+        "fecha": "2026-12-29T21:25:32.996Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "De nada, para lo que necesites aquí estoy. Si más adelante quieres internet portátil para tu hogar, finca o para viajar, recuerda que nuestros módems tienen la mejor cobertura y calidad.\n\n¿Quieres que te guarde una opción para cuando decidas? Así te evitas buscar después.",
+        "fecha": "2026-12-29T21:25:35.364Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSNkVCREMxODM1NUQ0RTRFOUZEAA=="
       }
     ],
     "paso": "conversando",
@@ -945,7 +957,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
