@@ -179,6 +179,13 @@
         "fecha": "2026-12-29T19:43:27.793Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDA5OTkxNDk0FQIAERgSRDY2ODE0MzBBM0JFNkJGQUIzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-29T20:49:38.765Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDA5OTkxNDk0FQIAERgSN0I0REJBRjE1N0ZFRjczOTVEAA=="
       }
     ],
     "paso": "conversando",
@@ -199,7 +206,12 @@
       "url": "https://fb.me/84qxet5bP",
       "fecha": "2026-12-29T19:43:26.695Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-29T20:49:41.281Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573011281235",
@@ -533,6 +545,13 @@
         "fecha": "2026-12-29T20:12:42.821Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSNzc2OTRGMUY3OTk0QjQ2REM2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola Sí! 😊 Tu *Modem 5G* ya está *casi listo para despachar* 🚚\n\n✅ Sí claro\n✅ Cel: 3011281235\n✅ Narino\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 ¿En qué ciudad o municipio vives?",
+        "fecha": "2026-12-29T20:49:39.595Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQzBCMTdGMDgyOTZCRkZGRDQxAA=="
       }
     ],
     "paso": "pedido_ciudad",
@@ -563,7 +582,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-29T20:49:41.281Z"
     }
   },
   {
@@ -712,6 +733,13 @@
         "fecha": "2026-12-29T19:42:23.657Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSNkEyQkYzOUUyQjIzNDBGMDMxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos hablando del Modem WiFi Portatil 4G/5G y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-29T20:49:40.310Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSRTBCREJCMjkzNzA5NTA0OTJGAA=="
       }
     ],
     "paso": "conversando",
@@ -734,7 +762,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-29T20:49:41.281Z"
     }
   },
   {
