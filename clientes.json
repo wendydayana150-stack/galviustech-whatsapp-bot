@@ -63,8 +63,8 @@
     "telefono": "573114818174",
     "nombre": "Jhon Galvisz",
     "primerContacto": "2026-12-29T23:36:59.055Z",
-    "ultimoContacto": "2026-12-29T23:38:31.874Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-29T23:42:25.139Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -116,13 +116,25 @@
         "fecha": "2026-12-29T23:38:31.291Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE0ODE4MTc0FQIAERgSNEU4OEM1Q0I4RDlBRDY0NEFDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Quiero uno",
+        "fecha": "2026-12-29T23:42:20.462Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial que quieras un módem para tener internet propio donde más lo necesitas. \n\nPara ayudarte bien, ¿en qué municipio o vereda lo usarías principalmente? Así te recomiendo la versión exacta que mejor se adapta a tu zona y uso.",
+        "fecha": "2026-12-29T23:42:24.549Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE0ODE4MTc0FQIAERgSOUM0NjRGQUQyQUVDNTUzMzcxAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
