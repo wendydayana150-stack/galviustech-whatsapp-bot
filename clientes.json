@@ -125,7 +125,15 @@
     "primerContacto": "2026-12-29T20:19:10.071Z",
     "ultimoContacto": "2026-12-29T20:19:10.071Z",
     "mensajes": 1,
-    "conversacion": [],
+    "conversacion": [
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-29T21:19:38.819Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDI2OTY5NDY0FQIAERgSQTY4MERGODdBNTYzM0YzMUQ0AA=="
+      }
+    ],
     "paso": "inicio",
     "pedido": {},
     "pausado": false,
@@ -139,7 +147,12 @@
     "esperaCompra": null,
     "interesColor": null,
     "anuncio": null,
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-29T21:19:40.462Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573003419346",
@@ -179,6 +192,13 @@
         "fecha": "2026-12-29T20:09:59.203Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSN0EyQzk5NjhERDA3NDNGNDI2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-29T21:19:39.716Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSQzhFRURDNkY1QkE0NUYzQjhGAA=="
       }
     ],
     "paso": "conversando",
@@ -199,7 +219,12 @@
       "url": "https://fb.me/9YQgRaCbO",
       "fecha": "2026-12-29T20:09:57.222Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "horas1": true,
+      "ultimoEnvio": "2026-12-29T21:19:40.462Z",
+      "seguimientosEnviados": 1
+    }
   },
   {
     "telefono": "573235765283",
