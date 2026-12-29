@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T20:03:25.588Z",
-    "mensajes": 15,
+    "ultimoContacto": "2026-12-29T20:04:12.335Z",
+    "mensajes": 16,
     "conversacion": [
       {
         "rol": "cliente",
@@ -348,6 +348,18 @@
         "fecha": "2026-12-29T20:03:24.663Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSOTY2NDhCODE0RjcyNTNGNERDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ok",
+        "fecha": "2026-12-29T20:04:11.569Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Ese número no me quedó claro 🤔 Escríbeme tu celular completo (10 dígitos). Si es el mismo de este WhatsApp, escríbeme *este mismo* 😊",
+        "fecha": "2026-12-29T20:04:11.571Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSRjc1MUZCRTIxQjhEMzE4QjQzAA=="
       }
     ],
     "paso": "pedido_celular",
