@@ -217,8 +217,8 @@
     "telefono": "CA.1871906363838223",
     "nombre": "Juan Pernalete",
     "primerContacto": "2026-12-27T19:34:07.671Z",
-    "ultimoContacto": "2026-12-28T14:29:44.075Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-29T14:07:25.667Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -403,6 +403,25 @@
         "fecha": "2026-12-29T14:06:58.922Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEkMxNkUyMjQxMzVBMkY3RThGOAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No lo voy q comprar",
+        "fecha": "2026-12-29T14:07:19.073Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, gracias por avisarme. Si más adelante necesitas internet confiable en tu finca, trabajo o viajes, aquí estaré para ayudarte.",
+        "fecha": "2026-12-29T14:07:23.939Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEkEyODE1Q0NBNTBDQjkzNjI2MQA="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-29T14:07:24.640Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjVEMjBBQzYxRkJBNjYwNTNDRAA="
       }
     ],
     "paso": "pedido_nombre",
@@ -428,11 +447,7 @@
       "texto": "Si lo compro cuando llega ?"
     },
     "recordatorios": {
-      "seguimientosEnviados": 1,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-12-29T14:07:01.596Z",
-      "rescatePedido": true,
-      "horas1": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-28"
   },
