@@ -506,8 +506,8 @@
     "telefono": "573003419346",
     "nombre": "Moises De Las Aguas",
     "primerContacto": "2026-12-29T20:09:59.813Z",
-    "ultimoContacto": "2026-12-29T23:36:15.169Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-29T23:36:42.684Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -659,16 +659,29 @@
         "fecha": "2026-12-29T23:36:14.229Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSMjNGRDlBQkVERjVBRjRDMUZGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "3003419346",
+        "fecha": "2026-12-29T23:36:41.812Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "En que departamento vives?",
+        "fecha": "2026-12-29T23:36:41.813Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDAzNDE5MzQ2FQIAERgSQjAxOTdBOTU4NzI4MTYzMzNEAA=="
       }
     ],
-    "paso": "pedido_celular",
+    "paso": "pedido_departamento",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
       "precio": 199900,
       "telefono": "573003419346",
       "direccion": "Recoge en oficina de la transportadora",
-      "nombreCliente": "Moisés David de las aguas Pérez"
+      "nombreCliente": "Moisés David de las aguas Pérez",
+      "celular": "3003419346"
     },
     "pausado": false,
     "etapaManual": null,
