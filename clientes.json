@@ -452,6 +452,13 @@
         "fecha": "2026-12-29T14:07:24.640Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjVEMjBBQzYxRkJBNjYwNTNDRAA="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Tu *Modem 4G/5G* ya está *casi listo para despachar* 🚚\n\n💰 *$ 199.900* + $26.000 de envío · 💵 *Pagas al recibir*\n\n🔥 Quedan las *últimas unidades*, termina tu pedido antes de que se acaben.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-29T15:09:38.791Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ0EuMTg3MTkwNjM2MzgzODIyMxUUABEYEjJGMjVBRDM4M0Y0MEFEREZDNgA="
       }
     ],
     "paso": "pedido_nombre",
@@ -477,7 +484,9 @@
       "texto": "Si lo compro cuando llega ?"
     },
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 0,
+      "pedido30m": true,
+      "ultimoEnvio": "2026-12-29T15:09:39.983Z"
     },
     "escasezFecha": "2026-12-28"
   }
