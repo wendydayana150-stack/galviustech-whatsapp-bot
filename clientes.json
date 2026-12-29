@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T19:54:43.569Z",
-    "mensajes": 8,
+    "ultimoContacto": "2026-12-29T19:56:21.404Z",
+    "mensajes": 9,
     "conversacion": [
       {
         "rol": "cliente",
@@ -229,10 +229,28 @@
         "fecha": "2026-12-29T19:54:42.758Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSMjJCRTQ0RDI4NEY4MTMyMDdBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ok",
+        "fecha": "2026-12-29T19:56:20.130Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 5G* ($ 199.900) 🙌 Ya tengo tu departamento, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-29T19:56:20.549Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQ0FDQTE2NjM5Q0Q1NzEzMDVFAA=="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-portatil-5g",
+      "nombreProducto": "Modem WiFi Portatil 5G",
+      "precio": 199900,
+      "telefono": "573011281235",
+      "departamento": "Narino"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-portatil-5g",
