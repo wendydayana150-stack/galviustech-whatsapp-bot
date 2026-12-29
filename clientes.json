@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T19:58:46.682Z",
-    "mensajes": 11,
+    "ultimoContacto": "2026-12-29T20:01:14.011Z",
+    "mensajes": 12,
     "conversacion": [
       {
         "rol": "cliente",
@@ -279,15 +279,28 @@
         "fecha": "2026-12-29T19:58:46.050Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSNTAyQjhCMEFBNTE4MTkyOTU1AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Sí claro",
+        "fecha": "2026-12-29T20:01:12.997Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu numero de celular?",
+        "fecha": "2026-12-29T20:01:13.002Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQTRCMDM3NjY3NzVGN0FDNDk1AA=="
       }
     ],
-    "paso": "pedido_nombre",
+    "paso": "pedido_celular",
     "pedido": {
       "productoId": "modem-portatil-5g",
       "nombreProducto": "Modem WiFi Portatil 5G",
       "precio": 199900,
       "telefono": "573011281235",
-      "departamento": "Narino"
+      "departamento": "Narino",
+      "nombreCliente": "Sí claro"
     },
     "pausado": false,
     "etapaManual": null,
