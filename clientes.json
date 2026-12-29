@@ -3,8 +3,8 @@
     "telefono": "573233791219",
     "nombre": "Ĺeo",
     "primerContacto": "2026-12-29T14:02:42.732Z",
-    "ultimoContacto": "2026-12-29T14:02:42.732Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-29T14:06:56.023Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,45 @@
         "fecha": "2026-12-29T14:02:42.153Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSN0Y4MEVCQkUyRTM2ODRBOUNDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Hola. ¿Puedo obtener más información sobre el Modem Wifi",
+        "fecha": "2026-12-29T14:06:47.818Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-29T14:06:54.097Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSM0ZDRUVGMEFFNDRFRDJDQzI5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos: Modem 4G]",
+        "fecha": "2026-12-29T14:06:54.595Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí 😊 El Modem WiFi Portatil 4G de GalviusTech te da internet sin complicarte con fibra óptica ni instalaciones.\n\n✅ Te conecta hasta 10 dispositivos simultáneamente  \n✅ Ideal para fincas, veredas, trabajo o estudio  \n✅ Batería que dura hasta 14 horas con carga completa  \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nLa inversión es de *$199.900 con envío GRATIS* y pagas al recibir. ¿En qué municipio o vereda lo usarías para recomendarte mejor?",
+        "fecha": "2026-12-29T14:06:54.600Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSNUY2MTVERUNDMjkyRDk3MDk5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-29T14:06:55.205Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSNEE4QTI0MTcyQUZEODY2RDZGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +89,10 @@
       "url": "https://fb.me/6VsXMuuQd",
       "fecha": "2026-12-29T14:02:40.807Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.1513863117304033",
