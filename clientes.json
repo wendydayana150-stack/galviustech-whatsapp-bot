@@ -3,8 +3,8 @@
     "telefono": "573106399359",
     "nombre": "Tayron",
     "primerContacto": "2026-12-29T19:27:54.516Z",
-    "ultimoContacto": "2026-12-29T19:27:54.516Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-29T19:30:58.664Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-29T19:27:53.833Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSQzE4NThCNzdBQkFBOTIyRTAwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ese el costo y después\nNo pagó más?",
+        "fecha": "2026-12-29T19:30:53.924Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que no, la inversión por el modem 4G es de $199.900 con envío GRATIS; para el 4G/5G o 5G, suma $26.000 de envío extra, pero nada más después. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nTe conectas donde quieras sin contratos ni mensualidades, y puedes compartir internet con varios dispositivos. ¿En qué zona lo usarías principalmente?",
+        "fecha": "2026-12-29T19:30:58.058Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2Mzk5MzU5FQIAERgSOENFNjkzQzY4RkQ4NzI3NTlFAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/84qxet5bP",
       "fecha": "2026-12-29T19:27:52.496Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573212949726",
