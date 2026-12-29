@@ -63,8 +63,8 @@
     "telefono": "573011281235",
     "nombre": "Denercito jota",
     "primerContacto": "2026-12-29T19:40:13.281Z",
-    "ultimoContacto": "2026-12-29T19:56:21.404Z",
-    "mensajes": 9,
+    "ultimoContacto": "2026-12-29T19:56:59.774Z",
+    "mensajes": 10,
     "conversacion": [
       {
         "rol": "cliente",
@@ -241,6 +241,25 @@
         "fecha": "2026-12-29T19:56:20.549Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQ0FDQTE2NjM5Q0Q1NzEzMDVFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Aaaa ya listo",
+        "fecha": "2026-12-29T19:56:56.617Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Genial! 😊 Entonces te ayudo a dejar el pedido listo para que te llegue lo antes posible a Llorente, Nariño.",
+        "fecha": "2026-12-29T19:56:58.584Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSQkQ3Rjk3NTMwMTM1NTRFQkUyAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "Ahora sí, ¿cual es tu nombre completo?",
+        "fecha": "2026-12-29T19:56:59.154Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMDExMjgxMjM1FQIAERgSMTkwODJDNzY4RDRGM0RFOUE2AA=="
       }
     ],
     "paso": "pedido_nombre",
