@@ -3,8 +3,8 @@
     "telefono": "573136318857",
     "nombre": "Rosendo",
     "primerContacto": "2026-12-30T16:08:58.866Z",
-    "ultimoContacto": "2026-12-30T16:11:57.366Z",
-    "mensajes": 2,
+    "ultimoContacto": "2026-12-30T16:14:25.013Z",
+    "mensajes": 3,
     "conversacion": [
       {
         "rol": "cliente",
@@ -76,13 +76,25 @@
         "fecha": "2026-12-30T16:11:56.584Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSQjJEQjhEMEM4N0U5Mjk5MEU3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Problemas yo no tengo Lus",
+        "fecha": "2026-12-30T16:14:19.871Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo, si no tienes luz en ese lugar, los módems funcionan con batería recargable USB-C que dura hasta 14 horas encendido continuo, así que puedes cargarlos con cualquier batería portátil o en otro lugar y llevarlos donde necesites internet. \n\n¿En qué municipio o vereda los usarías? Así te digo cuál te conviene y cómo lo puedes usar sin problema.",
+        "fecha": "2026-12-30T16:14:24.373Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSMkU3MTkzODhEMzk1NzhDRjU3AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
