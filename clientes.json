@@ -66,8 +66,8 @@
     "telefono": "573106444178",
     "nombre": "Martha",
     "primerContacto": "2026-12-30T02:25:20.424Z",
-    "ultimoContacto": "2026-12-30T02:27:59.256Z",
-    "mensajes": 4,
+    "ultimoContacto": "2026-12-30T03:34:10.453Z",
+    "mensajes": 5,
     "conversacion": [
       {
         "rol": "cliente",
@@ -149,6 +149,25 @@
         "fecha": "2026-12-30T02:27:58.587Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSMDQ5QUVFNjhFNUYwM0ZDNERGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Llega así mismo si",
+        "fecha": "2026-12-30T03:34:04.507Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo tu preocupación, la conexión que ofrece nuestro módem WiFi 4G/5G depende directamente de la señal móvil que la operadora tenga en tu zona.\n\nLo bueno es que el módem tiene mejor antena que un celular común, por eso capta señal más estable y más fuerte, ideal para fincas o campos donde otras conexiones no llegan bien.\n\nEn resumen: no necesitas fibra, y con este módem puedes tener internet donde antes no llegaba o era muy inestable. ¿Quieres que te ayude a dejar el pedido listo para que lo pruebes?",
+        "fecha": "2026-12-30T03:34:09.089Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSREJFOENCRjREMUIwRDQyMUREAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-30T03:34:09.748Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSODQ0QUUwMTA4ODkzQjQwNjRDAA=="
       }
     ],
     "paso": "conversando",
