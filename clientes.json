@@ -63,8 +63,8 @@
     "telefono": "573146769519",
     "nombre": "privado",
     "primerContacto": "2026-12-30T18:37:29.240Z",
-    "ultimoContacto": "2026-12-30T19:34:33.382Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-30T19:34:51.209Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -164,6 +164,18 @@
         "fecha": "2026-12-30T19:34:32.786Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ2NzY5NTE5FQIAERgSNEUyNDMzMkZBQjEzNkM3MDQyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuando llegaría?",
+        "fecha": "2026-12-30T19:34:48.969Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Llega en 1 a 3 días hábiles después de que se despache el pedido.\n\n¿Quieres que te lo envíe a Barbosa, Antioquía, o prefieres otra dirección para la entrega?",
+        "fecha": "2026-12-30T19:34:50.478Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ2NzY5NTE5FQIAERgSQkE2RkY1MDA5M0YxRDgyMDBEAA=="
       }
     ],
     "paso": "conversando",
@@ -184,7 +196,10 @@
       "url": "https://fb.me/7lIXMXrYK",
       "fecha": "2026-12-30T18:37:27.702Z"
     },
-    "caliente": null,
+    "caliente": {
+      "fecha": "2026-12-30T19:34:48.969Z",
+      "texto": "Cuando llegaría?"
+    },
     "recordatorios": {
       "seguimientosEnviados": 0
     }
