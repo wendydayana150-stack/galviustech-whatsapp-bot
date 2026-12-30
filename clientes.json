@@ -3,8 +3,8 @@
     "telefono": "573222541586",
     "nombre": "1947🇳🇬",
     "primerContacto": "2026-12-30T22:13:03.463Z",
-    "ultimoContacto": "2026-12-30T22:13:03.463Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T22:13:47.313Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-30T22:13:02.783Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjIyNTQxNTg2FQIAERgSRkYxODM5RTQxQUY1REJCODIyAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Combita pero no hay cobertura",
+        "fecha": "2026-12-30T22:13:41.603Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Si en tu zona no hay cobertura de ningún operador, el módem no podrá conectarse porque funciona con SIM de celular. Pero la antena del módem capta mejor señal que un celular normal, a veces conecta donde el celular no. ¿Podrías decirme qué municipio o vereda es? Así confirmamos si hay alguna señal mínima para que te funcione. ¿De pronto tienes internet ahorita desde celular o WiFi de algún vecino?",
+        "fecha": "2026-12-30T22:13:46.323Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjIyNTQxNTg2FQIAERgSMjk5NjE0NEI1NzMxQkNERDhCAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/32qoNHJPOP",
       "fecha": "2026-12-30T22:13:01.501Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573226586440",
