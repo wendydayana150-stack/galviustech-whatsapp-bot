@@ -3,8 +3,8 @@
     "telefono": "573136318857",
     "nombre": "Rosendo",
     "primerContacto": "2026-12-30T16:08:58.866Z",
-    "ultimoContacto": "2026-12-30T16:08:58.866Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T16:11:57.366Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,45 @@
         "fecha": "2026-12-30T16:08:58.281Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSM0RBODhEMjQwOEQ5MzI0QUNGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Por favor quiero más fotos y videos como usan como presten y para cargar",
+        "fecha": "2026-12-30T16:11:55.386Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio fotos solicitadas]",
+        "fecha": "2026-12-30T16:11:55.388Z",
+        "estado": "enviado"
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G",
+        "fecha": "2026-12-30T16:11:55.388Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSMTEzOTVFMEY4ODE3OUM3N0U0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 4G/5G",
+        "fecha": "2026-12-30T16:11:55.782Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSRkU4QzRFRTg5RkMzMzJBMzE1AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Imagen] Modem 5G",
+        "fecha": "2026-12-30T16:11:56.195Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSQzVDRDkzQjU5OUYyQzM5MDVGAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Ahí tienes las fotos! 📸 ¿Cuál te gusta más? Dime y te lo dejo listo, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-30T16:11:56.584Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTM2MzE4ODU3FQIAERgSQjJEQjhEMEM4N0U5Mjk5MEU3AA=="
       }
     ],
     "paso": "conversando",
@@ -57,7 +96,10 @@
       "url": "https://fb.me/aWMoo9A40",
       "fecha": "2026-12-30T16:08:56.998Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573122054514",
