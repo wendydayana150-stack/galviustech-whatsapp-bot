@@ -3,8 +3,8 @@
     "telefono": "573209570258",
     "nombre": "Mimichon",
     "primerContacto": "2026-12-30T00:31:13.203Z",
-    "ultimoContacto": "2026-12-30T00:31:13.203Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T00:31:20.244Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-30T00:31:12.513Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjA5NTcwMjU4FQIAERgSNzVDQzc4NTg1NkExNzc3REVGAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Precio",
+        "fecha": "2026-12-30T00:31:17.008Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, te cuento rápido: \n\nEl Modem WiFi Portátil 4G cuesta $199.900 con envío GRATIS, tiene antena potente para mejor señal que el celular común, conecta hasta 10 dispositivos y su batería dura hasta 14 horas. La inversión es de $199.900.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Dónde lo quieres usar principalmente, en tu casa, finca o para viajar?",
+        "fecha": "2026-12-30T00:31:19.584Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjA5NTcwMjU4FQIAERgSRDExRUU5NEVEMzUyRUE4NDNEAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/9YQgRaCbO",
       "fecha": "2026-12-30T00:31:11.494Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573223546861",
