@@ -3,8 +3,8 @@
     "telefono": "CO.4700809396819075",
     "nombre": "Leoncio Fonseca Peralta",
     "primerContacto": "2026-12-30T12:30:40.054Z",
-    "ultimoContacto": "2026-12-30T12:40:37.520Z",
-    "mensajes": 18,
+    "ultimoContacto": "2026-12-30T12:40:55.918Z",
+    "mensajes": 19,
     "conversacion": [
       {
         "rol": "cliente",
@@ -255,9 +255,21 @@
         "fecha": "2026-12-30T12:40:36.514Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEkMwNEVGNTY3QjFCNkVEOTE0RAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Ya le dije",
+        "fecha": "2026-12-30T12:40:54.938Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Cual es tu direccion completa?",
+        "fecha": "2026-12-30T12:40:54.940Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEkJBRTUwQTlFMDI4NTc1MkQ4MAA="
       }
     ],
-    "paso": "pedido_ciudad",
+    "paso": "pedido_direccion",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -265,7 +277,8 @@
       "telefono": "CO.4700809396819075",
       "celular": "3112807004",
       "departamento": "Boyaca",
-      "nombreCliente": "Primero ablemos"
+      "nombreCliente": "Primero ablemos",
+      "ciudad": "Ya le dije"
     },
     "pausado": false,
     "etapaManual": null,
