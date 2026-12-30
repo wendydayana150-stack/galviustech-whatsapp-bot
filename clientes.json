@@ -3,8 +3,8 @@
     "telefono": "573223546861",
     "nombre": "acostamaicolestiben",
     "primerContacto": "2026-12-30T00:07:13.705Z",
-    "ultimoContacto": "2026-12-30T00:07:13.705Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T00:07:19.972Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-30T00:07:13.174Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjIzNTQ2ODYxFQIAERgSMjM1MzdFMjBBQUFCRThCNzY5AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Cuánto t",
+        "fecha": "2026-12-30T00:07:15.632Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "El Modem WiFi Portátil 4G cuesta $199.900 con envío GRATIS, ideal para fincas, veredas y lugares sin fibra, te conecta varios dispositivos y es fácil de llevar. La inversión es de $199.900.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Me cuentas para qué lo necesitas? Así te ayudo a elegir el que mejor te sirve.",
+        "fecha": "2026-12-30T00:07:18.808Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjIzNTQ2ODYxFQIAERgSNjJBQjgxQzY5QkY4NkRBMTcxAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-30T00:07:19.266Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjIzNTQ2ODYxFQIAERgSQkMwNDk5Rjk0NzlBQzJEMTU1AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/bn66p3mlG",
       "fecha": "2026-12-30T00:07:12.100Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573113623548",
