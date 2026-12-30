@@ -3,8 +3,8 @@
     "telefono": "573227396641",
     "nombre": "🪫🪫🪫",
     "primerContacto": "2026-12-30T02:13:21.793Z",
-    "ultimoContacto": "2026-12-30T02:13:21.793Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T02:15:14.038Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-30T02:13:21.277Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI3Mzk2NjQxFQIAERgSREIyNzYxQzM4NzU2QjY4NUVBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Trabaja con sim",
+        "fecha": "2026-12-30T02:15:10.578Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, los módems portátiles funcionan con SIM de cualquier operador en Colombia como Claro, Movistar, Tigo o WOM.\n\nLa SIM no viene activada ni con megas, solo la tarjeta física; tú la activas con el plan que prefieras. \n\n¿En qué municipio necesitas el módem y para qué lo usarías principalmente? Así te puedo recomendar el modelo ideal.",
+        "fecha": "2026-12-30T02:15:13.454Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI3Mzk2NjQxFQIAERgSNERBQzg0N0E3NjkwMjFERDU1AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7aWzebSQq",
       "fecha": "2026-12-30T02:13:20.232Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573123098631",
