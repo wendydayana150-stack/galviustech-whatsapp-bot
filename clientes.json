@@ -116,8 +116,8 @@
     "telefono": "573225257070",
     "nombre": "😃😃⚽⚽😃😃",
     "primerContacto": "2026-12-30T01:29:11.380Z",
-    "ultimoContacto": "2026-12-30T01:29:11.380Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T01:36:35.924Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -150,13 +150,32 @@
         "fecha": "2026-12-30T01:29:10.615Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI1MjU3MDcwFQIAERgSMDNFMTRDOUFEOTY4NURFQzlDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Funciona con sincard claro",
+        "fecha": "2026-12-30T01:36:32.204Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, nuestro módem funciona con SIM de Claro, Movistar, Tigo, WOM, o cualquier operador en Colombia que tengas cobertura donde lo uses.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nTe recuerdo que la inversión es desde $199.900, según el modelo. ¿Podrías contarme en qué municipio o vereda lo usarías y para qué principalmente: trabajo, estudio, hogar o negocio? Así te recomiendo el mejor equipo para ti.",
+        "fecha": "2026-12-30T01:36:34.399Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1MjU3MDcwFQIAERgSN0Q1REJCQjYwNDk4RkYwOUFCAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-30T01:36:35.339Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI1MjU3MDcwFQIAERgSRUU3MTFCRTREMEQ5MDI2RTY4AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -170,7 +189,10 @@
       "url": "https://fb.me/bn66p3mlG",
       "fecha": "2026-12-30T01:29:09.267Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573181203906",
