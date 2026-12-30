@@ -66,8 +66,8 @@
     "telefono": "573106444178",
     "nombre": "Martha",
     "primerContacto": "2026-12-30T02:25:20.424Z",
-    "ultimoContacto": "2026-12-30T03:35:44.739Z",
-    "mensajes": 6,
+    "ultimoContacto": "2026-12-30T03:36:29.330Z",
+    "mensajes": 7,
     "conversacion": [
       {
         "rol": "cliente",
@@ -180,6 +180,18 @@
         "fecha": "2026-12-30T03:35:44.140Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSOUU3NzBENUM4RTIwRjQxMzJBAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "No la señal no llega hasta aya",
+        "fecha": "2026-12-30T03:36:26.620Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Gracias por decirme con sinceridad eso. Si no hay señal de ningún operador allá, el módem no te va a funcionar porque necesita una SIM con señal móvil para conectarse.\n\nSi más adelante llega cobertura o cambias de zona donde sí haya señal, con gusto te ayudo a conseguir tu módem para que tengas internet estable y sin complicaciones.\n\n¿Quieres que te muestre alguna otra solución para tu finca o tal vez algo para otro lugar donde tengas señal?",
+        "fecha": "2026-12-30T03:36:28.471Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSRTcxMkI4Q0EzNzQ0QUNDODhCAA=="
       }
     ],
     "paso": "conversando",
@@ -190,7 +202,7 @@
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
-    "pausarSeguimiento": false,
+    "pausarSeguimiento": true,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
     "interesColor": null,
