@@ -3,8 +3,8 @@
     "telefono": "573114881496",
     "nombre": "jhonky",
     "primerContacto": "2026-12-30T05:09:27.548Z",
-    "ultimoContacto": "2026-12-30T05:09:27.548Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T05:09:59.683Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-30T05:09:26.902Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTE0ODgxNDk2FQIAERgSQTRGMzRGMkU1MEM5RTQ5MzI3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Precio",
+        "fecha": "2026-12-30T05:09:54.744Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, la inversión para el *Modem WiFi Portátil 4G* es de $199.900 con envío GRATIS. Este modem tiene conexión 4G estable, se puede compartir con varios dispositivos y es muy fácil de transportar para usar en finca, vereda, viajes o trabajo remoto. \n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿En qué municipio o vereda lo vas a usar? Así te confirmo cuál versión es la más indicada para ti.",
+        "fecha": "2026-12-30T05:09:58.538Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE0ODgxNDk2FQIAERgSNUMxNDQwQkZGNzdDMTRGOTEwAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Te lo envío? 🚚 Pagas al recibir\n[Opciones: ✅ Sí, envíamelo | Ver otros]",
+        "fecha": "2026-12-30T05:09:59.109Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTE0ODgxNDk2FQIAERgSNjg0NzdFNTYyMjVCOTc1OUUyAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/8y42zcvPL",
       "fecha": "2026-12-30T05:09:25.869Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573226069480",
