@@ -104,8 +104,8 @@
     "telefono": "CO.4700809396819075",
     "nombre": "Leoncio Fonseca Peralta",
     "primerContacto": "2026-12-30T12:30:40.054Z",
-    "ultimoContacto": "2026-12-30T13:19:43.655Z",
-    "mensajes": 21,
+    "ultimoContacto": "2026-12-30T13:28:00.154Z",
+    "mensajes": 22,
     "conversacion": [
       {
         "rol": "cliente",
@@ -408,6 +408,18 @@
         "fecha": "2026-12-30T13:19:42.924Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEkVDMEFERDk3OEI3RTcxQkM1MwA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Regáleme una llamada o deme su número y ablamos",
+        "fecha": "2026-12-30T13:27:54.066Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Entiendo que prefieres hablar por teléfono, pero aquí solo manejamos atención por chat para ayudarte con rapidez y seguridad. Estoy contigo en todo el proceso, resuelvo tus dudas y te acompaño en la compra.\n\nTu pedido del módem 4G/5G está registrado para Sogamoso, Boyacá, y pagas al recibir. ¿Quieres que te confirme la dirección de envío para que te llegue sin problemas?",
+        "fecha": "2026-12-30T13:27:59.328Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEjRERjlDOUI1QjBDOTU0RkE4NQA="
       }
     ],
     "paso": "conversando",
@@ -430,9 +442,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0,
-      "pedido30m": true,
-      "ultimoEnvio": "2026-12-30T13:19:45.808Z"
+      "seguimientosEnviados": 0
     }
   },
   {
