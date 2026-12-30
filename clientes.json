@@ -3,8 +3,8 @@
     "telefono": "573113501084",
     "nombre": "Jhon Fredy",
     "primerContacto": "2026-12-30T01:30:22.777Z",
-    "ultimoContacto": "2026-12-30T01:30:22.777Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T01:31:22.712Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-30T01:30:22.001Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEzNTAxMDg0FQIAERgSRDcxM0M2OTVBMDFFNDMyRjdCAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Armenia Quindío",
+        "fecha": "2026-12-30T01:31:16.318Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, Armenia Quindío. Para que tengas internet rápido y sin interrupciones donde estés, estas son las opciones:\n\n📶 *Modem 4G* (más económico, funciona excelente si hay buena señal 4G en tu zona), envío GRATIS, inversión $199.900. \n🚀 *Modem 4G/5G* (ideal para asegurar cobertura 4G y también 5G si hay en tu zona), envío $26.000, inversión $199.900 + envío. \n⚡ *Modem 5G* (para máxima velocidad si tienes cobertura 5G real), envío $26.000, inversión $199.900 + envío.\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\nLos modems conectan hasta 10 dispositivos y la batería dura hasta 14 horas. ¿Para qué lo vas a utilizar principalmente? ¿Trabajo, estudio, hogar o negocio?",
+        "fecha": "2026-12-30T01:31:21.493Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEzNTAxMDg0FQIAERgSQjVGMDQ3MDc0RTlERjZDMDg2AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-30T01:31:22.022Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEzNTAxMDg0FQIAERgSNDBEMERFODIxRTJGOTc4QzJGAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/fO7d7DOPF",
       "fecha": "2026-12-30T01:30:20.819Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573225257070",
