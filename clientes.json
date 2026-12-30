@@ -3,8 +3,8 @@
     "telefono": "CO.2200895917483285",
     "nombre": "Juan David Gs",
     "primerContacto": "2026-12-30T13:23:28.589Z",
-    "ultimoContacto": "2026-12-30T13:23:28.589Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T13:24:01.339Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -24,6 +24,25 @@
         "fecha": "2026-12-30T13:23:27.764Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uMjIwMDg5NTkxNzQ4MzI4NRUUABEYEjY3NzE3MDgxNDg5MTkzNjMyQgA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Buenos días",
+        "fecha": "2026-12-30T13:23:59.562Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Claro que sí! 😊 Aquí tienes todo el catálogo con fotos y precios 👇\n\n🛍️ https://claude.ai/artifact/92hei6649bhtiRhrzYwrdt\n\nToca abajo el producto que te interesa y te muestro fotos y precio al instante 📸",
+        "fecha": "2026-12-30T13:23:59.563Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjIwMDg5NTkxNzQ4MzI4NRUUABEYEkY4MDVBNzI5ODlCMTVFMjAyRgA="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Envio menu de categorias]",
+        "fecha": "2026-12-30T13:24:00.498Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uMjIwMDg5NTkxNzQ4MzI4NRUUABEYEjk1MUQwNzc5QUI3NkIxNTg1OAA="
       }
     ],
     "paso": "conversando",
@@ -44,7 +63,10 @@
       "url": "https://fb.me/aMaZJGYT3",
       "fecha": "2026-12-30T13:23:27.042Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "CO.4700809396819075",
