@@ -3,8 +3,8 @@
     "telefono": "CO.4700809396819075",
     "nombre": "Leoncio Fonseca Peralta",
     "primerContacto": "2026-12-30T12:30:40.054Z",
-    "ultimoContacto": "2026-12-30T12:39:57.002Z",
-    "mensajes": 15,
+    "ultimoContacto": "2026-12-30T12:40:03.995Z",
+    "mensajes": 16,
     "conversacion": [
       {
         "rol": "cliente",
@@ -219,10 +219,29 @@
         "fecha": "2026-12-30T12:39:56.162Z",
         "estado": "enviado",
         "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEjlENjQ3NUU2NzZFQTEwRkFFNAA="
+      },
+      {
+        "rol": "cliente",
+        "texto": "[Selecciono] ✅ Sí, envíamelo",
+        "fecha": "2026-12-30T12:40:03.008Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Genial, elegiste *Modem WiFi Portatil 4G/5G* ($ 199.900) 🙌 Ya tengo tu celular y tu departamento, no hace falta repetirlo.\n\nSolo me falta: cual es tu nombre completo?",
+        "fecha": "2026-12-30T12:40:03.242Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgTQ08uNDcwMDgwOTM5NjgxOTA3NRUUABEYEkU2MTY1MTY0RDREQkMzMTVDMAA="
       }
     ],
-    "paso": "conversando",
-    "pedido": {},
+    "paso": "pedido_nombre",
+    "pedido": {
+      "productoId": "modem-4g5g",
+      "nombreProducto": "Modem WiFi Portatil 4G/5G",
+      "precio": 199900,
+      "telefono": "CO.4700809396819075",
+      "celular": "3112807004",
+      "departamento": "Boyaca"
+    },
     "pausado": false,
     "etapaManual": null,
     "ultimoProducto": "modem-4g5g",
