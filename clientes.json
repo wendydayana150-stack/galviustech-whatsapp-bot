@@ -66,8 +66,8 @@
     "telefono": "573106444178",
     "nombre": "Martha",
     "primerContacto": "2026-12-30T02:25:20.424Z",
-    "ultimoContacto": "2026-12-30T03:34:10.453Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-30T03:35:44.739Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -168,6 +168,18 @@
         "fecha": "2026-12-30T03:34:09.748Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSODQ0QUUwMTA4ODkzQjQwNjRDAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Pero en el campo no ahí señal ni nada",
+        "fecha": "2026-12-30T03:35:41.455Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Si en tu finca no hay señal de ningún operador (Claro, Movistar, Tigo, WOM), el módem no podrá conectarse porque funciona con una SIM de operador celular.\n\nAhora, la antena del módem es más potente que la de un celular normal, así que a veces capta señal débil donde el celular dice que no hay. ¿Puedes confirmarme si tu celular no tiene señal ahí o si alguien más ya verificó que realmente no llega nada?\n\nQuedo atenta para ayudarte con lo que necesites.",
+        "fecha": "2026-12-30T03:35:44.140Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSOUU3NzBENUM4RTIwRjQxMzJBAA=="
       }
     ],
     "paso": "conversando",
