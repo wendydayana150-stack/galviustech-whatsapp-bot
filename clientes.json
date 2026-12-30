@@ -3,8 +3,8 @@
     "telefono": "573106444178",
     "nombre": "Martha",
     "primerContacto": "2026-12-30T02:25:20.424Z",
-    "ultimoContacto": "2026-12-30T02:25:20.424Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T02:25:27.222Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,25 @@
         "fecha": "2026-12-30T02:25:19.891Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSMDlCMzYwRUJDRDFCODRFN0M2AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Si salen buenos",
+        "fecha": "2026-12-30T02:25:24.284Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro que sí, nuestros módems están diseñados para ofrecer mejor cobertura que tu celular, especialmente en zonas rurales o veredas donde la señal suele ser débil.\n\nConectas hasta 10 dispositivos a la vez, sin instalación complicada, y son portátiles para que los lleves donde los necesites.\n\n¿Para qué lo vas a usar? ¿Trabajo, estudio, hogar o viajes? Así te recomiendo el ideal para ti.",
+        "fecha": "2026-12-30T02:25:26.598Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTA2NDQ0MTc4FQIAERgSMzY0MzUwMzJGOEU5QUZEOEY5AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/4mARzerja",
       "fecha": "2026-12-30T02:25:18.737Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573227396641",
