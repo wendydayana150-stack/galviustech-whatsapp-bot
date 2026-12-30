@@ -63,8 +63,8 @@
     "telefono": "573146769519",
     "nombre": "privado",
     "primerContacto": "2026-12-30T18:37:29.240Z",
-    "ultimoContacto": "2026-12-30T18:37:29.240Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-30T19:30:51.681Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -97,13 +97,25 @@
         "fecha": "2026-12-30T18:37:28.732Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTQ2NzY5NTE5FQIAERgSMjhBMkIwNzRBQzZBQjExRDhFAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Solo da para compartir unas cuantas gigas",
+        "fecha": "2026-12-30T19:30:46.883Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Claro, estos módems permiten compartir tu conexión con varios dispositivos (hasta 10 al mismo tiempo), y la cantidad de gigas depende de la recarga o plan que tengas con tu operador móvil, no del equipo. Así que con uno puedes conectar varios celulares o computadores usando una sola SIM, ahorrando en datos por separado.\n\n¿Para qué necesitas el internet? ¿Estudio, trabajo o tu hogar? Así te recomiendo el modelo que más le sirve.",
+        "fecha": "2026-12-30T19:30:50.988Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTQ2NzY5NTE5FQIAERgSNTFBM0ZFOEQyQzA0RDM0RTBFAA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -117,7 +129,10 @@
       "url": "https://fb.me/7lIXMXrYK",
       "fecha": "2026-12-30T18:37:27.702Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573113414358",
