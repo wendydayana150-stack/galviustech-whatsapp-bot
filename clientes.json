@@ -2273,8 +2273,8 @@
     "telefono": "573226069480",
     "nombre": "Esau",
     "primerContacto": "2026-12-30T05:08:53.242Z",
-    "ultimoContacto": "2026-12-30T05:08:53.242Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-31T15:08:29.489Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -2321,6 +2321,13 @@
         "fecha": "2026-12-30T12:09:39.937Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI2MDY5NDgwFQIAERgSMDk1NEFERTc1MTA4MjBDREY0AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "[Plantilla reactivacion_cliente_galviustech] Hola Esau, sobre nuestros productos",
+        "fecha": "2026-12-31T15:08:28.693Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI2MDY5NDgwFQIAERgSNEQ5Q0JFNjQ2RjA2NDIzNDE1AA=="
       }
     ],
     "paso": "conversando",
@@ -2343,10 +2350,7 @@
     },
     "caliente": null,
     "recordatorios": {
-      "horas1": true,
-      "ultimoEnvio": "2026-12-30T12:09:46.188Z",
-      "seguimientosEnviados": 2,
-      "horas3": true
+      "seguimientosEnviados": 0
     },
     "escasezFecha": "2026-12-31"
   },
