@@ -3,8 +3,8 @@
     "telefono": "573239136389",
     "nombre": "panajose198",
     "primerContacto": "2026-12-31T20:52:32.855Z",
-    "ultimoContacto": "2026-12-31T20:52:32.855Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-31T20:55:40.360Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,6 +37,18 @@
         "fecha": "2026-12-31T20:52:32.285Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjM5MTM2Mzg5FQIAERgSNjdCMzZENDI3REM2QkMzNzQ0AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Sellado pero con otro producto no es el mismo que están ofreciendo en la publicación ya hice el pedido y vino otro producto en la caja",
+        "fecha": "2026-12-31T20:55:36.757Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Lamento mucho ese error con tu pedido, entiendo lo molesto que debe ser. Ya aviso para que el equipo te contacte personalmente y te ayuden con esa situación lo más rápido posible. Gracias por avisar, pronto tendrás solución.",
+        "fecha": "2026-12-31T20:55:39.762Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjM5MTM2Mzg5FQIAERgSMjQwMjlDNDRCMDg5NjhFQTk4AA=="
       }
     ],
     "paso": "conversando",
@@ -45,8 +57,8 @@
     "etapaManual": null,
     "ultimoProducto": null,
     "ultimaCategoria": "modem",
-    "necesitaAtencion": false,
-    "motivoAtencion": null,
+    "necesitaAtencion": true,
+    "motivoAtencion": "El cliente pregunto algo que la IA no pudo resolver con seguridad: \"Sellado pero con otro producto no es el mismo que están ofreciendo en la publicación ya hice el pedi\"",
     "pausarSeguimiento": false,
     "esperandoDatosPedidoLibre": null,
     "esperaCompra": null,
@@ -57,7 +69,10 @@
       "url": "https://fb.me/7yI95L6wR",
       "fecha": "2026-12-31T20:52:31.213Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573216979859",
