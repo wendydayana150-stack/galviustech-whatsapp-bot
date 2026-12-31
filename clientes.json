@@ -319,6 +319,13 @@
         "fecha": "2026-12-31T14:04:57.485Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjI0MjkyMTkwFQIAERgSOTBEMUM5QjE1ODlFNERFNkI5AA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola! 😊 Quedamos a mitad de la conversación y no quise dejarte sin respuesta.\n¿Te quedó alguna duda? Cuéntame y te ayudo 🙋‍♀️",
+        "fecha": "2026-12-31T15:14:07.767Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjI0MjkyMTkwFQIAERgSN0RCMDQ4MEI2MjMwMEMwQTZEAA=="
       }
     ],
     "paso": "conversando",
@@ -341,7 +348,9 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 0
+      "seguimientosEnviados": 1,
+      "horas1": true,
+      "ultimoEnvio": "2026-12-31T15:14:09.482Z"
     }
   },
   {
@@ -6353,6 +6362,13 @@
         "fecha": "2026-12-31T14:12:12.125Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSRDRBQTRGMzA5MEZENEVFRjRFAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¡Hola de nuevo! 👋 Tu *Módem* sigue en promoción, pero quedan las *últimas unidades* 🔥\n\n💵 Pagas al recibir.\n\n👉 Para empezar, cual es tu nombre completo?",
+        "fecha": "2026-12-31T15:14:08.718Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMjMzNzkxMjE5FQIAERgSQjhDOTA0RjhEMzAxMjcxOTgwAA=="
       }
     ],
     "paso": "pedido_nombre",
@@ -6380,11 +6396,12 @@
     },
     "caliente": null,
     "recordatorios": {
-      "seguimientosEnviados": 1,
+      "seguimientosEnviados": 2,
       "pedido30m": true,
-      "ultimoEnvio": "2026-12-31T14:12:13.059Z",
+      "ultimoEnvio": "2026-12-31T15:14:09.482Z",
       "rescatePedido": true,
-      "horas1": true
+      "horas1": true,
+      "horas3": true
     }
   }
 ]
