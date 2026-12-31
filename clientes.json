@@ -3,8 +3,8 @@
     "telefono": "573112286127",
     "nombre": "gabriel moreno",
     "primerContacto": "2026-12-31T11:56:22.505Z",
-    "ultimoContacto": "2026-12-31T12:00:09.006Z",
-    "mensajes": 10,
+    "ultimoContacto": "2026-12-31T12:00:16.066Z",
+    "mensajes": 11,
     "conversacion": [
       {
         "rol": "cliente",
@@ -159,9 +159,21 @@
         "fecha": "2026-12-31T12:00:08.145Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSMjFGMkJDOTU5ODJGODI5NkI4AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "Centro",
+        "fecha": "2026-12-31T12:00:15.083Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Por ultimo, que medio de pago prefieres? (contraentrega, transferencia, Nequi, llave Bre-B, Sistecrédito a cuotas u otro)",
+        "fecha": "2026-12-31T12:00:15.084Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSQzE5OERDNTMzMDQxRUM3NTk2AA=="
       }
     ],
-    "paso": "pedido_barrio",
+    "paso": "pedido_pago",
     "pedido": {
       "productoId": "modem-4g5g",
       "nombreProducto": "Modem WiFi Portatil 4G/5G",
@@ -171,7 +183,8 @@
       "celular": "3112286127",
       "departamento": "Cundinamarca",
       "ciudad": "Villeta",
-      "direccion": "Calle 4 n 6 24"
+      "direccion": "Calle 4 n 6 24",
+      "barrio": "Centro"
     },
     "pausado": false,
     "etapaManual": null,
