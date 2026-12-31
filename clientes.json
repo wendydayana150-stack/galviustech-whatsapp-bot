@@ -3,8 +3,8 @@
     "telefono": "573112286127",
     "nombre": "gabriel moreno",
     "primerContacto": "2026-12-31T11:56:22.505Z",
-    "ultimoContacto": "2026-12-31T11:56:22.505Z",
-    "mensajes": 1,
+    "ultimoContacto": "2026-12-31T11:56:57.999Z",
+    "mensajes": 2,
     "conversacion": [
       {
         "rol": "cliente",
@@ -37,13 +37,32 @@
         "fecha": "2026-12-31T11:56:21.654Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSQTIxODNEMUIxQjdEOEUzQTYwAA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "En villeta",
+        "fecha": "2026-12-31T11:56:49.959Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Perfecto, gracias por el dato. ¿Lo necesitas para estudiar, trabajar, tu negocio o para tu casa?\n\nMientras tanto te cuento que:\n\n- El Modem 4G es el más asequible y con buena cobertura para zonas donde no hay 5G.\n- El Modem 4G/5G te ofrece lo mejor de ambos mundos, seguro para donde no sabes qué cobertura hay.\n- El Modem 5G es ideal si ya tienes buena señal 5G en tu zona y quieres máxima velocidad.\n\nLa inversión sería:\n\n- Modem 4G: $199.900 con envío GRATIS\n- Modem 4G/5G: $199.900 + $26.000 de envío\n- Modem 5G: $199.900 + $26.000 de envío\n\n🔥 Ya tiene el *30% de descuento* por promoción.\n\n¿Para qué uso principal sería: estudio, trabajo, hogar o negocio? Así te recomiendo el ideal.",
+        "fecha": "2026-12-31T11:56:56.408Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSQzdFOEJDMkY4M0EzNjkyQ0MzAA=="
+      },
+      {
+        "rol": "bot",
+        "texto": "¿Cuál te llevas? 😊 Dime y te lo dejo listo hoy, 🔥 con 30% de descuento y pagas al recibir 🚚",
+        "fecha": "2026-12-31T11:56:56.980Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSODExRDVBRkQ0QjIyOEFCRTY0AA=="
       }
     ],
     "paso": "conversando",
     "pedido": {},
     "pausado": false,
     "etapaManual": null,
-    "ultimoProducto": null,
+    "ultimoProducto": "modem-4g5g",
     "ultimaCategoria": "modem",
     "necesitaAtencion": false,
     "motivoAtencion": null,
@@ -57,7 +76,10 @@
       "url": "https://fb.me/8fIEARNPm",
       "fecha": "2026-12-31T11:56:20.548Z"
     },
-    "caliente": null
+    "caliente": null,
+    "recordatorios": {
+      "seguimientosEnviados": 0
+    }
   },
   {
     "telefono": "573224292190",
