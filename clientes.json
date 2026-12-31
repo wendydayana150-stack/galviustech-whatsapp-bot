@@ -3,8 +3,8 @@
     "telefono": "573112286127",
     "nombre": "gabriel moreno",
     "primerContacto": "2026-12-31T11:56:22.505Z",
-    "ultimoContacto": "2026-12-31T11:58:50.285Z",
-    "mensajes": 5,
+    "ultimoContacto": "2026-12-31T11:59:00.866Z",
+    "mensajes": 6,
     "conversacion": [
       {
         "rol": "cliente",
@@ -99,6 +99,18 @@
         "fecha": "2026-12-31T11:58:49.424Z",
         "estado": "enviado",
         "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSRDc2RUQ3RjcxQUNBMUE2ODg3AA=="
+      },
+      {
+        "rol": "cliente",
+        "texto": "31112286127",
+        "fecha": "2026-12-31T11:58:59.910Z"
+      },
+      {
+        "rol": "bot",
+        "texto": "Ese número no me quedó claro 🤔 Escríbeme tu celular completo (10 dígitos). Si es el mismo de este WhatsApp, escríbeme *este mismo* 😊",
+        "fecha": "2026-12-31T11:58:59.911Z",
+        "estado": "enviado",
+        "wamid": "wamid.HBgMNTczMTEyMjg2MTI3FQIAERgSQzdEMzIyNjE2Q0JBM0IzQzU3AA=="
       }
     ],
     "paso": "pedido_celular",
